@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% block content %}
 <h2>Generate a team</h2>
-<p class="explainer">Pick a format and a style. Your account — and only your account — can see the teams you save and the box you build.</p>
+<p class="explainer">Pick a format and a style — anyone can generate a team, no account needed. Sign in only to save teams and to build from your box. Your account — and only your account — can see the teams you save and the box you build.</p>
 
 <div class="format-grid" role="group" aria-label="Format">
   {% for key, fmt in formats.items() %}
@@ -26,12 +26,21 @@
           {% endfor %}
         </select>
       </div>
+      {% if session.get('user_id') %}
       <label class="check"><input type="checkbox" name="box_only" value="1" {% if box_only %}checked{% endif %}> Build from my box only</label>
+      {% else %}
+      <label class="check"><input type="checkbox" disabled> Build from my box only</label>
+      <span class="hint"><a href="{{ url_for('login', next=url_for('generator')) }}">Sign in</a> to use your box</span>
+      {% endif %}
       <button class="btn btn-primary" type="submit">Generate team</button>
     </div>
   </form>
   <p class="hint">Live now: {{ season_dates[format_key] }}.</p>
+  {% if session.get('user_id') %}
   <p class="hint">Eligible Pokemon in your box: {% for key, n in counts.items() %}{{ formats[key].label }}: <strong>{{ n }}</strong>{% if not loop.last %} &middot; {% endif %}{% endfor %} — <a href="{{ url_for('box') }}">manage my box</a></p>
+  {% else %}
+  <p class="hint"><a href="{{ url_for('login', next=url_for('generator')) }}">Sign in</a> to build from your box — upload your CalcyIV CSV and generate teams only from Pokemon you own.</p>
+  {% endif %}
   <form method="post" action="{{ url_for('generator') }}?format={{ format_key }}&amp;style={{ style }}" class="inline">
     <input type="hidden" name="reroll" value="1">
     <button class="btn" type="submit">Reroll — a different trio from this format's top 10</button>
@@ -50,6 +59,7 @@
   {% if meta.meta_coverage_pct is not none %} &middot; Meta coverage <strong>{{ meta.meta_coverage_pct }}%</strong>{% endif %}
   {% if meta.shared_counter_penalty is not none %} &middot; Shared counters <strong>{{ meta.shared_counter_penalty }}</strong>{% endif %}</p>
 
+  {% if session.get('user_id') %}
   <form method="post" action="{{ url_for('saved') }}" class="save-form">
     <input type="hidden" name="action" value="save">
     <label><span class="field-label">Team name</span>
@@ -58,6 +68,9 @@
       <input name="note" placeholder="e.g. for Mountain Cup week"></label>
     <button class="btn btn-teal" type="submit">Save team</button>
   </form>
+  {% else %}
+  <p class="save-signin"><a class="btn btn-teal" href="{{ url_for('login', next=url_for('generator')) }}">Sign in to save this team</a></p>
+  {% endif %}
 </section>
 
 <section class="panel">

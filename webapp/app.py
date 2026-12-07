@@ -6,7 +6,9 @@ Run locally:
     flask --app app run --debug
     # or: python3 app.py
 
-Then open http://127.0.0.1:5000 and register an account.
+Then open http://127.0.0.1:5000. Anyone can generate teams
+without an account. Register an account only to save teams
+and build from your own box (e.g. a CalcyIV CSV upload).
 Each account sees only its own saved teams and box, on any
 device it signs in from — that is what the server database is
 for. Browser localStorage is not used for saved data here.
@@ -209,7 +211,15 @@ def create_app():
                 "SELECT * FROM users WHERE username = ?", (username,)
             ).fetchone()
             if user and check_password_hash(user["password_hash"], password):
+                # Keep the team a signed-out visitor just generated, so
+                # "Sign in to save this team" actually saves that team.
+                kept_team = session.get("current_team")
+                kept_reroll = session.get("reroll")
                 session.clear()
+                if kept_team:
+                    session["current_team"] = kept_team
+                if kept_reroll:
+                    session["reroll"] = kept_reroll
                 session["user_id"] = user["id"]
                 session["username"] = user["username"]
                 return redirect(request.args.get("next") or url_for("generator"))
@@ -307,6 +317,10 @@ def create_app():
         ).fetchall()
 
     def eligible_counts():
+        # Anonymous visitors have no box: report zero, never touch
+        # session['user_id'] (box_rows() would raise KeyError).
+        if "user_id" not in session:
+            return {key: 0 for key in FORMATS}
         counts = {}
         rows = box_rows()
         for key, fmt in FORMATS.items():
@@ -327,8 +341,10 @@ def create_app():
         return redirect(url_for("generator"))
 
     @app.route("/generator", methods=["GET", "POST"])
-    @login_required
     def generator():
+        # Public: anyone can generate, no account needed. Only
+        # /box and /saved require sign-in (see login_required).
+        # Reroll uses only a session cookie, so it works anonymous.
         format_key = request.values.get("format", "great")
         style = request.values.get("style", "balanced")
         box_only = request.values.get("box_only") == "1"
@@ -336,6 +352,11 @@ def create_app():
             format_key = "great"
         if style not in ("balanced", "meta", "spice"):
             style = "balanced"
+        if box_only and "user_id" not in session:
+            # Signed-out visitor asked for box-only (e.g. by editing
+            # the URL): fall back to a normal team, never crash.
+            flash("Sign in to build from your box — showing a normal team instead.")
+            box_only = False
         if request.method == "POST" and "reroll" in request.form:
             counters = session.get("reroll", {})
             counters[format_key] = counters.get(format_key, 0) + 1

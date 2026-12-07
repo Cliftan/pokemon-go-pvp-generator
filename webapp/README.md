@@ -16,7 +16,9 @@ multi-device sync matter.
   Master, Mega Great/Ultra/Master, Mountain, Holiday, Fighting,
   Jungle Cups), Balanced / Meta / Spice teams from live PvPoke
   rankings in `../generated_teams.json`.
-- Register / sign in / sign out. Passwords are hashed with
+- Anyone can generate teams, reroll, and view rankings without an
+  account. Register / sign in / sign out is only needed to save
+  teams and to build from your own box. Passwords are hashed with
   Werkzeug (`generate_password_hash`) and never stored in plain text.
 - My Box: add one by one, paste a list, or upload a CSV (Name
   required, CP/Form when present). CP is checked against each
@@ -47,7 +49,8 @@ flask --app app run --debug
 # or: python3 run.py
 ```
 
-Open http://127.0.0.1:5000, create an account, and try it.
+Open http://127.0.0.1:5000 and generate a team — no account needed.
+Create an account only to save teams and upload your box.
 The app needs `../generated_teams.json` at the repo root — if it
 is missing, the app fails fast and tells you to run
 `python3 fetch_pvpoke.py` then `python3 generator.py` from the
