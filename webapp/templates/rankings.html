@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Rankings</h2>
+<p class="hint">Top 10 per format from PvPoke. No sign-in needed to view rankings.</p>
+<form method="get" action="{{ url_for('rankings') }}" class="panel controls">
+  <label>Format
+    <select name="format" onchange="this.form.submit()">
+      {% for key, f in formats.items() %}
+      <option value="{{ key }}" {% if key == format_key %}selected{% endif %}>{{ f.label }} ({{ f.cp_cap or 'no cap' }} CP)</option>
+      {% endfor %}
+    </select>
+  </label>
+</form>
+<table class="table">
+  <tr><th>#</th><th>Pokemon</th><th>Types</th><th>Score</th><th>Moveset</th></tr>
+  {% for p in fmt.top_10 %}
+  <tr>
+    <td class="mono">{{ loop.index }}</td>
+    <td><strong>{{ p.name }}</strong></td>
+    <td>{% for t in p.types %}<span class="type-chip type-{{ t }}">{{ t }}</span>{% endfor %}</td>
+    <td class="mono">{{ p.overall }}</td>
+    <td>{{ p.moveset | join(' / ') }}</td>
+  </tr>
+  {% endfor %}
+</table>
+{% endblock %}

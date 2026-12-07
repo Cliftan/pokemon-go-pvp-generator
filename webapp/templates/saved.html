@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Saved Teams</h2>
+<p class="hint">Saved under your account — sign in on another device and they will be here.</p>
+{% if teams %}
+{% for t in teams %}
+<article class="panel">
+  <h3>{{ t.name }}</h3>
+  <p class="hint">{{ formats[t.format_key].label }} &middot; {{ t.style|title }} &middot; saved {{ t.created_at }}</p>
+  <div class="team-grid">
+    {% for role, p in [('Lead', t.lead), ('Safe Switch', t.switch), ('Closer', t.closer)] %}
+    <article class="team-card role-{{ loop.index }}">
+      <span class="role-tag">{{ role }}</span>
+      <h3>{{ p.name }}</h3>
+      <p class="types">{% for ty in p.types %}<span class="type-chip type-{{ ty }}">{{ ty }}</span>{% endfor %}</p>
+      <p class="moves">{{ p.moveset | join(' / ') }}</p>
+    </article>
+    {% endfor %}
+  </div>
+  {% if t.note %}<p><strong>Note:</strong> {{ t.note }}</p>{% endif %}
+  <form method="post" action="{{ url_for('saved') }}" class="inline">
+    <input type="hidden" name="action" value="edit">
+    <input type="hidden" name="id" value="{{ t.id }}">
+    <label>Name <input name="name" value="{{ t.name }}"></label>
+    <label>Note <input name="note" value="{{ t.note }}"></label>
+    <button class="btn small" type="submit">Rename / update note</button>
+  </form>
+  <form method="post" action="{{ url_for('saved') }}" class="inline">
+    <input type="hidden" name="action" value="delete">
+    <input type="hidden" name="id" value="{{ t.id }}">
+    <button class="btn small danger" type="submit">Delete</button>
+  </form>
+</article>
+{% endfor %}
+{% else %}
+<p>No saved teams yet. Generate a team, then save it from the Generator page.</p>
+{% endif %}
+{% endblock %}

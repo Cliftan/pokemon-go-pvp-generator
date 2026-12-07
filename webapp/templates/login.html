@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="panel auth">
+  <h2>Sign in</h2>
+  <p class="hint">Your saved teams and box are tied to this account, so they follow you across devices.</p>
+  <form method="post" action="{{ url_for('login') }}">
+    <label>Username <input name="username" required></label>
+    <label>Password <input name="password" type="password" required></label>
+    <button class="btn primary" type="submit">Sign in</button>
+  </form>
+  <p>No account yet? <a href="{{ url_for('register') }}">Create one</a>.</p>
+</section>
+{% endblock %}

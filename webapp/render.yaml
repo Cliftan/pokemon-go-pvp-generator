@@ -1,0 +1,17 @@
+# Render blueprint for the Flask web app.
+# In Render: New > Blueprint, connect the repo, and use this file.
+# Or create a Web Service manually with Root Directory = webapp,
+# Build Command = pip install -r requirements.txt,
+# Start Command = gunicorn app:app --bind 0.0.0.0:$PORT
+services:
+  - type: web
+    name: pokemon-go-pvp-team-generator
+    env: python
+    rootDir: webapp
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: PYTHON_VERSION
+        value: 3.12.0

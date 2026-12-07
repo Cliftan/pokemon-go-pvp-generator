@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Pokemon GO PvP Team Generator{% endblock %}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <h1>Pokemon GO <span class="highlight">PvP Team Generator</span></h1>
+    <p class="season">Daydream Destinations &middot; Season 29 &middot; Dec 1, 2026 &ndash; Mar 2, 2027</p>
+    <p class="source">Teams built from live PvPoke rankings &middot; <a href="https://pvpoke.com/">pvpoke.com</a></p>
+  </div>
+</header>
+<nav class="nav">
+  <a href="{{ url_for('generator') }}">Generator</a>
+  <a href="{{ url_for('box') }}">My Box</a>
+  <a href="{{ url_for('saved') }}">Saved Teams</a>
+  <a href="{{ url_for('rankings') }}">Rankings</a>
+  <span class="nav-right">
+    {% if session.get('username') %}
+      Signed in as <strong>{{ session['username'] }}</strong> &middot;
+      <a href="{{ url_for('logout') }}">Sign out</a>
+    {% else %}
+      <a href="{{ url_for('login') }}">Sign in</a> &middot;
+      <a href="{{ url_for('register') }}">Create account</a>
+    {% endif %}
+  </span>
+</nav>
+<main>
+  {% with messages = get_flashed_messages() %}
+    {% if messages %}
+      <div class="flash">{% for m in messages %}<p>{{ m }}</p>{% endfor %}</div>
+    {% endif %}
+  {% endwith %}
+  {% block content %}{% endblock %}
+</main>
+<footer>
+  <p>Data: PvPoke rankings (pvpoke.com), Daydream Destinations season.
+  Love Cup, Mega Catch Cup and the 2027 Championship Series Cup are not
+  generated — they need an explicit allowlist, not just types.
+  "Watch out for" advice is type-chart based, not a full battle simulation.</p>
+</footer>
+</body>
+</html>

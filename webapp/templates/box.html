@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>My Box</h2>
+<p class="hint">Your box is stored on the server under your account, so it follows you to any device you sign in on. It is never shared with other users.</p>
+<p class="hint">Eligible in your box: {% for key, n in counts.items() %}{{ formats[key].label }}: <strong>{{ n }}</strong>{% if not loop.last %} &middot; {% endif %}{% endfor %}</p>
+
+<div class="panel-grid">
+<section class="panel">
+  <h3>Add one Pokemon</h3>
+  <form method="post" action="{{ url_for('box') }}">
+    <input type="hidden" name="action" value="add">
+    <label>Name <input name="name" required placeholder="e.g. Quagsire"></label>
+    <label>CP <input name="cp" type="number" min="10" max="10000" placeholder="1500"></label>
+    <label>Form (optional) <input name="form" placeholder="e.g. Galarian, Shadow"></label>
+    <button class="btn primary" type="submit">Add to box</button>
+  </form>
+</section>
+<section class="panel">
+  <h3>Paste a list</h3>
+  <p class="hint">One per line, optionally "Name, CP".</p>
+  <form method="post" action="{{ url_for('box') }}">
+    <input type="hidden" name="action" value="paste">
+    <label>Names <textarea name="names" rows="4" placeholder="Quagsire, 1498&#10;Melmetal, 1500"></textarea></label>
+    <button class="btn" type="submit">Add list</button>
+  </form>
+</section>
+<section class="panel">
+  <h3>Upload a CSV</h3>
+  <p class="hint">Name column required; CP and Form columns used when present. Poke Genie / CalcyIV-style exports work. Screenshot OCR is not in this server version — use CSV or paste instead.</p>
+  <form method="post" action="{{ url_for('box') }}" enctype="multipart/form-data">
+    <input type="hidden" name="action" value="csv">
+    <label>CSV file <input type="file" name="csv_file" accept=".csv"></label>
+    <button class="btn" type="submit">Import CSV</button>
+  </form>
+</section>
+</div>
+
+<section class="panel">
+  <h3>Your box ({{ rows|length }})</h3>
+  {% if rows %}
+  <table class="table">
+    <tr><th>Name</th><th>CP</th><th>Form</th><th></th></tr>
+    {% for r in rows %}
+    <tr><td>{{ r.species_name }}</td><td class="mono">{{ r.cp or '—' }}</td><td>{{ r.form or '—' }}</td>
+    <td><form method="post" action="{{ url_for('box') }}"><input type="hidden" name="action" value="delete"><input type="hidden" name="id" value="{{ r.id }}"><button class="btn small" type="submit">Delete</button></form></td></tr>
+    {% endfor %}
+  </table>
+  <form method="post" action="{{ url_for('box') }}"><input type="hidden" name="action" value="clear"><button class="btn small" type="submit">Clear whole box</button></form>
+  {% else %}
+  <p>No Pokemon in your box yet. Add a few above, then go to the Generator and tick "Build from my box only".</p>
+  {% endif %}
+</section>
+{% endblock %}
