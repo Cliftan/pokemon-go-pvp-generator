@@ -1,5 +1,6 @@
 # Pokémon GO PvP Team Generator — web version
 
+> **Hosting:** Personal project by Clifton Tan. Only the author hosts the public version. Do not host, deploy, or operate a public copy — see [LICENSE](../LICENSE).
 A standalone static web app for the Pokémon GO PvP Team Generator. No build
 step, no dependencies except Google Fonts (Archivo + IBM Plex Mono). Vanilla
 HTML / CSS / JavaScript.

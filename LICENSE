@@ -1,0 +1,30 @@
+Pokemon GO PvP Team Generator — Personal Hosting License
+Copyright (c) 2026 Clifton Tan (GitHub: Cliftan)
+
+1. What you may do
+   You may view this code, download it for personal, non-commercial
+   learning, and refer to it (for example, when reviewing this
+   project as a portfolio piece).
+
+2. What you may not do
+   You may NOT host, deploy, publish, redistribute, or operate a
+   public copy of this project — including the web/ static app and
+   the webapp/ Flask app, in whole or in part — nor offer it as a
+   service to others, whether for free or for payment.
+   Only the copyright holder may host the public version of this
+   tool.
+
+3. No other permission is granted
+   This license does not grant any right to use the project name,
+   or to copy, modify, or redistribute the code beyond Section 1.
+   If you want to host your own version, ask the copyright holder
+   first.
+
+4. Data
+   Pokemon rankings and movesets in this project are derived from
+   PvPoke (https://pvpoke.com/, https://github.com/pvpoke/pvpoke)
+   and remain subject to PvPoke's own terms. This license covers
+   this project's code, not PvPoke's data or project.
+
+5. No warranty
+   This project is provided "as is", without warranty of any kind.

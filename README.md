@@ -3,6 +3,10 @@
 A coding project that generates meta battle teams from **live PvPoke
 rankings** — not a hand-written tier list.
 
+> **Hosting:** This is a personal project by Clifton Tan. Only the
+> author hosts the public web app. Please do not host, deploy, or
+> operate a public copy — see [LICENSE](LICENSE).
+
 Data source: [pvpoke/pvpoke](https://github.com/pvpoke/pvpoke) on GitHub,
 the open-source battle simulator behind pvpoke.com. PvPoke simulates
 every matchup with each Pokémon's most-used moveset and scores it
