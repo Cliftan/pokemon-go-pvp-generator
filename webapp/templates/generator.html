@@ -18,23 +18,25 @@
   <form method="get" action="{{ url_for('generator') }}">
     <input type="hidden" name="format" value="{{ format_key }}">
     <div class="controls">
-      <div>
+      <div class="style-field">
         <span class="field-label">Style</span>
         <select name="style" id="style-select">
           {% for s, info in styles.items() %}
           <option value="{{ s }}" data-explainer="{{ info[1] }}" {% if s == style %}selected{% endif %}>{{ info[0] }}</option>
           {% endfor %}
         </select>
-        <p class="hint style-explainer" id="style-explainer">{{ styles[style][1] }}</p>
       </div>
-      {% if session.get('user_id') %}
-      <label class="check"><input type="checkbox" name="box_only" value="1" {% if box_only %}checked{% endif %}> Build from my box only</label>
-      {% else %}
-      <label class="check"><input type="checkbox" disabled> Build from my box only</label>
-      <span class="hint"><a href="{{ url_for('login', next=url_for('generator')) }}">Sign in</a> to use your box</span>
-      {% endif %}
+      <div class="box-field">
+        {% if session.get('user_id') %}
+        <label class="check"><input type="checkbox" name="box_only" value="1" {% if box_only %}checked{% endif %}> Build from my box only</label>
+        {% else %}
+        <label class="check"><input type="checkbox" disabled> Build from my box only</label>
+        <span class="hint"><a href="{{ url_for('login', next=url_for('generator')) }}">Sign in</a> to use your box</span>
+        {% endif %}
+      </div>
       <button class="btn btn-primary" type="submit">Generate team</button>
     </div>
+    <p class="hint style-explainer" id="style-explainer">{{ styles[style][1] }}</p>
   </form>
   <p class="hint">Live now: {{ season_dates[format_key] }}.</p>
   {% if session.get('user_id') %}

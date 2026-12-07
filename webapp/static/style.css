@@ -216,8 +216,16 @@ input, select, textarea {
 input[type="checkbox"] { width: 20px; height: 20px; min-height: 0; accent-color: var(--accent); }
 .check { display: flex; align-items: center; gap: 0.5rem; font-weight: 700; }
 .check input { width: 20px; margin-top: 0; }
-.controls { display: flex; flex-wrap: wrap; gap: 1rem; align-items: end; }
-.controls > * { min-width: 160px; }
+/* Controls row: Style select, box checkbox, Generate button all on one
+   shared centre line — never bottom-aligned, which made each item sit
+   lower than the last (the diagonal staircase). The style explainer
+   lives below the row, not inside it, so it cannot push items down. */
+.controls { display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; align-items: center; }
+.style-field { flex: 0 1 280px; min-width: 200px; }
+.style-field select { width: 100%; }
+.box-field { display: flex; flex-direction: column; gap: 0.15rem; justify-content: center; flex: 1 1 auto; min-width: 220px; }
+.box-field .hint { margin: 0; }
+.controls .btn-primary { flex: 0 0 auto; align-self: center; }
 .flash {
   background: var(--yellow-soft);
   border: 2px solid var(--accent-strong);
