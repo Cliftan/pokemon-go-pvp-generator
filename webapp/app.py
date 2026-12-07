@@ -60,6 +60,45 @@ with open(DATA_PATH, encoding="utf-8") as fh:
 FORMATS = META["formats"]
 MOVE_TYPES = load_move_types(os.path.join(REPO_ROOT, "data"))
 
+# Format accent colours, matching the Muse space app.
+FORMAT_ACCENTS = {
+    "little_cup": "#3fa46a",
+    "great": "#2e7fc2",
+    "ultra": "#8a6d1f",
+    "master": "#c0392b",
+    "mega_great": "#b7791f",
+    "mega_ultra": "#7c5cbf",
+    "mega_master": "#8e44ad",
+    "mountain_cup": "#6d7c5f",
+    "holiday_cup": "#2e8b6e",
+    "fighting_cup": "#c2512c",
+    "jungle_cup": "#3e7c3a",
+}
+
+# Meta snapshot date, as recorded for this project's PvPoke snapshot
+# (the generated_teams.json file itself carries no date field).
+META_UPDATED = "Dec 2, 2026"
+
+
+def _format_sub(key, fmt):
+    """Sub-line for a format card: CP cap plus edition note."""
+    cap = fmt["cp_cap"]
+    cap_str = f"{cap:,} CP" if cap else "No CP cap"
+    if key.startswith("mega_"):
+        return f"{cap_str} · Mega allowed"
+    if key.endswith("_cup"):
+        return f"{cap_str} · Great League Edition"
+    return cap_str
+
+
+def _format_name(key, fmt):
+    """Short display name for a format card."""
+    label = fmt["label"]
+    if key.endswith("_cup"):
+        return label.replace(" (Great League Edition)", "")
+    return label
+
+
 # Season dates, from the official Daydream Destinations schedule.
 SEASON_DATES = {
     "little_cup": "Little Cup is not in the weekly rotation this season",
@@ -109,6 +148,34 @@ def create_app():
         ).fetchone()
 
     app.jinja_env.globals["current_user"] = current_user
+
+    @app.context_processor
+    def inject_branding():
+        """Format accents / names / sub-lines and nav counts for every page."""
+        box_count = 0
+        saved_count = 0
+        if "user_id" in session:
+            try:
+                db = get_db()
+                box_count = db.execute(
+                    "SELECT COUNT(*) FROM box_pokemon WHERE user_id = ?",
+                    (session["user_id"],),
+                ).fetchone()[0]
+                saved_count = db.execute(
+                    "SELECT COUNT(*) FROM saved_teams WHERE user_id = ?",
+                    (session["user_id"],),
+                ).fetchone()[0]
+            except Exception:
+                box_count = 0
+                saved_count = 0
+        return {
+            "format_accents": FORMAT_ACCENTS,
+            "format_names": {k: _format_name(k, f) for k, f in FORMATS.items()},
+            "format_subs": {k: _format_sub(k, f) for k, f in FORMATS.items()},
+            "meta_updated": META_UPDATED,
+            "nav_box_count": box_count,
+            "nav_saved_count": saved_count,
+        }
 
     @app.route("/register", methods=["GET", "POST"])
     def register():

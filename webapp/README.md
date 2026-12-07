@@ -1,4 +1,4 @@
-# Pokemon GO PvP Team Generator — Flask web app
+# TeamForge GO — Pokemon GO PvP Team Generator (Flask web app)
 
 > **Hosting:** Personal project by Clifton Tan. Only the author hosts the public version. Do not host, deploy, or operate a public copy — see [LICENSE](../LICENSE).
 A full web app version of the PvP Team Generator, with **user

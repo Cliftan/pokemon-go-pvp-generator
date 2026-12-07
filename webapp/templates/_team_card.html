@@ -1,0 +1,17 @@
+{# Shared team member card. Expects role (e.g. 'Lead'), p (a Pokemon dict) and idx (1, 2 or 3). #}
+<article class="team-card role-{{ idx }}">
+  <span class="role-badge">{{ role }}</span>
+  <h3>{{ p.name }}</h3>
+  <p class="types">{% for t in p.types %}<span class="type-chip type-{{ t }}">{{ t }}</span>{% endfor %}</p>
+  <div class="score-bars">
+    {% for label, value in [('Overall', p.overall), ('Lead', p.lead), ('Switch', p.switch), ('Closer', p.closer)] %}
+    <div class="score-row">
+      <span class="score-label">{{ label }}</span>
+      <span class="score-track"><span class="score-fill" style="width: {{ [100, value]|min }}%"></span></span>
+      <span class="score-value">{{ '%.1f'|format(value) }}</span>
+    </div>
+    {% endfor %}
+  </div>
+  <p class="moves">{{ p.moveset | join(' / ') }}</p>
+  {% if p.stats and p.stats.product %}<p class="stats-line">Stat product {{ p.stats.product }} &middot; Atk {{ p.stats.atk }} &middot; Def {{ p.stats.def }} &middot; HP {{ p.stats.hp }}</p>{% endif %}
+</article>

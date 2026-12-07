@@ -1,26 +1,29 @@
 {% extends "base.html" %}
 {% block content %}
 <h2>Rankings</h2>
-<p class="hint">Top 10 per format from PvPoke. No sign-in needed to view rankings.</p>
-<form method="get" action="{{ url_for('rankings') }}" class="panel controls">
-  <label>Format
-    <select name="format" onchange="this.form.submit()">
-      {% for key, f in formats.items() %}
-      <option value="{{ key }}" {% if key == format_key %}selected{% endif %}>{{ f.label }} ({{ f.cp_cap or 'no cap' }} CP)</option>
-      {% endfor %}
-    </select>
-  </label>
-</form>
-<table class="table">
-  <tr><th>#</th><th>Pokemon</th><th>Types</th><th>Score</th><th>Moveset</th></tr>
-  {% for p in fmt.top_10 %}
-  <tr>
-    <td class="mono">{{ loop.index }}</td>
-    <td><strong>{{ p.name }}</strong></td>
-    <td>{% for t in p.types %}<span class="type-chip type-{{ t }}">{{ t }}</span>{% endfor %}</td>
-    <td class="mono">{{ p.overall }}</td>
-    <td>{{ p.moveset | join(' / ') }}</td>
-  </tr>
+<p class="explainer">Top 10 per format from PvPoke. No sign-in needed to view rankings.</p>
+
+<div class="format-grid" role="group" aria-label="Format">
+  {% for key, f in formats.items() %}
+  <a class="format-card {% if key == format_key %}active{% endif %}"
+     style="--fmt-accent: {{ format_accents[key] }}"
+     href="{{ url_for('rankings') }}?format={{ key }}">
+    <span class="format-name">{{ format_names[key] }}</span>
+    <span class="format-sub">{{ format_subs[key] }}</span>
+  </a>
   {% endfor %}
-</table>
+</div>
+
+<section class="panel">
+  <h3>{{ fmt.label }}</h3>
+  {% for p in fmt.top_10 %}
+  <div class="data-row">
+    <span class="mono">#{{ loop.index }}</span>
+    <span class="row-main">{{ p.name }}</span>
+    <span>{% for t in p.types %}<span class="type-chip type-{{ t }}">{{ t }}</span>{% endfor %}</span>
+    <span class="row-sub mono">Score {{ p.overall }}</span>
+    <span class="row-right"><span class="row-sub">{{ p.moveset | join(' / ') }}</span></span>
+  </div>
+  {% endfor %}
+</section>
 {% endblock %}

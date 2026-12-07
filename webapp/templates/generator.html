@@ -1,78 +1,94 @@
 {% extends "base.html" %}
 {% block content %}
-<h2>Generator</h2>
-<p class="hint">Pick a format and a style. Your account — and only your account — can see the teams you save and the box you build.</p>
+<h2>Generate a team</h2>
+<p class="explainer">Pick a format and a style. Your account — and only your account — can see the teams you save and the box you build.</p>
 
-<form method="get" action="{{ url_for('generator') }}" class="panel controls">
-  <label>Format
-    <select name="format">
-      {% for key, fmt in formats.items() %}
-      <option value="{{ key }}" {% if key == format_key %}selected{% endif %}>{{ fmt.label }} ({{ fmt.cp_cap or 'no cap' }} CP)</option>
-      {% endfor %}
-    </select>
-  </label>
-  <label>Style
-    <select name="style">
-      {% for s in ['balanced','meta','spice'] %}
-      <option value="{{ s }}" {% if s == style %}selected{% endif %}>{{ s|title }}</option>
-      {% endfor %}
-    </select>
-  </label>
-  <label class="check"><input type="checkbox" name="box_only" value="1" {% if box_only %}checked{% endif %}> Build from my box only</label>
-  <button class="btn primary" type="submit">Generate</button>
-</form>
-<p class="hint">Live now: {{ season_dates[format_key] }}.</p>
-<p class="hint">Eligible Pokemon in your box: {% for key, n in counts.items() %}{{ formats[key].label }}: <strong>{{ n }}</strong>{% if not loop.last %} &middot; {% endif %}{% endfor %} — <a href="{{ url_for('box') }}">manage my box</a></p>
-
-<form method="post" action="{{ url_for('generator') }}?format={{ format_key }}&style={{ style }}" class="inline">
-  <input type="hidden" name="reroll" value="1">
-  <button class="btn" type="submit">Reroll — a different trio from this format's top 10</button>
-</form>
-
-{% set roles = [('Lead', team[0]), ('Safe Switch', team[1]), ('Closer', team[2])] %}
-<div class="team-grid">
-  {% for role, p in roles %}
-  <article class="team-card role-{{ loop.index }}">
-    <span class="role-tag">{{ role }}</span>
-    <h3>{{ p.name }}</h3>
-    <p class="types">{% for t in p.types %}<span class="type-chip type-{{ t }}">{{ t }}</span>{% endfor %}</p>
-    <p class="score">PvPoke <strong>{{ p.overall }}</strong></p>
-    <p class="moves">{{ p.moveset | join(' / ') }}</p>
-    {% if p.stats and p.stats.product %}<p class="hint">Stat product {{ p.stats.product }} &middot; Atk {{ p.stats.atk }} &middot; Def {{ p.stats.def }} &middot; HP {{ p.stats.hp }}</p>{% endif %}
-  </article>
+<div class="format-grid" role="group" aria-label="Format">
+  {% for key, fmt in formats.items() %}
+  <a class="format-card {% if key == format_key %}active{% endif %}"
+     style="--fmt-accent: {{ format_accents[key] }}"
+     href="{{ url_for('generator') }}?format={{ key }}&amp;style={{ style }}{% if box_only %}&amp;box_only=1{% endif %}">
+    <span class="format-name">{{ format_names[key] }}</span>
+    <span class="format-sub">{{ format_subs[key] }}</span>
+  </a>
   {% endfor %}
 </div>
-<p class="team-score">Team score <strong>{{ meta.team_score }}</strong>
-{% if meta.meta_coverage_pct is not none %} &middot; Meta coverage {{ meta.meta_coverage_pct }}%{% endif %}</p>
-
-<form method="post" action="{{ url_for('saved') }}" class="panel">
-  <input type="hidden" name="action" value="save">
-  <label>Save this team as <input name="name" value="{{ formats[format_key].label }} {{ style|title }}"></label>
-  <label>Note <input name="note" placeholder="e.g. for Mountain Cup week"></label>
-  <button class="btn primary" type="submit">Save team</button>
-</form>
 
 <section class="panel">
-  <h3>Watch out for — tap a threat for how to beat it</h3>
-  <p class="hint">Advice is computed from your team's real movesets and the 18-type chart. It is a guide, not a guaranteed win.</p>
+  <form method="get" action="{{ url_for('generator') }}">
+    <input type="hidden" name="format" value="{{ format_key }}">
+    <div class="controls">
+      <div>
+        <span class="field-label">Style</span>
+        <select name="style">
+          {% for s in ['balanced','meta','spice'] %}
+          <option value="{{ s }}" {% if s == style %}selected{% endif %}>{{ s|title }}</option>
+          {% endfor %}
+        </select>
+      </div>
+      <label class="check"><input type="checkbox" name="box_only" value="1" {% if box_only %}checked{% endif %}> Build from my box only</label>
+      <button class="btn btn-primary" type="submit">Generate team</button>
+    </div>
+  </form>
+  <p class="hint">Live now: {{ season_dates[format_key] }}.</p>
+  <p class="hint">Eligible Pokemon in your box: {% for key, n in counts.items() %}{{ formats[key].label }}: <strong>{{ n }}</strong>{% if not loop.last %} &middot; {% endif %}{% endfor %} — <a href="{{ url_for('box') }}">manage my box</a></p>
+  <form method="post" action="{{ url_for('generator') }}?format={{ format_key }}&amp;style={{ style }}" class="inline">
+    <input type="hidden" name="reroll" value="1">
+    <button class="btn" type="submit">Reroll — a different trio from this format's top 10</button>
+  </form>
+</section>
+
+<section class="panel">
+  <h3>Your team</h3>
+  <div class="team-grid">
+    {% set roles = [('Lead', team[0]), ('Safe Switch', team[1]), ('Closer', team[2])] %}
+    {% for role, p in roles %}
+      {% with role=role, p=p, idx=loop.index %}{% include "_team_card.html" %}{% endwith %}
+    {% endfor %}
+  </div>
+  <p class="team-summary">Team score <strong>{{ meta.team_score }}</strong>
+  {% if meta.meta_coverage_pct is not none %} &middot; Meta coverage <strong>{{ meta.meta_coverage_pct }}%</strong>{% endif %}
+  {% if meta.shared_counter_penalty is not none %} &middot; Shared counters <strong>{{ meta.shared_counter_penalty }}</strong>{% endif %}</p>
+
+  <form method="post" action="{{ url_for('saved') }}" class="save-form">
+    <input type="hidden" name="action" value="save">
+    <label><span class="field-label">Team name</span>
+      <input name="name" value="{{ formats[format_key].label }} {{ style|title }}"></label>
+    <label><span class="field-label">Note</span>
+      <input name="note" placeholder="e.g. for Mountain Cup week"></label>
+    <button class="btn btn-teal" type="submit">Save team</button>
+  </form>
+</section>
+
+<section class="panel">
+  <h3>Watch out for</h3>
+  <p class="explainer">These top-meta Pokemon beat at least one of your three, per PvPoke. Tap one for the plan to beat it.</p>
   {% for plan in plans %}
   <details class="threat">
-    <summary>{{ plan.threat.name }} <span class="mono">({{ plan.threat.overall }})</span> — {{ plan.threat.types | join(' / ') }}</summary>
+    <summary>
+      <span class="threat-name">{{ plan.threat.name }}</span>
+      <span class="mono">{{ plan.threat.overall }}</span>
+      {% for t in plan.threat.types %}<span class="type-chip type-{{ t }}">{{ t }}</span>{% endfor %}
+      <span class="chevron">▾</span>
+    </summary>
     <div class="plan">
       {% if plan.answer and plan.answer_mult >= 2 %}
-      <p><strong>Your answer: {{ plan.answer.name }}</strong> — {{ plan.answer_move }} hits it super-effectively ({{ plan.answer_mult | int }}&times;).</p>
+      <p><strong>Your answer:</strong> {{ plan.answer.name }}</p>
+      <p><strong>Throw:</strong> {{ plan.answer_move }} — hits it super-effectively ({{ plan.answer_mult | int }}&times;).</p>
       {% elif plan.answer %}
-      <p><strong>Best you have: {{ plan.answer.name }}</strong> — {{ plan.answer_move or 'no super-effective move' }} ({{ plan.answer_mult | int }}&times;). Nobody on this team hits it super-effectively, so play for chip damage and switch advantage.</p>
+      <p><strong>Your answer:</strong> {{ plan.answer.name }} — best you have, but nobody on this team hits it super-effectively, so play for chip damage and switch advantage.</p>
+      <p><strong>Throw:</strong> {{ plan.answer_move or 'no super-effective move' }} ({{ plan.answer_mult | int }}&times;).</p>
       {% else %}
-      <p>No team member has a move that hits this threat well — avoid staying in with it.</p>
+      <p><strong>Your answer:</strong> No team member has a move that hits this threat well — avoid staying in with it.</p>
       {% endif %}
       {% if plan.hardest_back.name %}
-      <p>It hits <strong>{{ plan.hardest_back.name }}</strong> hardest with {{ plan.hardest_back.move or 'its fast move' }} ({{ plan.hardest_back.mult | int }}&times;).
+      <p><strong>Shield / swap:</strong> It hits {{ plan.hardest_back.name }} hardest with {{ plan.hardest_back.move or 'its fast move' }} ({{ plan.hardest_back.mult | int }}&times;).
       {% if plan.hardest_back.mult >= 2 %} Shield that, or swap out of {{ plan.hardest_back.name }}.{% else %} You can usually take that hit and keep fighting.{% endif %}</p>
       {% endif %}
       {% if plan.keep_away %}
       <p><strong>Keep away:</strong> {{ plan.keep_away | join(', ') }} — this threat hits them super-effectively.</p>
       {% endif %}
+      <p class="plan-foot">Advice is computed from your team's real movesets and the 18-type chart. It is a guide, not a guaranteed win.</p>
     </div>
   </details>
   {% else %}

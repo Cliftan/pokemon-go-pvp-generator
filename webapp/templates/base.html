@@ -3,43 +3,53 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% block title %}Pokemon GO PvP Team Generator{% endblock %}</title>
+  <title>TeamForge GO — Pokemon GO PvP Team Generator</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
-<header class="hero">
-  <div class="hero-inner">
-    <h1>Pokemon GO <span class="highlight">PvP Team Generator</span></h1>
-    <p class="season">Daydream Destinations &middot; Season 29 &middot; Dec 1, 2026 &ndash; Mar 2, 2027</p>
-    <p class="source">Teams built from live PvPoke rankings &middot; <a href="https://pvpoke.com/">pvpoke.com</a></p>
-  </div>
-</header>
-<nav class="nav">
-  <a href="{{ url_for('generator') }}">Generator</a>
-  <a href="{{ url_for('box') }}">My Box</a>
-  <a href="{{ url_for('saved') }}">Saved Teams</a>
-  <a href="{{ url_for('rankings') }}">Rankings</a>
-  <span class="nav-right">
-    {% if session.get('username') %}
-      Signed in as <strong>{{ session['username'] }}</strong> &middot;
-      <a href="{{ url_for('logout') }}">Sign out</a>
-    {% else %}
-      <a href="{{ url_for('login') }}">Sign in</a> &middot;
-      <a href="{{ url_for('register') }}">Create account</a>
-    {% endif %}
-  </span>
-</nav>
-<main>
-  {% with messages = get_flashed_messages() %}
-    {% if messages %}
-      <div class="flash">{% for m in messages %}<p>{{ m }}</p>{% endfor %}</div>
-    {% endif %}
-  {% endwith %}
-  {% block content %}{% endblock %}
-</main>
+<div class="page">
+  <header class="hero">
+    <div>
+      <h1>TeamForge <span class="highlight">GO</span></h1>
+      <p class="tagline">Pokemon GO PvP Team Generator</p>
+      <p class="lede">Build a battle-ready trio for every GO Battle League format — Lead, Safe Switch and Closer, generated from PvPoke's rankings. Your box and saved teams stay saved between visits.</p>
+      <div class="hero-pills">
+        <span class="hero-pill">Season · <b>Daydream Destinations (Season 29, Dec 1 2026 - Mar 2 2027)</b></span>
+        <span class="hero-pill">Source · <b>PvPoke</b></span>
+        <span class="hero-pill">Meta updated · <b>{{ meta_updated }}</b></span>
+      </div>
+      <p class="hero-foot">Love Cup, Mega Catch Cup and the Championship Series Cup need an explicit allowlist, so they aren't generated.</p>
+    </div>
+    <div class="hero-visual" aria-hidden="true"><span class="arena-dot"></span></div>
+  </header>
+  <nav class="nav-pills" aria-label="Main">
+    <a href="{{ url_for('generator') }}" class="{% if request.endpoint == 'generator' %}active{% endif %}">Generator</a>
+    <a href="{{ url_for('box') }}" class="{% if request.endpoint == 'box' %}active{% endif %}">My Box{% if session.get('username') %} ({{ nav_box_count }}){% endif %}</a>
+    <a href="{{ url_for('saved') }}" class="{% if request.endpoint == 'saved' %}active{% endif %}">Saved Teams{% if session.get('username') %} ({{ nav_saved_count }}){% endif %}</a>
+    <a href="{{ url_for('rankings') }}" class="{% if request.endpoint == 'rankings' %}active{% endif %}">Rankings</a>
+    <span class="nav-right">
+      {% if session.get('username') %}
+        Signed in as <strong>{{ session['username'] }}</strong> &middot;
+        <a href="{{ url_for('logout') }}">Sign out</a>
+      {% else %}
+        <a href="{{ url_for('login') }}">Sign in</a> &middot;
+        <a href="{{ url_for('register') }}">Create account</a>
+      {% endif %}
+    </span>
+  </nav>
+  <main>
+    {% with messages = get_flashed_messages() %}
+      {% if messages %}
+        <div class="flash">{% for m in messages %}<p>{{ m }}</p>{% endfor %}</div>
+      {% endif %}
+    {% endwith %}
+    {% block content %}{% endblock %}
+  </main>
+</div>
 <footer>
+  <p><strong>TeamForge GO</strong> — Built by Clifton Tan from live PvPoke rankings.</p>
   <p>Data: PvPoke rankings (pvpoke.com), Daydream Destinations season.
   Love Cup, Mega Catch Cup and the 2027 Championship Series Cup are not
   generated — they need an explicit allowlist, not just types.
