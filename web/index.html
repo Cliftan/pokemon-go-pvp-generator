@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pokémon GO PvP Team Generator — Daydream Destinations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <h1>Pokémon GO <mark>PvP Team Generator</mark></h1>
+    <p>Meta teams built from live <strong>PvPoke</strong> rankings — Lead, Safe Switch and Closer for every format of the current season.</p>
+    <div class="pills">
+      <span class="pill"><b>Season 29</b> · Daydream Destinations</span>
+      <span class="pill">Dec 1, 2026 – Mar 2, 2027</span>
+      <span class="pill">Data: <b>PvPoke</b></span>
+      <span class="pill" id="data-date">Loading data…</span>
+    </div>
+  </header>
+
+  <div class="note" id="error" role="alert"></div>
+
+  <div class="note">
+    <strong>No sign-in here.</strong> This static version stores your saved teams and your box in
+    this browser only (<span class="mono">localStorage</span>) — per user, per device. There is no
+    server, no shared database and no account. Your files are never uploaded anywhere.
+    <br><small>Screenshot OCR is <strong>not</strong> supported in this version — use paste or CSV below.</small>
+  </div>
+
+  <main id="app" class="hidden">
+    <section class="panel">
+      <h2>Choose a format</h2>
+      <p class="sub">All 11 formats of the Daydream Destinations season. Every open league this season is a Mega Edition.</p>
+      <div class="format-grid" id="format-grid"></div>
+    </section>
+
+    <section class="panel">
+      <h2 id="format-title">Great League</h2>
+      <p class="sub" id="format-sub"></p>
+      <div class="controls">
+        <div>
+          <h3 style="margin:0 0 8px">Team style</h3>
+          <div class="strategy-pills" id="style-pills"></div>
+          <p class="muted" id="reroll-note" style="margin:10px 0 0"></p>
+        </div>
+        <div>
+          <h3 style="margin:0 0 8px">Options</h3>
+          <div class="row">
+            <button class="btn yellow" id="reroll-btn" type="button">Reroll ↻</button>
+            <button class="btn" id="copy-btn" type="button">Copy team</button>
+          </div>
+          <p class="muted" id="team-meta" style="margin:10px 0 0"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Your team</h2>
+      <p class="sub" id="team-label"></p>
+      <div class="team-grid" id="team-grid"></div>
+      <p class="team-summary" id="team-summary"></p>
+      <div class="row" style="margin-top:14px">
+        <input id="save-name" type="text" placeholder="Name this team, e.g. Mountain Cup — Dec 8" style="flex:1;min-width:220px;border:2px solid var(--border);border-radius:999px;padding:9px 14px">
+        <button class="btn" id="save-btn" type="button">Save team</button>
+      </div>
+    </section>
+
+    <section class="panel threats">
+      <h2>Watch out for</h2>
+      <p class="sub">Tap a threat for a plan to beat it with this team. Plans are computed from the 18-type chart and your team's real movesets — type-chart based, not a full PvPoke simulation.</p>
+      <div id="threats"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Build from my box</h2>
+      <p class="sub">Paste Pokémon names (one per line, optionally with CP after a comma) or upload a CSV. The name column is required; CP and Form columns are used when present. No screenshot upload in this version.</p>
+      <textarea id="box-paste" placeholder="Melmetal, 1492&#10;Mimikyu, 1480&#10;Quagsire (Shadow), 1500"></textarea>
+      <div class="row" style="margin-top:10px">
+        <button class="btn" id="box-add-btn" type="button">Add pasted Pokémon</button>
+        <label class="btn ghost" for="box-csv">Upload CSV…</label>
+        <input id="box-csv" type="file" accept=".csv,text/csv" class="hidden">
+        <button class="btn ghost" id="box-clear-btn" type="button">Clear my box</button>
+      </div>
+      <div class="box-chips" id="box-chips"></div>
+      <p id="box-status" class="muted"></p>
+      <ul class="box-list" id="box-list"></ul>
+      <div class="row" style="margin-top:14px">
+        <button class="btn yellow" id="box-build-btn" type="button">Build a team from my box</button>
+        <button class="btn ghost" id="box-off-btn" type="button">Back to full meta pool</button>
+      </div>
+      <p class="muted" id="box-mode-note"></p>
+    </section>
+
+    <section class="panel">
+      <h2>Saved teams</h2>
+      <p class="sub">Saved in this browser only. Loading a saved team restores its format and team.</p>
+      <div id="saved-list"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Rankings — <span id="rank-title"></span></h2>
+      <p class="sub">PvPoke overall top 10 for this format.</p>
+      <div style="overflow-x:auto">
+      <table>
+        <thead><tr><th>#</th><th>Pokémon</th><th>Types</th><th>Score</th><th>Moveset</th></tr></thead>
+        <tbody id="rank-body"></tbody>
+      </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Data: PvPoke rankings — <a href="https://pvpoke.com/">pvpoke.com</a> (open-source battle simulator).
+    Love Cup, Mega Catch Cup and the 2027 GO Championship Series Cup are excluded — they need an
+    explicit allowlist, not just types. Teams are generated from PvPoke scores; movesets are PvPoke's
+    most-used movesets. Re-run <span class="mono">fetch_pvpoke.py</span> in the repo to refresh the data.
+  </footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
