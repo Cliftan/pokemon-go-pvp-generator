@@ -1,0 +1,5012 @@
+{
+  "season": "Daydream Destinations (Season 29, Dec 1 2026 - Mar 2 2027)",
+  "source": "pvpoke/pvpoke (raw.githubusercontent.com)",
+  "formats": {
+    "little_cup": {
+      "label": "Little Cup",
+      "cp_cap": 500,
+      "pool_size_top40": 120,
+      "top_10": [
+        {
+          "name": "Wynaut",
+          "speciesId": "wynaut",
+          "types": [
+            "psychic"
+          ],
+          "overall": 97.9,
+          "lead": 100,
+          "switch": 86.1,
+          "closer": 93.8,
+          "moveset": [
+            "Counter",
+            "Mirror Coat"
+          ],
+          "stats": {
+            "product": 636,
+            "atk": 39.3,
+            "def": 84.6,
+            "hp": 191
+          }
+        },
+        {
+          "name": "Hoothoot",
+          "speciesId": "hoothoot",
+          "types": [
+            "normal",
+            "flying"
+          ],
+          "overall": 97.2,
+          "lead": 99.1,
+          "switch": 85.3,
+          "closer": 97.9,
+          "moveset": [
+            "Peck",
+            "Sky Attack",
+            "Night Shade"
+          ],
+          "stats": {
+            "product": 480,
+            "atk": 52.1,
+            "def": 74.2,
+            "hp": 124
+          }
+        },
+        {
+          "name": "Bronzor",
+          "speciesId": "bronzor",
+          "types": [
+            "steel",
+            "psychic"
+          ],
+          "overall": 97.1,
+          "lead": 90.5,
+          "switch": 83.8,
+          "closer": 100,
+          "moveset": [
+            "Tackle",
+            "Gyro Ball",
+            "Payback"
+          ],
+          "stats": {
+            "product": 662,
+            "atk": 37.7,
+            "def": 134.8,
+            "hp": 130
+          }
+        },
+        {
+          "name": "Togepi",
+          "speciesId": "togepi",
+          "types": [
+            "fairy"
+          ],
+          "overall": 91.6,
+          "lead": 95.5,
+          "switch": 82.2,
+          "closer": 89.7,
+          "moveset": [
+            "Peck",
+            "Psyshock",
+            "Dazzling Gleam"
+          ],
+          "stats": {
+            "product": 473,
+            "atk": 52.8,
+            "def": 97.4,
+            "hp": 92
+          }
+        },
+        {
+          "name": "Binacle",
+          "speciesId": "binacle",
+          "types": [
+            "rock",
+            "water"
+          ],
+          "overall": 90.3,
+          "lead": 96.5,
+          "switch": 89.8,
+          "closer": 86.7,
+          "moveset": [
+            "Scratch",
+            "Cross Chop",
+            "Ancient Power"
+          ],
+          "stats": {
+            "product": 409,
+            "atk": 61,
+            "def": 81.6,
+            "hp": 82
+          }
+        },
+        {
+          "name": "Ducklett",
+          "speciesId": "ducklett",
+          "types": [
+            "water",
+            "flying"
+          ],
+          "overall": 90.1,
+          "lead": 98.5,
+          "switch": 84.7,
+          "closer": 92.7,
+          "moveset": [
+            "Wing Attack",
+            "Brave Bird",
+            "Bubble Beam"
+          ],
+          "stats": {
+            "product": 441,
+            "atk": 56.3,
+            "def": 71.1,
+            "hp": 110
+          }
+        },
+        {
+          "name": "Hoothoot (Shadow)",
+          "speciesId": "hoothoot_shadow",
+          "types": [
+            "normal",
+            "flying"
+          ],
+          "overall": 90,
+          "lead": 91.5,
+          "switch": 79.5,
+          "closer": 92.2,
+          "moveset": [
+            "Peck",
+            "Sky Attack",
+            "Night Shade"
+          ],
+          "stats": {
+            "product": 480,
+            "atk": 52.1,
+            "def": 74.2,
+            "hp": 124
+          }
+        },
+        {
+          "name": "Dewpider",
+          "speciesId": "dewpider",
+          "types": [
+            "water",
+            "bug"
+          ],
+          "overall": 89.9,
+          "lead": 93.2,
+          "switch": 77.4,
+          "closer": 89.6,
+          "moveset": [
+            "Infestation",
+            "Water Pulse",
+            "Mirror Coat"
+          ],
+          "stats": {
+            "product": 461,
+            "atk": 54.2,
+            "def": 93.4,
+            "hp": 91
+          }
+        },
+        {
+          "name": "Meowth (Galarian)",
+          "speciesId": "meowth_galarian",
+          "types": [
+            "steel"
+          ],
+          "overall": 89.1,
+          "lead": 86.8,
+          "switch": 94.2,
+          "closer": 79.2,
+          "moveset": [
+            "Scratch",
+            "Night Slash",
+            "Trailblaze"
+          ],
+          "stats": {
+            "product": 362,
+            "atk": 68.9,
+            "def": 60.3,
+            "hp": 87
+          }
+        },
+        {
+          "name": "Ledyba",
+          "speciesId": "ledyba",
+          "types": [
+            "bug",
+            "flying"
+          ],
+          "overall": 88.9,
+          "lead": 92.8,
+          "switch": 74.2,
+          "closer": 83.2,
+          "moveset": [
+            "Bug Bite",
+            "Silver Wind",
+            "Swift"
+          ],
+          "stats": {
+            "product": 472,
+            "atk": 52.7,
+            "def": 94.1,
+            "hp": 95
+          }
+        }
+      ],
+      "teams": {
+        "balanced": {
+          "lead": {
+            "name": "Hoothoot",
+            "speciesId": "hoothoot",
+            "types": [
+              "normal",
+              "flying"
+            ],
+            "overall": 97.2,
+            "lead": 99.1,
+            "switch": 85.3,
+            "closer": 97.9,
+            "moveset": [
+              "Peck",
+              "Sky Attack",
+              "Night Shade"
+            ],
+            "stats": {
+              "product": 480,
+              "atk": 52.1,
+              "def": 74.2,
+              "hp": 124
+            }
+          },
+          "switch": {
+            "name": "Wynaut",
+            "speciesId": "wynaut",
+            "types": [
+              "psychic"
+            ],
+            "overall": 97.9,
+            "lead": 100,
+            "switch": 86.1,
+            "closer": 93.8,
+            "moveset": [
+              "Counter",
+              "Mirror Coat"
+            ],
+            "stats": {
+              "product": 636,
+              "atk": 39.3,
+              "def": 84.6,
+              "hp": 191
+            }
+          },
+          "closer": {
+            "name": "Bronzor",
+            "speciesId": "bronzor",
+            "types": [
+              "steel",
+              "psychic"
+            ],
+            "overall": 97.1,
+            "lead": 90.5,
+            "switch": 83.8,
+            "closer": 100,
+            "moveset": [
+              "Tackle",
+              "Gyro Ball",
+              "Payback"
+            ],
+            "stats": {
+              "product": 662,
+              "atk": 37.7,
+              "def": 134.8,
+              "hp": 130
+            }
+          },
+          "team_score": 71.9,
+          "meta_coverage_pct": 50.0,
+          "shared_counter_penalty": 2
+        },
+        "meta": {
+          "lead": {
+            "name": "Wynaut",
+            "speciesId": "wynaut",
+            "types": [
+              "psychic"
+            ],
+            "overall": 97.9,
+            "lead": 100,
+            "switch": 86.1,
+            "closer": 93.8,
+            "moveset": [
+              "Counter",
+              "Mirror Coat"
+            ],
+            "stats": {
+              "product": 636,
+              "atk": 39.3,
+              "def": 84.6,
+              "hp": 191
+            }
+          },
+          "switch": {
+            "name": "Hoothoot",
+            "speciesId": "hoothoot",
+            "types": [
+              "normal",
+              "flying"
+            ],
+            "overall": 97.2,
+            "lead": 99.1,
+            "switch": 85.3,
+            "closer": 97.9,
+            "moveset": [
+              "Peck",
+              "Sky Attack",
+              "Night Shade"
+            ],
+            "stats": {
+              "product": 480,
+              "atk": 52.1,
+              "def": 74.2,
+              "hp": 124
+            }
+          },
+          "closer": {
+            "name": "Bronzor",
+            "speciesId": "bronzor",
+            "types": [
+              "steel",
+              "psychic"
+            ],
+            "overall": 97.1,
+            "lead": 90.5,
+            "switch": 83.8,
+            "closer": 100,
+            "moveset": [
+              "Tackle",
+              "Gyro Ball",
+              "Payback"
+            ],
+            "stats": {
+              "product": 662,
+              "atk": 37.7,
+              "def": 134.8,
+              "hp": 130
+            }
+          },
+          "team_score": 71.9,
+          "meta_coverage_pct": 50.0,
+          "shared_counter_penalty": 2
+        },
+        "spice": {
+          "lead": {
+            "name": "Shelmet (Shadow)",
+            "speciesId": "shelmet_shadow",
+            "types": [
+              "bug"
+            ],
+            "overall": 87.9,
+            "lead": 91,
+            "switch": 71,
+            "closer": 84.5,
+            "moveset": [
+              "Infestation",
+              "Body Slam",
+              "Bug Buzz"
+            ],
+            "stats": {
+              "product": 497,
+              "atk": 50.2,
+              "def": 99.8,
+              "hp": 99
+            }
+          },
+          "switch": {
+            "name": "Nickit",
+            "speciesId": "nickit",
+            "types": [
+              "dark"
+            ],
+            "overall": 88.3,
+            "lead": 89.8,
+            "switch": 92.6,
+            "closer": 80.7,
+            "moveset": [
+              "Sucker Punch",
+              "Night Slash",
+              "Play Rough"
+            ],
+            "stats": {
+              "product": 397,
+              "atk": 62.9,
+              "def": 66.4,
+              "hp": 95
+            }
+          },
+          "closer": {
+            "name": "Ducklett",
+            "speciesId": "ducklett",
+            "types": [
+              "water",
+              "flying"
+            ],
+            "overall": 90.1,
+            "lead": 98.5,
+            "switch": 84.7,
+            "closer": 92.7,
+            "moveset": [
+              "Wing Attack",
+              "Brave Bird",
+              "Bubble Beam"
+            ],
+            "stats": {
+              "product": 441,
+              "atk": 56.3,
+              "def": 71.1,
+              "hp": 110
+            }
+          },
+          "team_score": 65.0,
+          "meta_coverage_pct": 45.0,
+          "shared_counter_penalty": 2
+        }
+      }
+    },
+    "great": {
+      "label": "Great League",
+      "cp_cap": 1500,
+      "pool_size_top40": 120,
+      "top_10": [
+        {
+          "name": "Melmetal",
+          "speciesId": "melmetal",
+          "types": [
+            "steel"
+          ],
+          "overall": 93.9,
+          "lead": 87.7,
+          "switch": 91,
+          "closer": 86.6,
+          "moveset": [
+            "Thunder Shock",
+            "Double Iron Bash",
+            "Dynamic Punch"
+          ],
+          "stats": {
+            "product": 1858,
+            "atk": 120.9,
+            "def": 105.1,
+            "hp": 146
+          }
+        },
+        {
+          "name": "Mimikyu (Busted)",
+          "speciesId": "mimikyu",
+          "types": [
+            "ghost",
+            "fairy"
+          ],
+          "overall": 93.5,
+          "lead": 100,
+          "switch": 100,
+          "closer": 100,
+          "moveset": [
+            "Shadow Claw",
+            "Shadow Sneak",
+            "Play Rough"
+          ],
+          "stats": {
+            "product": 1840,
+            "atk": 120.8,
+            "def": 142.2,
+            "hp": 107
+          }
+        },
+        {
+          "name": "Clefable",
+          "speciesId": "clefable",
+          "types": [
+            "fairy"
+          ],
+          "overall": 92.4,
+          "lead": 91.8,
+          "switch": 89.9,
+          "closer": 84.3,
+          "moveset": [
+            "Fairy Wind",
+            "Mystical Fire",
+            "Moonblast"
+          ],
+          "stats": {
+            "product": 1922,
+            "atk": 116.5,
+            "def": 112.1,
+            "hp": 147
+          }
+        },
+        {
+          "name": "Cramorant",
+          "speciesId": "cramorant",
+          "types": [
+            "flying",
+            "water"
+          ],
+          "overall": 92.3,
+          "lead": 92.3,
+          "switch": 92.3,
+          "closer": 84.3,
+          "moveset": [
+            "Peck",
+            "Surf",
+            "Fly"
+          ],
+          "stats": {
+            "product": 1852,
+            "atk": 121.2,
+            "def": 121.2,
+            "hp": 126
+          }
+        },
+        {
+          "name": "Ninetales (Shadow)",
+          "speciesId": "ninetales_shadow",
+          "types": [
+            "fire"
+          ],
+          "overall": 92.2,
+          "lead": 83.7,
+          "switch": 86.6,
+          "closer": 92.2,
+          "moveset": [
+            "Ember",
+            "Weather Ball Fire",
+            "Energy Ball"
+          ],
+          "stats": {
+            "product": 1954,
+            "atk": 114.3,
+            "def": 135.5,
+            "hp": 126
+          }
+        },
+        {
+          "name": "Altaria",
+          "speciesId": "altaria",
+          "types": [
+            "dragon",
+            "flying"
+          ],
+          "overall": 92,
+          "lead": 84.5,
+          "switch": 92,
+          "closer": 81.8,
+          "moveset": [
+            "Dragon Breath",
+            "Moonblast",
+            "Flamethrower"
+          ],
+          "stats": {
+            "product": 2168,
+            "atk": 103.4,
+            "def": 151.9,
+            "hp": 138
+          }
+        },
+        {
+          "name": "Florges",
+          "speciesId": "florges",
+          "types": [
+            "fairy"
+          ],
+          "overall": 91.9,
+          "lead": 90.4,
+          "switch": 83,
+          "closer": 82.8,
+          "moveset": [
+            "Fairy Wind",
+            "Chilling Water",
+            "Moonblast"
+          ],
+          "stats": {
+            "product": 1870,
+            "atk": 120,
+            "def": 141.5,
+            "hp": 110
+          }
+        },
+        {
+          "name": "Corsola (Galarian)",
+          "speciesId": "corsola_galarian",
+          "types": [
+            "ghost"
+          ],
+          "overall": 91.7,
+          "lead": 89.1,
+          "switch": 77.1,
+          "closer": 88.1,
+          "moveset": [
+            "Astonish",
+            "Night Shade",
+            "Power Gem"
+          ],
+          "stats": {
+            "product": 2252,
+            "atk": 99.3,
+            "def": 163,
+            "hp": 139
+          }
+        },
+        {
+          "name": "Quagsire",
+          "speciesId": "quagsire",
+          "types": [
+            "water",
+            "ground"
+          ],
+          "overall": 91.6,
+          "lead": 85.5,
+          "switch": 91.6,
+          "closer": 81.5,
+          "moveset": [
+            "Mud Shot",
+            "Aqua Tail",
+            "Stone Edge"
+          ],
+          "stats": {
+            "product": 2018,
+            "atk": 111.2,
+            "def": 112.6,
+            "hp": 161
+          }
+        },
+        {
+          "name": "Quagsire (Shadow)",
+          "speciesId": "quagsire_shadow",
+          "types": [
+            "water",
+            "ground"
+          ],
+          "overall": 91.6,
+          "lead": 83.4,
+          "switch": 76.3,
+          "closer": 84,
+          "moveset": [
+            "Mud Shot",
+            "Aqua Tail",
+            "Stone Edge"
+          ],
+          "stats": {
+            "product": 2018,
+            "atk": 111.2,
+            "def": 112.6,
+            "hp": 161
+          }
+        }
+      ],
+      "teams": {
+        "balanced": {
+          "lead": {
+            "name": "Clefable",
+            "speciesId": "clefable",
+            "types": [
+              "fairy"
+            ],
+            "overall": 92.4,
+            "lead": 91.8,
+            "switch": 89.9,
+            "closer": 84.3,
+            "moveset": [
+              "Fairy Wind",
+              "Mystical Fire",
+              "Moonblast"
+            ],
+            "stats": {
+              "product": 1922,
+              "atk": 116.5,
+              "def": 112.1,
+              "hp": 147
+            }
+          },
+          "switch": {
+            "name": "Mimikyu (Busted)",
+            "speciesId": "mimikyu",
+            "types": [
+              "ghost",
+              "fairy"
+            ],
+            "overall": 93.5,
+            "lead": 100,
+            "switch": 100,
+            "closer": 100,
+            "moveset": [
+              "Shadow Claw",
+              "Shadow Sneak",
+              "Play Rough"
+            ],
+            "stats": {
+              "product": 1840,
+              "atk": 120.8,
+              "def": 142.2,
+              "hp": 107
+            }
+          },
+          "closer": {
+            "name": "Rillaboom",
+            "speciesId": "rillaboom",
+            "types": [
+              "grass"
+            ],
+            "overall": 90.6,
+            "lead": 86.1,
+            "switch": 87.9,
+            "closer": 90.6,
+            "moveset": [
+              "Scratch",
+              "Drum Beating",
+              "Earth Power"
+            ],
+            "stats": {
+              "product": 1696,
+              "atk": 132.4,
+              "def": 99.3,
+              "hp": 129
+            }
+          },
+          "team_score": 68.8,
+          "meta_coverage_pct": 50.0,
+          "shared_counter_penalty": 2
+        },
+        "meta": {
+          "lead": {
+            "name": "Mimikyu (Busted)",
+            "speciesId": "mimikyu",
+            "types": [
+              "ghost",
+              "fairy"
+            ],
+            "overall": 93.5,
+            "lead": 100,
+            "switch": 100,
+            "closer": 100,
+            "moveset": [
+              "Shadow Claw",
+              "Shadow Sneak",
+              "Play Rough"
+            ],
+            "stats": {
+              "product": 1840,
+              "atk": 120.8,
+              "def": 142.2,
+              "hp": 107
+            }
+          },
+          "switch": {
+            "name": "Clefable",
+            "speciesId": "clefable",
+            "types": [
+              "fairy"
+            ],
+            "overall": 92.4,
+            "lead": 91.8,
+            "switch": 89.9,
+            "closer": 84.3,
+            "moveset": [
+              "Fairy Wind",
+              "Mystical Fire",
+              "Moonblast"
+            ],
+            "stats": {
+              "product": 1922,
+              "atk": 116.5,
+              "def": 112.1,
+              "hp": 147
+            }
+          },
+          "closer": {
+            "name": "Quagsire (Shadow)",
+            "speciesId": "quagsire_shadow",
+            "types": [
+              "water",
+              "ground"
+            ],
+            "overall": 91.6,
+            "lead": 83.4,
+            "switch": 76.3,
+            "closer": 84,
+            "moveset": [
+              "Mud Shot",
+              "Aqua Tail",
+              "Stone Edge"
+            ],
+            "stats": {
+              "product": 2018,
+              "atk": 111.2,
+              "def": 112.6,
+              "hp": 161
+            }
+          },
+          "team_score": 69.0,
+          "meta_coverage_pct": 50.0,
+          "shared_counter_penalty": 2
+        },
+        "spice": {
+          "lead": {
+            "name": "Florges",
+            "speciesId": "florges",
+            "types": [
+              "fairy"
+            ],
+            "overall": 91.9,
+            "lead": 90.4,
+            "switch": 83,
+            "closer": 82.8,
+            "moveset": [
+              "Fairy Wind",
+              "Chilling Water",
+              "Moonblast"
+            ],
+            "stats": {
+              "product": 1870,
+              "atk": 120,
+              "def": 141.5,
+              "hp": 110
+            }
+          },
+          "switch": {
+            "name": "Sableye (Shadow)",
+            "speciesId": "sableye_shadow",
+            "types": [
+              "dark",
+              "ghost"
+            ],
+            "overall": 90.7,
+            "lead": 89.9,
+            "switch": 90.7,
+            "closer": 90.7,
+            "moveset": [
+              "Shadow Claw",
+              "Foul Play",
+              "Drain Punch"
+            ],
+            "stats": {
+              "product": 1864,
+              "atk": 119.6,
+              "def": 124.6,
+              "hp": 125
+            }
+          },
+          "closer": {
+            "name": "Stunfisk (Galarian)",
+            "speciesId": "stunfisk_galarian",
+            "types": [
+              "ground",
+              "steel"
+            ],
+            "overall": 91.5,
+            "lead": 92.3,
+            "switch": 79.6,
+            "closer": 91.2,
+            "moveset": [
+              "Mud Shot",
+              "Rock Slide",
+              "Earthquake"
+            ],
+            "stats": {
+              "product": 2212,
+              "atk": 101.4,
+              "def": 126.6,
+              "hp": 172
+            }
+          },
+          "team_score": 70.3,
+          "meta_coverage_pct": 50.0,
+          "shared_counter_penalty": 1
+        }
+      }
+    },
+    "ultra": {
+      "label": "Ultra League",
+      "cp_cap": 2500,
+      "pool_size_top40": 120,
+      "top_10": [
+        {
+          "name": "Tinkaton",
+          "speciesId": "tinkaton",
+          "types": [
+            "fairy",
+            "steel"
+          ],
+          "overall": 94.9,
+          "lead": 91.1,
+          "switch": 83.1,
+          "closer": 95.2,
+          "moveset": [
+            "Fairy Wind",
+            "Gigaton Hammer",
+            "Bulldoze"
+          ],
+          "stats": {
+            "product": 4429,
+            "atk": 140.3,
+            "def": 177.3,
+            "hp": 178
+          }
+        },
+        {
+          "name": "Corviknight",
+          "speciesId": "corviknight",
+          "types": [
+            "flying",
+            "steel"
+          ],
+          "overall": 93.7,
+          "lead": 93.3,
+          "switch": 88.2,
+          "closer": 92.9,
+          "moveset": [
+            "Sand Attack",
+            "Air Cutter",
+            "Iron Head"
+          ],
+          "stats": {
+            "product": 4522,
+            "atk": 137.8,
+            "def": 170,
+            "hp": 193
+          }
+        },
+        {
+          "name": "Clefable",
+          "speciesId": "clefable",
+          "types": [
+            "fairy"
+          ],
+          "overall": 93.4,
+          "lead": 94.3,
+          "switch": 90.8,
+          "closer": 87.5,
+          "moveset": [
+            "Fairy Wind",
+            "Mystical Fire",
+            "Moonblast"
+          ],
+          "stats": {
+            "product": 4145,
+            "atk": 150.6,
+            "def": 144,
+            "hp": 191
+          }
+        },
+        {
+          "name": "Zygarde (Complete Forme)",
+          "speciesId": "zygarde_complete",
+          "types": [
+            "dragon",
+            "ground"
+          ],
+          "overall": 93.2,
+          "lead": 93.3,
+          "switch": 75.2,
+          "closer": 84,
+          "moveset": [
+            "Dragon Tail",
+            "Crunch",
+            "Bulldoze"
+          ],
+          "stats": {
+            "product": 4834,
+            "atk": 128.9,
+            "def": 142,
+            "hp": 264
+          }
+        },
+        {
+          "name": "Corviknight (Shadow)",
+          "speciesId": "corviknight_shadow",
+          "types": [
+            "flying",
+            "steel"
+          ],
+          "overall": 93,
+          "lead": 90.1,
+          "switch": 91.1,
+          "closer": 90.2,
+          "moveset": [
+            "Sand Attack",
+            "Air Cutter",
+            "Payback"
+          ],
+          "stats": {
+            "product": 4522,
+            "atk": 137.8,
+            "def": 170,
+            "hp": 193
+          }
+        },
+        {
+          "name": "Florges",
+          "speciesId": "florges",
+          "types": [
+            "fairy"
+          ],
+          "overall": 92.7,
+          "lead": 91.7,
+          "switch": 86.6,
+          "closer": 84.5,
+          "moveset": [
+            "Fairy Wind",
+            "Chilling Water",
+            "Moonblast"
+          ],
+          "stats": {
+            "product": 4037,
+            "atk": 154,
+            "def": 183.2,
+            "hp": 143
+          }
+        },
+        {
+          "name": "Virizion",
+          "speciesId": "virizion",
+          "types": [
+            "grass",
+            "fighting"
+          ],
+          "overall": 92.3,
+          "lead": 92.3,
+          "switch": 92.3,
+          "closer": 92.3,
+          "moveset": [
+            "Double Kick",
+            "Leaf Blade",
+            "Sacred Sword"
+          ],
+          "stats": {
+            "product": 4260,
+            "atk": 146,
+            "def": 180,
+            "hp": 162
+          }
+        },
+        {
+          "name": "Feraligatr (Shadow)",
+          "speciesId": "feraligatr_shadow",
+          "types": [
+            "water"
+          ],
+          "overall": 92.2,
+          "lead": 83.3,
+          "switch": 90,
+          "closer": 88.2,
+          "moveset": [
+            "Shadow Claw",
+            "Hydro Cannon",
+            "Ice Beam"
+          ],
+          "stats": {
+            "product": 3912,
+            "atk": 159.1,
+            "def": 154.5,
+            "hp": 159
+          }
+        },
+        {
+          "name": "Mimikyu (Busted)",
+          "speciesId": "mimikyu",
+          "types": [
+            "ghost",
+            "fairy"
+          ],
+          "overall": 92.2,
+          "lead": 100,
+          "switch": 100,
+          "closer": 100,
+          "moveset": [
+            "Shadow Claw",
+            "Shadow Sneak",
+            "Play Rough"
+          ],
+          "stats": {
+            "product": 3876,
+            "atk": 159.6,
+            "def": 179.8,
+            "hp": 135
+          }
+        },
+        {
+          "name": "Muk (Alolan)",
+          "speciesId": "muk_alolan",
+          "types": [
+            "poison",
+            "dark"
+          ],
+          "overall": 92.2,
+          "lead": 90.1,
+          "switch": 84.6,
+          "closer": 86.5,
+          "moveset": [
+            "Poison Jab",
+            "Brutal Swing",
+            "Ice Punch"
+          ],
+          "stats": {
+            "product": 4142,
+            "atk": 149.9,
+            "def": 144.5,
+            "hp": 191
+          }
+        }
+      ],
+      "teams": {
+        "balanced": {
+          "lead": {
+            "name": "Seismitoad",
+            "speciesId": "seismitoad",
+            "types": [
+              "water",
+              "ground"
+            ],
+            "overall": 91.7,
+            "lead": 91.5,
+            "switch": 87.7,
+            "closer": 84.8,
+            "moveset": [
+              "Mud Shot",
+              "Earth Power",
+              "Icy Wind"
+            ],
+            "stats": {
+              "product": 4043,
+              "atk": 154.1,
+              "def": 132.4,
+              "hp": 198
+            }
+          },
+          "switch": {
+            "name": "Jellicent",
+            "speciesId": "jellicent",
+            "types": [
+              "water",
+              "ghost"
+            ],
+            "overall": 91.2,
+            "lead": 85.6,
+            "switch": 91.2,
+            "closer": 89.7,
+            "moveset": [
+              "Hex",
+              "Surf",
+              "Shadow Ball"
+            ],
+            "stats": {
+              "product": 4410,
+              "atk": 141.5,
+              "def": 158.9,
+              "hp": 196
+            }
+          },
+          "closer": {
+            "name": "Corviknight",
+            "speciesId": "corviknight",
+            "types": [
+              "flying",
+              "steel"
+            ],
+            "overall": 93.7,
+            "lead": 93.3,
+            "switch": 88.2,
+            "closer": 92.9,
+            "moveset": [
+              "Sand Attack",
+              "Air Cutter",
+              "Iron Head"
+            ],
+            "stats": {
+              "product": 4522,
+              "atk": 137.8,
+              "def": 170,
+              "hp": 193
+            }
+          },
+          "team_score": 70.6,
+          "meta_coverage_pct": 55.0,
+          "shared_counter_penalty": 2
+        },
+        "meta": {
+          "lead": {
+            "name": "Clefable",
+            "speciesId": "clefable",
+            "types": [
+              "fairy"
+            ],
+            "overall": 93.4,
+            "lead": 94.3,
+            "switch": 90.8,
+            "closer": 87.5,
+            "moveset": [
+              "Fairy Wind",
+              "Mystical Fire",
+              "Moonblast"
+            ],
+            "stats": {
+              "product": 4145,
+              "atk": 150.6,
+              "def": 144,
+              "hp": 191
+            }
+          },
+          "switch": {
+            "name": "Tinkaton",
+            "speciesId": "tinkaton",
+            "types": [
+              "fairy",
+              "steel"
+            ],
+            "overall": 94.9,
+            "lead": 91.1,
+            "switch": 83.1,
+            "closer": 95.2,
+            "moveset": [
+              "Fairy Wind",
+              "Gigaton Hammer",
+              "Bulldoze"
+            ],
+            "stats": {
+              "product": 4429,
+              "atk": 140.3,
+              "def": 177.3,
+              "hp": 178
+            }
+          },
+          "closer": {
+            "name": "Zygarde (Complete Forme)",
+            "speciesId": "zygarde_complete",
+            "types": [
+              "dragon",
+              "ground"
+            ],
+            "overall": 93.2,
+            "lead": 93.3,
+            "switch": 75.2,
+            "closer": 84,
+            "moveset": [
+              "Dragon Tail",
+              "Crunch",
+              "Bulldoze"
+            ],
+            "stats": {
+              "product": 4834,
+              "atk": 128.9,
+              "def": 142,
+              "hp": 264
+            }
+          },
+          "team_score": 67.5,
+          "meta_coverage_pct": 55.0,
+          "shared_counter_penalty": 4
+        },
+        "spice": {
+          "lead": {
+            "name": "Seismitoad",
+            "speciesId": "seismitoad",
+            "types": [
+              "water",
+              "ground"
+            ],
+            "overall": 91.7,
+            "lead": 91.5,
+            "switch": 87.7,
+            "closer": 84.8,
+            "moveset": [
+              "Mud Shot",
+              "Earth Power",
+              "Icy Wind"
+            ],
+            "stats": {
+              "product": 4043,
+              "atk": 154.1,
+              "def": 132.4,
+              "hp": 198
+            }
+          },
+          "switch": {
+            "name": "Lapras",
+            "speciesId": "lapras",
+            "types": [
+              "water",
+              "ice"
+            ],
+            "overall": 90.4,
+            "lead": 91.5,
+            "switch": 88.3,
+            "closer": 90,
+            "moveset": [
+              "Psywave",
+              "Sparkling Aria",
+              "Ice Beam"
+            ],
+            "stats": {
+              "product": 4638,
+              "atk": 133.9,
+              "def": 149.8,
+              "hp": 231
+            }
+          },
+          "closer": {
+            "name": "Virizion",
+            "speciesId": "virizion",
+            "types": [
+              "grass",
+              "fighting"
+            ],
+            "overall": 92.3,
+            "lead": 92.3,
+            "switch": 92.3,
+            "closer": 92.3,
+            "moveset": [
+              "Double Kick",
+              "Leaf Blade",
+              "Sacred Sword"
+            ],
+            "stats": {
+              "product": 4260,
+              "atk": 146,
+              "def": 180,
+              "hp": 162
+            }
+          },
+          "team_score": 68.4,
+          "meta_coverage_pct": 50.0,
+          "shared_counter_penalty": 2
+        }
+      }
+    },
+    "master": {
+      "label": "Master League",
+      "cp_cap": null,
+      "pool_size_top40": 120,
+      "top_10": [
+        {
+          "name": "Palkia (Origin)",
+          "speciesId": "palkia_origin",
+          "types": [
+            "water",
+            "dragon"
+          ],
+          "overall": 98.3,
+          "lead": 94.1,
+          "switch": 100,
+          "closer": 91.3,
+          "moveset": [
+            "Dragon Breath",
+            "Aqua Tail",
+            "Spacial Rend"
+          ],
+          "stats": {
+            "product": 8650,
+            "atk": 252.9,
+            "def": 199.9,
+            "hp": 171
+          }
+        },
+        {
+          "name": "Zacian (Crowned Sword)",
+          "speciesId": "zacian_crowned_sword",
+          "types": [
+            "fairy",
+            "steel"
+          ],
+          "overall": 97.1,
+          "lead": 86.3,
+          "switch": 61.9,
+          "closer": 94.3,
+          "moveset": [
+            "Metal Claw",
+            "Close Combat",
+            "Behemoth Blade"
+          ],
+          "stats": {
+            "product": 10809,
+            "atk": 291.5,
+            "def": 214.2,
+            "hp": 173
+          }
+        },
+        {
+          "name": "Kyurem (White)",
+          "speciesId": "kyurem_white",
+          "types": [
+            "dragon",
+            "ice"
+          ],
+          "overall": 93.9,
+          "lead": 93.5,
+          "switch": 86.1,
+          "closer": 89.3,
+          "moveset": [
+            "Dragon Breath",
+            "Fusion Flare",
+            "Ice Burn"
+          ],
+          "stats": {
+            "product": 9905,
+            "atk": 273,
+            "def": 166.3,
+            "hp": 218
+          }
+        },
+        {
+          "name": "Metagross",
+          "speciesId": "metagross",
+          "types": [
+            "steel",
+            "psychic"
+          ],
+          "overall": 93.9,
+          "lead": 94.7,
+          "switch": 91.7,
+          "closer": 95.5,
+          "moveset": [
+            "Shadow Claw",
+            "Meteor Mash",
+            "Earthquake"
+          ],
+          "stats": {
+            "product": 8027,
+            "atk": 228.5,
+            "def": 204.1,
+            "hp": 172
+          }
+        },
+        {
+          "name": "Kyogre",
+          "speciesId": "kyogre",
+          "types": [
+            "water"
+          ],
+          "overall": 93.8,
+          "lead": 86.1,
+          "switch": 54.8,
+          "closer": 98.1,
+          "moveset": [
+            "Waterfall",
+            "Avalanche",
+            "Origin Pulse"
+          ],
+          "stats": {
+            "product": 8998,
+            "atk": 239.4,
+            "def": 204.1,
+            "hp": 184
+          }
+        },
+        {
+          "name": "Zygarde (Complete Forme)",
+          "speciesId": "zygarde_complete",
+          "types": [
+            "dragon",
+            "ground"
+          ],
+          "overall": 93.3,
+          "lead": 90.2,
+          "switch": 73.5,
+          "closer": 83.4,
+          "moveset": [
+            "Dragon Tail",
+            "Crunch",
+            "Bulldoze"
+          ],
+          "stats": {
+            "product": 10575,
+            "atk": 167.2,
+            "def": 186.5,
+            "hp": 339
+          }
+        },
+        {
+          "name": "Dialga (Origin)",
+          "speciesId": "dialga_origin",
+          "types": [
+            "steel",
+            "dragon"
+          ],
+          "overall": 93.2,
+          "lead": 91.4,
+          "switch": 68.2,
+          "closer": 93.5,
+          "moveset": [
+            "Dragon Breath",
+            "Roar Of Time",
+            "Iron Head"
+          ],
+          "stats": {
+            "product": 8887,
+            "atk": 239.4,
+            "def": 201.6,
+            "hp": 184
+          }
+        },
+        {
+          "name": "Reshiram",
+          "speciesId": "reshiram",
+          "types": [
+            "dragon",
+            "fire"
+          ],
+          "overall": 93,
+          "lead": 92.6,
+          "switch": 100,
+          "closer": 91.7,
+          "moveset": [
+            "Dragon Breath",
+            "Fusion Flare",
+            "Draco Meteor"
+          ],
+          "stats": {
+            "product": 8515,
+            "atk": 243.6,
+            "def": 189.9,
+            "hp": 184
+          }
+        },
+        {
+          "name": "Reshiram (Shadow)",
+          "speciesId": "reshiram_shadow",
+          "types": [
+            "dragon",
+            "fire"
+          ],
+          "overall": 92.2,
+          "lead": 87.7,
+          "switch": 99.1,
+          "closer": 92.2,
+          "moveset": [
+            "Dragon Breath",
+            "Fusion Flare",
+            "Draco Meteor"
+          ],
+          "stats": {
+            "product": 8515,
+            "atk": 243.6,
+            "def": 189.9,
+            "hp": 184
+          }
+        },
+        {
+          "name": "Kyurem (Black)",
+          "speciesId": "kyurem_black",
+          "types": [
+            "dragon",
+            "ice"
+          ],
+          "overall": 92,
+          "lead": 79,
+          "switch": 72.2,
+          "closer": 86.7,
+          "moveset": [
+            "Dragon Tail",
+            "Freeze Shock",
+            "Fusion Bolt"
+          ],
+          "stats": {
+            "product": 9905,
+            "atk": 273,
+            "def": 166.3,
+            "hp": 218
+          }
+        }
+      ],
+      "teams": {
+        "balanced": {
+          "lead": {
+            "name": "Marshadow",
+            "speciesId": "marshadow",
+            "types": [
+              "fighting",
+              "ghost"
+            ],
+            "overall": 88.9,
+            "lead": 100,
+            "switch": 86.6,
+            "closer": 83.3,
+            "moveset": [
+              "Shadow Claw",
+              "Close Combat",
+              "Rock Slide"
+            ],
+            "stats": {
+              "product": 7539,
+              "atk": 235.2,
+              "def": 172.2,
+              "hp": 186
+            }
+          },
+          "switch": {
+            "name": "Palkia (Origin)",
+            "speciesId": "palkia_origin",
+            "types": [
+              "water",
+              "dragon"
+            ],
+            "overall": 98.3,
+            "lead": 94.1,
+            "switch": 100,
+            "closer": 91.3,
+            "moveset": [
+              "Dragon Breath",
+              "Aqua Tail",
+              "Spacial Rend"
+            ],
+            "stats": {
+              "product": 8650,
+              "atk": 252.9,
+              "def": 199.9,
+              "hp": 171
+            }
+          },
+          "closer": {
+            "name": "Dialga (Origin)",
+            "speciesId": "dialga_origin",
+            "types": [
+              "steel",
+              "dragon"
+            ],
+            "overall": 93.2,
+            "lead": 91.4,
+            "switch": 68.2,
+            "closer": 93.5,
+            "moveset": [
+              "Dragon Breath",
+              "Roar Of Time",
+              "Iron Head"
+            ],
+            "stats": {
+              "product": 8887,
+              "atk": 239.4,
+              "def": 201.6,
+              "hp": 184
+            }
+          },
+          "team_score": 69.8,
+          "meta_coverage_pct": 45.0,
+          "shared_counter_penalty": 1
+        },
+        "meta": {
+          "lead": {
+            "name": "Palkia (Origin)",
+            "speciesId": "palkia_origin",
+            "types": [
+              "water",
+              "dragon"
+            ],
+            "overall": 98.3,
+            "lead": 94.1,
+            "switch": 100,
+            "closer": 91.3,
+            "moveset": [
+              "Dragon Breath",
+              "Aqua Tail",
+              "Spacial Rend"
+            ],
+            "stats": {
+              "product": 8650,
+              "atk": 252.9,
+              "def": 199.9,
+              "hp": 171
+            }
+          },
+          "switch": {
+            "name": "Dialga (Origin)",
+            "speciesId": "dialga_origin",
+            "types": [
+              "steel",
+              "dragon"
+            ],
+            "overall": 93.2,
+            "lead": 91.4,
+            "switch": 68.2,
+            "closer": 93.5,
+            "moveset": [
+              "Dragon Breath",
+              "Roar Of Time",
+              "Iron Head"
+            ],
+            "stats": {
+              "product": 8887,
+              "atk": 239.4,
+              "def": 201.6,
+              "hp": 184
+            }
+          },
+          "closer": {
+            "name": "Zacian (Crowned Sword)",
+            "speciesId": "zacian_crowned_sword",
+            "types": [
+              "fairy",
+              "steel"
+            ],
+            "overall": 97.1,
+            "lead": 86.3,
+            "switch": 61.9,
+            "closer": 94.3,
+            "moveset": [
+              "Metal Claw",
+              "Close Combat",
+              "Behemoth Blade"
+            ],
+            "stats": {
+              "product": 10809,
+              "atk": 291.5,
+              "def": 214.2,
+              "hp": 173
+            }
+          },
+          "team_score": 71.5,
+          "meta_coverage_pct": 45.0,
+          "shared_counter_penalty": 1
+        },
+        "spice": {
+          "lead": {
+            "name": "Lunala",
+            "speciesId": "lunala",
+            "types": [
+              "psychic",
+              "ghost"
+            ],
+            "overall": 92,
+            "lead": 92.3,
+            "switch": 87,
+            "closer": 89.5,
+            "moveset": [
+              "Shadow Claw",
+              "Shadow Ball",
+              "Moonblast"
+            ],
+            "stats": {
+              "product": 9190,
+              "atk": 226.8,
+              "def": 173.1,
+              "hp": 234
+            }
+          },
+          "switch": {
+            "name": "Reshiram (Shadow)",
+            "speciesId": "reshiram_shadow",
+            "types": [
+              "dragon",
+              "fire"
+            ],
+            "overall": 92.2,
+            "lead": 87.7,
+            "switch": 99.1,
+            "closer": 92.2,
+            "moveset": [
+              "Dragon Breath",
+              "Fusion Flare",
+              "Draco Meteor"
+            ],
+            "stats": {
+              "product": 8515,
+              "atk": 243.6,
+              "def": 189.9,
+              "hp": 184
+            }
+          },
+          "closer": {
+            "name": "Dialga (Origin)",
+            "speciesId": "dialga_origin",
+            "types": [
+              "steel",
+              "dragon"
+            ],
+            "overall": 93.2,
+            "lead": 91.4,
+            "switch": 68.2,
+            "closer": 93.5,
+            "moveset": [
+              "Dragon Breath",
+              "Roar Of Time",
+              "Iron Head"
+            ],
+            "stats": {
+              "product": 8887,
+              "atk": 239.4,
+              "def": 201.6,
+              "hp": 184
+            }
+          },
+          "team_score": 67.0,
+          "meta_coverage_pct": 50.0,
+          "shared_counter_penalty": 3
+        }
+      }
+    },
+    "mega_great": {
+      "label": "Great League: Mega Edition",
+      "cp_cap": 1500,
+      "pool_size_top40": 120,
+      "top_10": [
+        {
+          "name": "Sableye (Mega)",
+          "speciesId": "sableye_mega",
+          "types": [
+            "dark",
+            "ghost"
+          ],
+          "overall": 94.3,
+          "lead": 89.1,
+          "switch": 92.8,
+          "closer": 86.8,
+          "moveset": [
+            "Shadow Claw",
+            "Foul Play",
+            "Dazzling Gleam",
+            "Night Shade Plus"
+          ],
+          "stats": {
+            "product": 2002,
+            "atk": 111.5,
+            "def": 164.7,
+            "hp": 109
+          }
+        },
+        {
+          "name": "Melmetal",
+          "speciesId": "melmetal",
+          "types": [
+            "steel"
+          ],
+          "overall": 93.9,
+          "lead": 87,
+          "switch": 90.2,
+          "closer": 84.9,
+          "moveset": [
+            "Thunder Shock",
+            "Double Iron Bash",
+            "Dynamic Punch"
+          ],
+          "stats": {
+            "product": 1858,
+            "atk": 120.9,
+            "def": 105.1,
+            "hp": 146
+          }
+        },
+        {
+          "name": "Mimikyu (Busted)",
+          "speciesId": "mimikyu",
+          "types": [
+            "ghost",
+            "fairy"
+          ],
+          "overall": 93.6,
+          "lead": 100,
+          "switch": 100,
+          "closer": 100,
+          "moveset": [
+            "Shadow Claw",
+            "Shadow Sneak",
+            "Play Rough"
+          ],
+          "stats": {
+            "product": 1840,
+            "atk": 120.8,
+            "def": 142.2,
+            "hp": 107
+          }
+        },
+        {
+          "name": "Clefable",
+          "speciesId": "clefable",
+          "types": [
+            "fairy"
+          ],
+          "overall": 92.8,
+          "lead": 92.4,
+          "switch": 90.5,
+          "closer": 85,
+          "moveset": [
+            "Fairy Wind",
+            "Mystical Fire",
+            "Moonblast"
+          ],
+          "stats": {
+            "product": 1922,
+            "atk": 116.5,
+            "def": 112.1,
+            "hp": 147
+          }
+        },
+        {
+          "name": "Ninetales (Shadow)",
+          "speciesId": "ninetales_shadow",
+          "types": [
+            "fire"
+          ],
+          "overall": 92.3,
+          "lead": 83.4,
+          "switch": 86.8,
+          "closer": 81.1,
+          "moveset": [
+            "Ember",
+            "Weather Ball Fire",
+            "Energy Ball"
+          ],
+          "stats": {
+            "product": 1954,
+            "atk": 114.3,
+            "def": 135.5,
+            "hp": 126
+          }
+        },
+        {
+          "name": "Cramorant",
+          "speciesId": "cramorant",
+          "types": [
+            "flying",
+            "water"
+          ],
+          "overall": 92.2,
+          "lead": 92.2,
+          "switch": 92.2,
+          "closer": 82.7,
+          "moveset": [
+            "Peck",
+            "Surf",
+            "Fly"
+          ],
+          "stats": {
+            "product": 1852,
+            "atk": 121.2,
+            "def": 121.2,
+            "hp": 126
+          }
+        },
+        {
+          "name": "Altaria",
+          "speciesId": "altaria",
+          "types": [
+            "dragon",
+            "flying"
+          ],
+          "overall": 92.1,
+          "lead": 84.5,
+          "switch": 92.1,
+          "closer": 80.8,
+          "moveset": [
+            "Dragon Breath",
+            "Moonblast",
+            "Flamethrower"
+          ],
+          "stats": {
+            "product": 2168,
+            "atk": 103.4,
+            "def": 151.9,
+            "hp": 138
+          }
+        },
+        {
+          "name": "Florges",
+          "speciesId": "florges",
+          "types": [
+            "fairy"
+          ],
+          "overall": 92.1,
+          "lead": 90.8,
+          "switch": 83.5,
+          "closer": 83.6,
+          "moveset": [
+            "Fairy Wind",
+            "Chilling Water",
+            "Moonblast"
+          ],
+          "stats": {
+            "product": 1870,
+            "atk": 120,
+            "def": 141.5,
+            "hp": 110
+          }
+        },
+        {
+          "name": "Corsola (Galarian)",
+          "speciesId": "corsola_galarian",
+          "types": [
+            "ghost"
+          ],
+          "overall": 91.6,
+          "lead": 87.7,
+          "switch": 77,
+          "closer": 86.3,
+          "moveset": [
+            "Astonish",
+            "Night Shade",
+            "Power Gem"
+          ],
+          "stats": {
+            "product": 2252,
+            "atk": 99.3,
+            "def": 163,
+            "hp": 139
+          }
+        },
+        {
+          "name": "Tinkaton",
+          "speciesId": "tinkaton",
+          "types": [
+            "fairy",
+            "steel"
+          ],
+          "overall": 91.6,
+          "lead": 86.7,
+          "switch": 91.6,
+          "closer": 91.2,
+          "moveset": [
+            "Fairy Wind",
+            "Gigaton Hammer",
+            "Bulldoze"
+          ],
+          "stats": {
+            "product": 2110,
+            "atk": 106.2,
+            "def": 140.9,
+            "hp": 141
+          }
+        }
+      ],
+      "teams": {
+        "balanced": {
+          "lead": {
+            "name": "Florges",
+            "speciesId": "florges",
+            "types": [
+              "fairy"
+            ],
+            "overall": 92.1,
+            "lead": 90.8,
+            "switch": 83.5,
+            "closer": 83.6,
+            "moveset": [
+              "Fairy Wind",
+              "Chilling Water",
+              "Moonblast"
+            ],
+            "stats": {
+              "product": 1870,
+              "atk": 120,
+              "def": 141.5,
+              "hp": 110
+            }
+          },
+          "switch": {
+            "name": "Sableye (Mega)",
+            "speciesId": "sableye_mega",
+            "types": [
+              "dark",
+              "ghost"
+            ],
+            "overall": 94.3,
+            "lead": 89.1,
+            "switch": 92.8,
+            "closer": 86.8,
+            "moveset": [
+              "Shadow Claw",
+              "Foul Play",
+              "Dazzling Gleam",
+              "Night Shade Plus"
+            ],
+            "stats": {
+              "product": 2002,
+              "atk": 111.5,
+              "def": 164.7,
+              "hp": 109
+            }
+          },
+          "closer": {
+            "name": "Stunfisk (Galarian)",
+            "speciesId": "stunfisk_galarian",
+            "types": [
+              "ground",
+              "steel"
+            ],
+            "overall": 91.1,
+            "lead": 90.7,
+            "switch": 78.7,
+            "closer": 89.9,
+            "moveset": [
+              "Mud Shot",
+              "Rock Slide",
+              "Earthquake"
+            ],
+            "stats": {
+              "product": 2212,
+              "atk": 101.4,
+              "def": 126.6,
+              "hp": 172
+            }
+          },
+          "team_score": 71.0,
+          "meta_coverage_pct": 50.0,
+          "shared_counter_penalty": 1
+        },
+        "meta": {
+          "lead": {
+            "name": "Florges",
+            "speciesId": "florges",
+            "types": [
+              "fairy"
+            ],
+            "overall": 92.1,
+            "lead": 90.8,
+            "switch": 83.5,
+            "closer": 83.6,
+            "moveset": [
+              "Fairy Wind",
+              "Chilling Water",
+              "Moonblast"
+            ],
+            "stats": {
+              "product": 1870,
+              "atk": 120,
+              "def": 141.5,
+              "hp": 110
+            }
+          },
+          "switch": {
+            "name": "Sableye (Mega)",
+            "speciesId": "sableye_mega",
+            "types": [
+              "dark",
+              "ghost"
+            ],
+            "overall": 94.3,
+            "lead": 89.1,
+            "switch": 92.8,
+            "closer": 86.8,
+            "moveset": [
+              "Shadow Claw",
+              "Foul Play",
+              "Dazzling Gleam",
+              "Night Shade Plus"
+            ],
+            "stats": {
+              "product": 2002,
+              "atk": 111.5,
+              "def": 164.7,
+              "hp": 109
+            }
+          },
+          "closer": {
+            "name": "Melmetal",
+            "speciesId": "melmetal",
+            "types": [
+              "steel"
+            ],
+            "overall": 93.9,
+            "lead": 87,
+            "switch": 90.2,
+            "closer": 84.9,
+            "moveset": [
+              "Thunder Shock",
+              "Double Iron Bash",
+              "Dynamic Punch"
+            ],
+            "stats": {
+              "product": 1858,
+              "atk": 120.9,
+              "def": 105.1,
+              "hp": 146
+            }
+          },
+          "team_score": 67.8,
+          "meta_coverage_pct": 45.0,
+          "shared_counter_penalty": 2
+        },
+        "spice": {
+          "lead": {
+            "name": "Florges",
+            "speciesId": "florges",
+            "types": [
+              "fairy"
+            ],
+            "overall": 92.1,
+            "lead": 90.8,
+            "switch": 83.5,
+            "closer": 83.6,
+            "moveset": [
+              "Fairy Wind",
+              "Chilling Water",
+              "Moonblast"
+            ],
+            "stats": {
+              "product": 1870,
+              "atk": 120,
+              "def": 141.5,
+              "hp": 110
+            }
+          },
+          "switch": {
+            "name": "Cramorant",
+            "speciesId": "cramorant",
+            "types": [
+              "flying",
+              "water"
+            ],
+            "overall": 92.2,
+            "lead": 92.2,
+            "switch": 92.2,
+            "closer": 82.7,
+            "moveset": [
+              "Peck",
+              "Surf",
+              "Fly"
+            ],
+            "stats": {
+              "product": 1852,
+              "atk": 121.2,
+              "def": 121.2,
+              "hp": 126
+            }
+          },
+          "closer": {
+            "name": "Stunfisk (Galarian)",
+            "speciesId": "stunfisk_galarian",
+            "types": [
+              "ground",
+              "steel"
+            ],
+            "overall": 91.1,
+            "lead": 90.7,
+            "switch": 78.7,
+            "closer": 89.9,
+            "moveset": [
+              "Mud Shot",
+              "Rock Slide",
+              "Earthquake"
+            ],
+            "stats": {
+              "product": 2212,
+              "atk": 101.4,
+              "def": 126.6,
+              "hp": 172
+            }
+          },
+          "team_score": 68.6,
+          "meta_coverage_pct": 50.0,
+          "shared_counter_penalty": 2
+        }
+      }
+    },
+    "mega_ultra": {
+      "label": "Ultra League: Mega Edition",
+      "cp_cap": 2500,
+      "pool_size_top40": 120,
+      "top_10": [
+        {
+          "name": "Tinkaton",
+          "speciesId": "tinkaton",
+          "types": [
+            "fairy",
+            "steel"
+          ],
+          "overall": 95.6,
+          "lead": 91.5,
+          "switch": 83.8,
+          "closer": 94.7,
+          "moveset": [
+            "Fairy Wind",
+            "Gigaton Hammer",
+            "Bulldoze"
+          ],
+          "stats": {
+            "product": 4429,
+            "atk": 140.3,
+            "def": 177.3,
+            "hp": 178
+          }
+        },
+        {
+          "name": "Clefable",
+          "speciesId": "clefable",
+          "types": [
+            "fairy"
+          ],
+          "overall": 93.7,
+          "lead": 95,
+          "switch": 91.5,
+          "closer": 87.7,
+          "moveset": [
+            "Fairy Wind",
+            "Mystical Fire",
+            "Moonblast"
+          ],
+          "stats": {
+            "product": 4145,
+            "atk": 150.6,
+            "def": 144,
+            "hp": 191
+          }
+        },
+        {
+          "name": "Corviknight",
+          "speciesId": "corviknight",
+          "types": [
+            "flying",
+            "steel"
+          ],
+          "overall": 93.6,
+          "lead": 92.3,
+          "switch": 87.4,
+          "closer": 92,
+          "moveset": [
+            "Sand Attack",
+            "Air Cutter",
+            "Iron Head"
+          ],
+          "stats": {
+            "product": 4522,
+            "atk": 137.8,
+            "def": 170,
+            "hp": 193
+          }
+        },
+        {
+          "name": "Muk (Alolan)",
+          "speciesId": "muk_alolan",
+          "types": [
+            "poison",
+            "dark"
+          ],
+          "overall": 93.1,
+          "lead": 90.2,
+          "switch": 85.1,
+          "closer": 86.2,
+          "moveset": [
+            "Poison Jab",
+            "Brutal Swing",
+            "Ice Punch"
+          ],
+          "stats": {
+            "product": 4142,
+            "atk": 149.9,
+            "def": 144.5,
+            "hp": 191
+          }
+        },
+        {
+          "name": "Zygarde (Complete Forme)",
+          "speciesId": "zygarde_complete",
+          "types": [
+            "dragon",
+            "ground"
+          ],
+          "overall": 93.1,
+          "lead": 92.4,
+          "switch": 75.1,
+          "closer": 84.1,
+          "moveset": [
+            "Dragon Tail",
+            "Crunch",
+            "Bulldoze"
+          ],
+          "stats": {
+            "product": 4834,
+            "atk": 128.9,
+            "def": 142,
+            "hp": 264
+          }
+        },
+        {
+          "name": "Florges",
+          "speciesId": "florges",
+          "types": [
+            "fairy"
+          ],
+          "overall": 93,
+          "lead": 92.4,
+          "switch": 87.2,
+          "closer": 85.2,
+          "moveset": [
+            "Fairy Wind",
+            "Chilling Water",
+            "Moonblast"
+          ],
+          "stats": {
+            "product": 4037,
+            "atk": 154,
+            "def": 183.2,
+            "hp": 143
+          }
+        },
+        {
+          "name": "Corviknight (Shadow)",
+          "speciesId": "corviknight_shadow",
+          "types": [
+            "flying",
+            "steel"
+          ],
+          "overall": 92.9,
+          "lead": 89.2,
+          "switch": 90.9,
+          "closer": 88.9,
+          "moveset": [
+            "Sand Attack",
+            "Air Cutter",
+            "Payback"
+          ],
+          "stats": {
+            "product": 4522,
+            "atk": 137.8,
+            "def": 170,
+            "hp": 193
+          }
+        },
+        {
+          "name": "Mimikyu (Busted)",
+          "speciesId": "mimikyu",
+          "types": [
+            "ghost",
+            "fairy"
+          ],
+          "overall": 92.2,
+          "lead": 100,
+          "switch": 100,
+          "closer": 100,
+          "moveset": [
+            "Shadow Claw",
+            "Shadow Sneak",
+            "Play Rough"
+          ],
+          "stats": {
+            "product": 3876,
+            "atk": 159.6,
+            "def": 179.8,
+            "hp": 135
+          }
+        },
+        {
+          "name": "Feraligatr",
+          "speciesId": "feraligatr",
+          "types": [
+            "water"
+          ],
+          "overall": 92.1,
+          "lead": 85.9,
+          "switch": 88.3,
+          "closer": 87.2,
+          "moveset": [
+            "Shadow Claw",
+            "Hydro Cannon",
+            "Ice Beam"
+          ],
+          "stats": {
+            "product": 3912,
+            "atk": 159.1,
+            "def": 154.5,
+            "hp": 159
+          }
+        },
+        {
+          "name": "Feraligatr (Shadow)",
+          "speciesId": "feraligatr_shadow",
+          "types": [
+            "water"
+          ],
+          "overall": 92.1,
+          "lead": 92.1,
+          "switch": 89.5,
+          "closer": 86.9,
+          "moveset": [
+            "Shadow Claw",
+            "Hydro Cannon",
+            "Ice Beam"
+          ],
+          "stats": {
+            "product": 3912,
+            "atk": 159.1,
+            "def": 154.5,
+            "hp": 159
+          }
+        }
+      ],
+      "teams": {
+        "balanced": {
+          "lead": {
+            "name": "Empoleon (Shadow)",
+            "speciesId": "empoleon_shadow",
+            "types": [
+              "water",
+              "steel"
+            ],
+            "overall": 91.5,
+            "lead": 91.5,
+            "switch": 83.5,
+            "closer": 84.7,
+            "moveset": [
+              "Metal Sound",
+              "Hydro Cannon",
+              "Drill Peck"
+            ],
+            "stats": {
+              "product": 3856,
+              "atk": 161.9,
+              "def": 150.7,
+              "hp": 158
+            }
+          },
+          "switch": {
+            "name": "Clefable",
+            "speciesId": "clefable",
+            "types": [
+              "fairy"
+            ],
+            "overall": 93.7,
+            "lead": 95,
+            "switch": 91.5,
+            "closer": 87.7,
+            "moveset": [
+              "Fairy Wind",
+              "Mystical Fire",
+              "Moonblast"
+            ],
+            "stats": {
+              "product": 4145,
+              "atk": 150.6,
+              "def": 144,
+              "hp": 191
+            }
+          },
+          "closer": {
+            "name": "Virizion",
+            "speciesId": "virizion",
+            "types": [
+              "grass",
+              "fighting"
+            ],
+            "overall": 91.9,
+            "lead": 91.9,
+            "switch": 91.9,
+            "closer": 91.9,
+            "moveset": [
+              "Double Kick",
+              "Leaf Blade",
+              "Sacred Sword"
+            ],
+            "stats": {
+              "product": 4260,
+              "atk": 146,
+              "def": 180,
+              "hp": 162
+            }
+          },
+          "team_score": 68.7,
+          "meta_coverage_pct": 55.0,
+          "shared_counter_penalty": 3
+        },
+        "meta": {
+          "lead": {
+            "name": "Clefable",
+            "speciesId": "clefable",
+            "types": [
+              "fairy"
+            ],
+            "overall": 93.7,
+            "lead": 95,
+            "switch": 91.5,
+            "closer": 87.7,
+            "moveset": [
+              "Fairy Wind",
+              "Mystical Fire",
+              "Moonblast"
+            ],
+            "stats": {
+              "product": 4145,
+              "atk": 150.6,
+              "def": 144,
+              "hp": 191
+            }
+          },
+          "switch": {
+            "name": "Virizion",
+            "speciesId": "virizion",
+            "types": [
+              "grass",
+              "fighting"
+            ],
+            "overall": 91.9,
+            "lead": 91.9,
+            "switch": 91.9,
+            "closer": 91.9,
+            "moveset": [
+              "Double Kick",
+              "Leaf Blade",
+              "Sacred Sword"
+            ],
+            "stats": {
+              "product": 4260,
+              "atk": 146,
+              "def": 180,
+              "hp": 162
+            }
+          },
+          "closer": {
+            "name": "Feraligatr",
+            "speciesId": "feraligatr",
+            "types": [
+              "water"
+            ],
+            "overall": 92.1,
+            "lead": 85.9,
+            "switch": 88.3,
+            "closer": 87.2,
+            "moveset": [
+              "Shadow Claw",
+              "Hydro Cannon",
+              "Ice Beam"
+            ],
+            "stats": {
+              "product": 3912,
+              "atk": 159.1,
+              "def": 154.5,
+              "hp": 159
+            }
+          },
+          "team_score": 69.3,
+          "meta_coverage_pct": 45.0,
+          "shared_counter_penalty": 1
+        },
+        "spice": {
+          "lead": {
+            "name": "Mimikyu (Busted)",
+            "speciesId": "mimikyu",
+            "types": [
+              "ghost",
+              "fairy"
+            ],
+            "overall": 92.2,
+            "lead": 100,
+            "switch": 100,
+            "closer": 100,
+            "moveset": [
+              "Shadow Claw",
+              "Shadow Sneak",
+              "Play Rough"
+            ],
+            "stats": {
+              "product": 3876,
+              "atk": 159.6,
+              "def": 179.8,
+              "hp": 135
+            }
+          },
+          "switch": {
+            "name": "Jellicent",
+            "speciesId": "jellicent",
+            "types": [
+              "water",
+              "ghost"
+            ],
+            "overall": 90.9,
+            "lead": 83.8,
+            "switch": 90.9,
+            "closer": 86.9,
+            "moveset": [
+              "Hex",
+              "Surf",
+              "Shadow Ball"
+            ],
+            "stats": {
+              "product": 4410,
+              "atk": 141.5,
+              "def": 158.9,
+              "hp": 196
+            }
+          },
+          "closer": {
+            "name": "Ampharos",
+            "speciesId": "ampharos",
+            "types": [
+              "electric"
+            ],
+            "overall": 91.1,
+            "lead": 83.7,
+            "switch": 71.6,
+            "closer": 91.1,
+            "moveset": [
+              "Volt Switch",
+              "Brutal Swing",
+              "Trailblaze"
+            ],
+            "stats": {
+              "product": 3814,
+              "atk": 163.7,
+              "def": 137.8,
+              "hp": 169
+            }
+          },
+          "team_score": 68.1,
+          "meta_coverage_pct": 55.0,
+          "shared_counter_penalty": 3
+        }
+      }
+    },
+    "mega_master": {
+      "label": "Master League: Mega Edition",
+      "cp_cap": null,
+      "pool_size_top40": 120,
+      "top_10": [
+        {
+          "name": "Kyogre (Primal)",
+          "speciesId": "kyogre_primal",
+          "types": [
+            "water"
+          ],
+          "overall": 99.5,
+          "lead": 97.9,
+          "switch": 69.9,
+          "closer": 100,
+          "moveset": [
+            "Waterfall",
+            "Avalanche",
+            "Thunder"
+          ],
+          "stats": {
+            "product": 14340,
+            "atk": 309.2,
+            "def": 237.8,
+            "hp": 195
+          }
+        },
+        {
+          "name": "Palkia (Origin)",
+          "speciesId": "palkia_origin",
+          "types": [
+            "water",
+            "dragon"
+          ],
+          "overall": 94.9,
+          "lead": 80,
+          "switch": 69.1,
+          "closer": 71.2,
+          "moveset": [
+            "Dragon Breath",
+            "Aqua Tail",
+            "Spacial Rend"
+          ],
+          "stats": {
+            "product": 8650,
+            "atk": 252.9,
+            "def": 199.9,
+            "hp": 171
+          }
+        },
+        {
+          "name": "Gyarados (Mega)",
+          "speciesId": "gyarados_mega",
+          "types": [
+            "water",
+            "dark"
+          ],
+          "overall": 93.9,
+          "lead": 93.8,
+          "switch": 96.5,
+          "closer": 83.6,
+          "moveset": [
+            "Dragon Breath",
+            "Aqua Tail",
+            "Crunch"
+          ],
+          "stats": {
+            "product": 11018,
+            "atk": 257.9,
+            "def": 220.1,
+            "hp": 194
+          }
+        },
+        {
+          "name": "Garchomp (Mega)",
+          "speciesId": "garchomp_mega",
+          "types": [
+            "dragon",
+            "ground"
+          ],
+          "overall": 93.2,
+          "lead": 100,
+          "switch": 100,
+          "closer": 78.8,
+          "moveset": [
+            "Dragon Tail",
+            "Earth Power",
+            "Twister"
+          ],
+          "stats": {
+            "product": 12618,
+            "atk": 297.4,
+            "def": 199.1,
+            "hp": 213
+          }
+        },
+        {
+          "name": "Zacian (Crowned Sword)",
+          "speciesId": "zacian_crowned_sword",
+          "types": [
+            "fairy",
+            "steel"
+          ],
+          "overall": 93,
+          "lead": 66.3,
+          "switch": 93,
+          "closer": 73.6,
+          "moveset": [
+            "Metal Claw",
+            "Close Combat",
+            "Behemoth Blade"
+          ],
+          "stats": {
+            "product": 10809,
+            "atk": 291.5,
+            "def": 214.2,
+            "hp": 173
+          }
+        },
+        {
+          "name": "Dragonite (Mega)",
+          "speciesId": "dragonite_mega",
+          "types": [
+            "dragon",
+            "flying"
+          ],
+          "overall": 92.4,
+          "lead": 96,
+          "switch": 88.4,
+          "closer": 86.1,
+          "moveset": [
+            "Dragon Breath",
+            "Thunder Punch",
+            "Super Power",
+            "Outrage Plus"
+          ],
+          "stats": {
+            "product": 11646,
+            "atk": 266.9,
+            "def": 229.5,
+            "hp": 190
+          }
+        },
+        {
+          "name": "Rayquaza (Mega)",
+          "speciesId": "rayquaza_mega",
+          "types": [
+            "dragon",
+            "flying"
+          ],
+          "overall": 92.3,
+          "lead": 95.8,
+          "switch": 85.7,
+          "closer": 88,
+          "moveset": [
+            "Dragon Tail",
+            "Breaking Swipe",
+            "Dragon Ascent"
+          ],
+          "stats": {
+            "product": 12643,
+            "atk": 329.3,
+            "def": 189,
+            "hp": 203
+          }
+        },
+        {
+          "name": "Groudon (Primal)",
+          "speciesId": "groudon_primal",
+          "types": [
+            "fire",
+            "ground"
+          ],
+          "overall": 92,
+          "lead": 86,
+          "switch": 53.5,
+          "closer": 97.9,
+          "moveset": [
+            "Dragon Tail",
+            "Precipice Blades",
+            "Fire Punch"
+          ],
+          "stats": {
+            "product": 14340,
+            "atk": 309.2,
+            "def": 237.8,
+            "hp": 195
+          }
+        },
+        {
+          "name": "Dialga (Origin)",
+          "speciesId": "dialga_origin",
+          "types": [
+            "steel",
+            "dragon"
+          ],
+          "overall": 91.6,
+          "lead": 81.1,
+          "switch": 74.2,
+          "closer": 76.9,
+          "moveset": [
+            "Dragon Breath",
+            "Roar Of Time",
+            "Iron Head"
+          ],
+          "stats": {
+            "product": 8887,
+            "atk": 239.4,
+            "def": 201.6,
+            "hp": 184
+          }
+        },
+        {
+          "name": "Mewtwo (Mega Y)",
+          "speciesId": "mewtwo_mega_y",
+          "types": [
+            "psychic"
+          ],
+          "overall": 90.7,
+          "lead": 91.2,
+          "switch": 89.7,
+          "closer": 89.4,
+          "moveset": [
+            "Psycho Cut",
+            "Psystrike",
+            "Thunderbolt",
+            "Future Sight Plus"
+          ],
+          "stats": {
+            "product": 15172,
+            "atk": 363.9,
+            "def": 202.3,
+            "hp": 206
+          }
+        }
+      ],
+      "teams": {
+        "balanced": {
+          "lead": {
+            "name": "Rayquaza (Mega)",
+            "speciesId": "rayquaza_mega",
+            "types": [
+              "dragon",
+              "flying"
+            ],
+            "overall": 92.3,
+            "lead": 95.8,
+            "switch": 85.7,
+            "closer": 88,
+            "moveset": [
+              "Dragon Tail",
+              "Breaking Swipe",
+              "Dragon Ascent"
+            ],
+            "stats": {
+              "product": 12643,
+              "atk": 329.3,
+              "def": 189,
+              "hp": 203
+            }
+          },
+          "switch": {
+            "name": "Zacian (Crowned Sword)",
+            "speciesId": "zacian_crowned_sword",
+            "types": [
+              "fairy",
+              "steel"
+            ],
+            "overall": 93,
+            "lead": 66.3,
+            "switch": 93,
+            "closer": 73.6,
+            "moveset": [
+              "Metal Claw",
+              "Close Combat",
+              "Behemoth Blade"
+            ],
+            "stats": {
+              "product": 10809,
+              "atk": 291.5,
+              "def": 214.2,
+              "hp": 173
+            }
+          },
+          "closer": {
+            "name": "Kyogre (Primal)",
+            "speciesId": "kyogre_primal",
+            "types": [
+              "water"
+            ],
+            "overall": 99.5,
+            "lead": 97.9,
+            "switch": 69.9,
+            "closer": 100,
+            "moveset": [
+              "Waterfall",
+              "Avalanche",
+              "Thunder"
+            ],
+            "stats": {
+              "product": 14340,
+              "atk": 309.2,
+              "def": 237.8,
+              "hp": 195
+            }
+          },
+          "team_score": 70.5,
+          "meta_coverage_pct": 50.0,
+          "shared_counter_penalty": 2
+        },
+        "meta": {
+          "lead": {
+            "name": "Kyogre (Primal)",
+            "speciesId": "kyogre_primal",
+            "types": [
+              "water"
+            ],
+            "overall": 99.5,
+            "lead": 97.9,
+            "switch": 69.9,
+            "closer": 100,
+            "moveset": [
+              "Waterfall",
+              "Avalanche",
+              "Thunder"
+            ],
+            "stats": {
+              "product": 14340,
+              "atk": 309.2,
+              "def": 237.8,
+              "hp": 195
+            }
+          },
+          "switch": {
+            "name": "Zacian (Crowned Sword)",
+            "speciesId": "zacian_crowned_sword",
+            "types": [
+              "fairy",
+              "steel"
+            ],
+            "overall": 93,
+            "lead": 66.3,
+            "switch": 93,
+            "closer": 73.6,
+            "moveset": [
+              "Metal Claw",
+              "Close Combat",
+              "Behemoth Blade"
+            ],
+            "stats": {
+              "product": 10809,
+              "atk": 291.5,
+              "def": 214.2,
+              "hp": 173
+            }
+          },
+          "closer": {
+            "name": "Rayquaza (Mega)",
+            "speciesId": "rayquaza_mega",
+            "types": [
+              "dragon",
+              "flying"
+            ],
+            "overall": 92.3,
+            "lead": 95.8,
+            "switch": 85.7,
+            "closer": 88,
+            "moveset": [
+              "Dragon Tail",
+              "Breaking Swipe",
+              "Dragon Ascent"
+            ],
+            "stats": {
+              "product": 12643,
+              "atk": 329.3,
+              "def": 189,
+              "hp": 203
+            }
+          },
+          "team_score": 70.5,
+          "meta_coverage_pct": 50.0,
+          "shared_counter_penalty": 2
+        },
+        "spice": {
+          "lead": {
+            "name": "Dragonite (Mega)",
+            "speciesId": "dragonite_mega",
+            "types": [
+              "dragon",
+              "flying"
+            ],
+            "overall": 92.4,
+            "lead": 96,
+            "switch": 88.4,
+            "closer": 86.1,
+            "moveset": [
+              "Dragon Breath",
+              "Thunder Punch",
+              "Super Power",
+              "Outrage Plus"
+            ],
+            "stats": {
+              "product": 11646,
+              "atk": 266.9,
+              "def": 229.5,
+              "hp": 190
+            }
+          },
+          "switch": {
+            "name": "Kyogre",
+            "speciesId": "kyogre",
+            "types": [
+              "water"
+            ],
+            "overall": 89.2,
+            "lead": 66.6,
+            "switch": 89.2,
+            "closer": 67.1,
+            "moveset": [
+              "Waterfall",
+              "Avalanche",
+              "Origin Pulse"
+            ],
+            "stats": {
+              "product": 8998,
+              "atk": 239.4,
+              "def": 204.1,
+              "hp": 184
+            }
+          },
+          "closer": {
+            "name": "Groudon (Primal)",
+            "speciesId": "groudon_primal",
+            "types": [
+              "fire",
+              "ground"
+            ],
+            "overall": 92,
+            "lead": 86,
+            "switch": 53.5,
+            "closer": 97.9,
+            "moveset": [
+              "Dragon Tail",
+              "Precipice Blades",
+              "Fire Punch"
+            ],
+            "stats": {
+              "product": 14340,
+              "atk": 309.2,
+              "def": 237.8,
+              "hp": 195
+            }
+          },
+          "team_score": 62.2,
+          "meta_coverage_pct": 50.0,
+          "shared_counter_penalty": 5
+        }
+      }
+    },
+    "mountain_cup": {
+      "label": "Mountain Cup (Great League Edition)",
+      "cp_cap": 1500,
+      "pool_size_top40": 326,
+      "top_10": [
+        {
+          "name": "Melmetal",
+          "speciesId": "melmetal",
+          "types": [
+            "steel"
+          ],
+          "overall": 93.9,
+          "lead": 93.9,
+          "switch": 93.9,
+          "closer": 93.9,
+          "moveset": [
+            "Thunder Shock",
+            "Double Iron Bash",
+            "Dynamic Punch"
+          ],
+          "stats": {
+            "product": 1858,
+            "atk": 120.9,
+            "def": 105.1,
+            "hp": 146
+          }
+        },
+        {
+          "name": "Quagsire",
+          "speciesId": "quagsire",
+          "types": [
+            "water",
+            "ground"
+          ],
+          "overall": 91.6,
+          "lead": 91.6,
+          "switch": 91.6,
+          "closer": 91.6,
+          "moveset": [
+            "Mud Shot",
+            "Aqua Tail",
+            "Stone Edge"
+          ],
+          "stats": {
+            "product": 2018,
+            "atk": 111.2,
+            "def": 112.6,
+            "hp": 161
+          }
+        },
+        {
+          "name": "Quagsire (Shadow)",
+          "speciesId": "quagsire_shadow",
+          "types": [
+            "water",
+            "ground"
+          ],
+          "overall": 91.6,
+          "lead": 91.6,
+          "switch": 91.6,
+          "closer": 91.6,
+          "moveset": [
+            "Mud Shot",
+            "Aqua Tail",
+            "Stone Edge"
+          ],
+          "stats": {
+            "product": 2018,
+            "atk": 111.2,
+            "def": 112.6,
+            "hp": 161
+          }
+        },
+        {
+          "name": "Corviknight",
+          "speciesId": "corviknight",
+          "types": [
+            "flying",
+            "steel"
+          ],
+          "overall": 91.5,
+          "lead": 91.5,
+          "switch": 91.5,
+          "closer": 91.5,
+          "moveset": [
+            "Sand Attack",
+            "Air Cutter",
+            "Iron Head"
+          ],
+          "stats": {
+            "product": 2097,
+            "atk": 106.9,
+            "def": 130.6,
+            "hp": 150
+          }
+        },
+        {
+          "name": "Stunfisk (Galarian)",
+          "speciesId": "stunfisk_galarian",
+          "types": [
+            "ground",
+            "steel"
+          ],
+          "overall": 91.5,
+          "lead": 91.5,
+          "switch": 91.5,
+          "closer": 91.5,
+          "moveset": [
+            "Mud Shot",
+            "Rock Slide",
+            "Earthquake"
+          ],
+          "stats": {
+            "product": 2212,
+            "atk": 101.4,
+            "def": 126.6,
+            "hp": 172
+          }
+        },
+        {
+          "name": "Marowak",
+          "speciesId": "marowak",
+          "types": [
+            "ground"
+          ],
+          "overall": 91.3,
+          "lead": 91.3,
+          "switch": 91.3,
+          "closer": 91.3,
+          "moveset": [
+            "Mud Slap",
+            "Bone Club",
+            "Rock Slide"
+          ],
+          "stats": {
+            "product": 2041,
+            "atk": 109.6,
+            "def": 148.8,
+            "hp": 125
+          }
+        },
+        {
+          "name": "Corviknight (Shadow)",
+          "speciesId": "corviknight_shadow",
+          "types": [
+            "flying",
+            "steel"
+          ],
+          "overall": 91.2,
+          "lead": 91.2,
+          "switch": 91.2,
+          "closer": 91.2,
+          "moveset": [
+            "Sand Attack",
+            "Air Cutter",
+            "Iron Head"
+          ],
+          "stats": {
+            "product": 2097,
+            "atk": 106.9,
+            "def": 130.6,
+            "hp": 150
+          }
+        },
+        {
+          "name": "Clodsire",
+          "speciesId": "clodsire",
+          "types": [
+            "poison",
+            "ground"
+          ],
+          "overall": 91.1,
+          "lead": 91.1,
+          "switch": 91.1,
+          "closer": 91.1,
+          "moveset": [
+            "Poison Sting",
+            "Earthquake",
+            "Stone Edge"
+          ],
+          "stats": {
+            "product": 2367,
+            "atk": 95,
+            "def": 119.7,
+            "hp": 208
+          }
+        },
+        {
+          "name": "Tinkaton",
+          "speciesId": "tinkaton",
+          "types": [
+            "fairy",
+            "steel"
+          ],
+          "overall": 91.1,
+          "lead": 91.1,
+          "switch": 91.1,
+          "closer": 91.1,
+          "moveset": [
+            "Fairy Wind",
+            "Gigaton Hammer",
+            "Bulldoze"
+          ],
+          "stats": {
+            "product": 2110,
+            "atk": 106.2,
+            "def": 140.9,
+            "hp": 141
+          }
+        },
+        {
+          "name": "Marowak (Shadow)",
+          "speciesId": "marowak_shadow",
+          "types": [
+            "ground"
+          ],
+          "overall": 91,
+          "lead": 91,
+          "switch": 91,
+          "closer": 91,
+          "moveset": [
+            "Mud Slap",
+            "Bone Club",
+            "Rock Slide"
+          ],
+          "stats": {
+            "product": 2041,
+            "atk": 109.6,
+            "def": 148.8,
+            "hp": 125
+          }
+        }
+      ],
+      "teams": {
+        "balanced": {
+          "lead": {
+            "name": "Quagsire",
+            "speciesId": "quagsire",
+            "types": [
+              "water",
+              "ground"
+            ],
+            "overall": 91.6,
+            "lead": 91.6,
+            "switch": 91.6,
+            "closer": 91.6,
+            "moveset": [
+              "Mud Shot",
+              "Aqua Tail",
+              "Stone Edge"
+            ],
+            "stats": {
+              "product": 2018,
+              "atk": 111.2,
+              "def": 112.6,
+              "hp": 161
+            }
+          },
+          "switch": {
+            "name": "Stunfisk (Galarian)",
+            "speciesId": "stunfisk_galarian",
+            "types": [
+              "ground",
+              "steel"
+            ],
+            "overall": 91.5,
+            "lead": 91.5,
+            "switch": 91.5,
+            "closer": 91.5,
+            "moveset": [
+              "Mud Shot",
+              "Rock Slide",
+              "Earthquake"
+            ],
+            "stats": {
+              "product": 2212,
+              "atk": 101.4,
+              "def": 126.6,
+              "hp": 172
+            }
+          },
+          "closer": {
+            "name": "Corviknight (Shadow)",
+            "speciesId": "corviknight_shadow",
+            "types": [
+              "flying",
+              "steel"
+            ],
+            "overall": 91.2,
+            "lead": 91.2,
+            "switch": 91.2,
+            "closer": 91.2,
+            "moveset": [
+              "Sand Attack",
+              "Air Cutter",
+              "Iron Head"
+            ],
+            "stats": {
+              "product": 2097,
+              "atk": 106.9,
+              "def": 130.6,
+              "hp": 150
+            }
+          },
+          "team_score": 55.9,
+          "meta_coverage_pct": 20.0,
+          "shared_counter_penalty": 3
+        },
+        "meta": {
+          "lead": {
+            "name": "Quagsire",
+            "speciesId": "quagsire",
+            "types": [
+              "water",
+              "ground"
+            ],
+            "overall": 91.6,
+            "lead": 91.6,
+            "switch": 91.6,
+            "closer": 91.6,
+            "moveset": [
+              "Mud Shot",
+              "Aqua Tail",
+              "Stone Edge"
+            ],
+            "stats": {
+              "product": 2018,
+              "atk": 111.2,
+              "def": 112.6,
+              "hp": 161
+            }
+          },
+          "switch": {
+            "name": "Stunfisk (Galarian)",
+            "speciesId": "stunfisk_galarian",
+            "types": [
+              "ground",
+              "steel"
+            ],
+            "overall": 91.5,
+            "lead": 91.5,
+            "switch": 91.5,
+            "closer": 91.5,
+            "moveset": [
+              "Mud Shot",
+              "Rock Slide",
+              "Earthquake"
+            ],
+            "stats": {
+              "product": 2212,
+              "atk": 101.4,
+              "def": 126.6,
+              "hp": 172
+            }
+          },
+          "closer": {
+            "name": "Corviknight (Shadow)",
+            "speciesId": "corviknight_shadow",
+            "types": [
+              "flying",
+              "steel"
+            ],
+            "overall": 91.2,
+            "lead": 91.2,
+            "switch": 91.2,
+            "closer": 91.2,
+            "moveset": [
+              "Sand Attack",
+              "Air Cutter",
+              "Iron Head"
+            ],
+            "stats": {
+              "product": 2097,
+              "atk": 106.9,
+              "def": 130.6,
+              "hp": 150
+            }
+          },
+          "team_score": 55.9,
+          "meta_coverage_pct": 20.0,
+          "shared_counter_penalty": 3
+        },
+        "spice": {
+          "lead": {
+            "name": "Empoleon",
+            "speciesId": "empoleon",
+            "types": [
+              "water",
+              "steel"
+            ],
+            "overall": 90.1,
+            "lead": 90.1,
+            "switch": 90.1,
+            "closer": 90.1,
+            "moveset": [
+              "Metal Sound",
+              "Hydro Cannon",
+              "Drill Peck"
+            ],
+            "stats": {
+              "product": 1788,
+              "atk": 125.1,
+              "def": 117,
+              "hp": 122
+            }
+          },
+          "switch": {
+            "name": "Hippowdon",
+            "speciesId": "hippowdon",
+            "types": [
+              "ground"
+            ],
+            "overall": 89.7,
+            "lead": 89.7,
+            "switch": 89.7,
+            "closer": 89.7,
+            "moveset": [
+              "Sand Attack",
+              "Weather Ball Rock",
+              "Earth Power"
+            ],
+            "stats": {
+              "product": 1926,
+              "atk": 116.1,
+              "def": 116.7,
+              "hp": 142
+            }
+          },
+          "closer": {
+            "name": "Lapras",
+            "speciesId": "lapras",
+            "types": [
+              "water",
+              "ice"
+            ],
+            "overall": 89.7,
+            "lead": 89.7,
+            "switch": 89.7,
+            "closer": 89.7,
+            "moveset": [
+              "Psywave",
+              "Sparkling Aria",
+              "Ice Beam"
+            ],
+            "stats": {
+              "product": 2147,
+              "atk": 104.6,
+              "def": 114.5,
+              "hp": 179
+            }
+          },
+          "team_score": 54.9,
+          "meta_coverage_pct": 20.0,
+          "shared_counter_penalty": 3
+        }
+      },
+      "note": "Coverage-optimised from open Great League scores; PvPoke does not publish a stable cup-specific ranking file for every themed cup, so role scores = overall score here."
+    },
+    "holiday_cup": {
+      "label": "Holiday Cup (Great League Edition)",
+      "cp_cap": 1500,
+      "pool_size_top40": 546,
+      "top_10": [
+        {
+          "name": "Mimikyu (Busted)",
+          "speciesId": "mimikyu",
+          "types": [
+            "ghost",
+            "fairy"
+          ],
+          "overall": 93.5,
+          "lead": 93.5,
+          "switch": 93.5,
+          "closer": 93.5,
+          "moveset": [
+            "Shadow Claw",
+            "Shadow Sneak",
+            "Play Rough"
+          ],
+          "stats": {
+            "product": 1840,
+            "atk": 120.8,
+            "def": 142.2,
+            "hp": 107
+          }
+        },
+        {
+          "name": "Cramorant",
+          "speciesId": "cramorant",
+          "types": [
+            "flying",
+            "water"
+          ],
+          "overall": 92.3,
+          "lead": 92.3,
+          "switch": 92.3,
+          "closer": 92.3,
+          "moveset": [
+            "Peck",
+            "Surf",
+            "Fly"
+          ],
+          "stats": {
+            "product": 1852,
+            "atk": 121.2,
+            "def": 121.2,
+            "hp": 126
+          }
+        },
+        {
+          "name": "Altaria",
+          "speciesId": "altaria",
+          "types": [
+            "dragon",
+            "flying"
+          ],
+          "overall": 92,
+          "lead": 92,
+          "switch": 92,
+          "closer": 92,
+          "moveset": [
+            "Dragon Breath",
+            "Moonblast",
+            "Flamethrower"
+          ],
+          "stats": {
+            "product": 2168,
+            "atk": 103.4,
+            "def": 151.9,
+            "hp": 138
+          }
+        },
+        {
+          "name": "Corsola (Galarian)",
+          "speciesId": "corsola_galarian",
+          "types": [
+            "ghost"
+          ],
+          "overall": 91.7,
+          "lead": 91.7,
+          "switch": 91.7,
+          "closer": 91.7,
+          "moveset": [
+            "Astonish",
+            "Night Shade",
+            "Power Gem"
+          ],
+          "stats": {
+            "product": 2252,
+            "atk": 99.3,
+            "def": 163,
+            "hp": 139
+          }
+        },
+        {
+          "name": "Corviknight",
+          "speciesId": "corviknight",
+          "types": [
+            "flying",
+            "steel"
+          ],
+          "overall": 91.5,
+          "lead": 91.5,
+          "switch": 91.5,
+          "closer": 91.5,
+          "moveset": [
+            "Sand Attack",
+            "Air Cutter",
+            "Iron Head"
+          ],
+          "stats": {
+            "product": 2097,
+            "atk": 106.9,
+            "def": 130.6,
+            "hp": 150
+          }
+        },
+        {
+          "name": "Vigoroth",
+          "speciesId": "vigoroth",
+          "types": [
+            "normal"
+          ],
+          "overall": 91.5,
+          "lead": 91.5,
+          "switch": 91.5,
+          "closer": 91.5,
+          "moveset": [
+            "Scratch",
+            "Brick Break",
+            "Rock Slide"
+          ],
+          "stats": {
+            "product": 1923,
+            "atk": 116.2,
+            "def": 114.1,
+            "hp": 145
+          }
+        },
+        {
+          "name": "Dunsparce",
+          "speciesId": "dunsparce",
+          "types": [
+            "normal"
+          ],
+          "overall": 91.4,
+          "lead": 91.4,
+          "switch": 91.4,
+          "closer": 91.4,
+          "moveset": [
+            "Rollout",
+            "Drill Run",
+            "Rock Slide"
+          ],
+          "stats": {
+            "product": 2139,
+            "atk": 104.7,
+            "def": 110.9,
+            "hp": 184
+          }
+        },
+        {
+          "name": "Corviknight (Shadow)",
+          "speciesId": "corviknight_shadow",
+          "types": [
+            "flying",
+            "steel"
+          ],
+          "overall": 91.2,
+          "lead": 91.2,
+          "switch": 91.2,
+          "closer": 91.2,
+          "moveset": [
+            "Sand Attack",
+            "Air Cutter",
+            "Iron Head"
+          ],
+          "stats": {
+            "product": 2097,
+            "atk": 106.9,
+            "def": 130.6,
+            "hp": 150
+          }
+        },
+        {
+          "name": "Vigoroth (Shadow)",
+          "speciesId": "vigoroth_shadow",
+          "types": [
+            "normal"
+          ],
+          "overall": 91.2,
+          "lead": 91.2,
+          "switch": 91.2,
+          "closer": 91.2,
+          "moveset": [
+            "Scratch",
+            "Brick Break",
+            "Rock Slide"
+          ],
+          "stats": {
+            "product": 1923,
+            "atk": 116.2,
+            "def": 114.1,
+            "hp": 145
+          }
+        },
+        {
+          "name": "Jellicent",
+          "speciesId": "jellicent",
+          "types": [
+            "water",
+            "ghost"
+          ],
+          "overall": 90.8,
+          "lead": 90.8,
+          "switch": 90.8,
+          "closer": 90.8,
+          "moveset": [
+            "Hex",
+            "Surf",
+            "Shadow Ball"
+          ],
+          "stats": {
+            "product": 2102,
+            "atk": 106.6,
+            "def": 126.3,
+            "hp": 156
+          }
+        }
+      ],
+      "teams": {
+        "balanced": {
+          "lead": {
+            "name": "Altaria",
+            "speciesId": "altaria",
+            "types": [
+              "dragon",
+              "flying"
+            ],
+            "overall": 92,
+            "lead": 92,
+            "switch": 92,
+            "closer": 92,
+            "moveset": [
+              "Dragon Breath",
+              "Moonblast",
+              "Flamethrower"
+            ],
+            "stats": {
+              "product": 2168,
+              "atk": 103.4,
+              "def": 151.9,
+              "hp": 138
+            }
+          },
+          "switch": {
+            "name": "Corviknight",
+            "speciesId": "corviknight",
+            "types": [
+              "flying",
+              "steel"
+            ],
+            "overall": 91.5,
+            "lead": 91.5,
+            "switch": 91.5,
+            "closer": 91.5,
+            "moveset": [
+              "Sand Attack",
+              "Air Cutter",
+              "Iron Head"
+            ],
+            "stats": {
+              "product": 2097,
+              "atk": 106.9,
+              "def": 130.6,
+              "hp": 150
+            }
+          },
+          "closer": {
+            "name": "Vigoroth (Shadow)",
+            "speciesId": "vigoroth_shadow",
+            "types": [
+              "normal"
+            ],
+            "overall": 91.2,
+            "lead": 91.2,
+            "switch": 91.2,
+            "closer": 91.2,
+            "moveset": [
+              "Scratch",
+              "Brick Break",
+              "Rock Slide"
+            ],
+            "stats": {
+              "product": 1923,
+              "atk": 116.2,
+              "def": 114.1,
+              "hp": 145
+            }
+          },
+          "team_score": 59.2,
+          "meta_coverage_pct": 35.0,
+          "shared_counter_penalty": 4
+        },
+        "meta": {
+          "lead": {
+            "name": "Altaria",
+            "speciesId": "altaria",
+            "types": [
+              "dragon",
+              "flying"
+            ],
+            "overall": 92,
+            "lead": 92,
+            "switch": 92,
+            "closer": 92,
+            "moveset": [
+              "Dragon Breath",
+              "Moonblast",
+              "Flamethrower"
+            ],
+            "stats": {
+              "product": 2168,
+              "atk": 103.4,
+              "def": 151.9,
+              "hp": 138
+            }
+          },
+          "switch": {
+            "name": "Corviknight",
+            "speciesId": "corviknight",
+            "types": [
+              "flying",
+              "steel"
+            ],
+            "overall": 91.5,
+            "lead": 91.5,
+            "switch": 91.5,
+            "closer": 91.5,
+            "moveset": [
+              "Sand Attack",
+              "Air Cutter",
+              "Iron Head"
+            ],
+            "stats": {
+              "product": 2097,
+              "atk": 106.9,
+              "def": 130.6,
+              "hp": 150
+            }
+          },
+          "closer": {
+            "name": "Vigoroth (Shadow)",
+            "speciesId": "vigoroth_shadow",
+            "types": [
+              "normal"
+            ],
+            "overall": 91.2,
+            "lead": 91.2,
+            "switch": 91.2,
+            "closer": 91.2,
+            "moveset": [
+              "Scratch",
+              "Brick Break",
+              "Rock Slide"
+            ],
+            "stats": {
+              "product": 1923,
+              "atk": 116.2,
+              "def": 114.1,
+              "hp": 145
+            }
+          },
+          "team_score": 59.2,
+          "meta_coverage_pct": 35.0,
+          "shared_counter_penalty": 4
+        },
+        "spice": {
+          "lead": {
+            "name": "Vigoroth (Shadow)",
+            "speciesId": "vigoroth_shadow",
+            "types": [
+              "normal"
+            ],
+            "overall": 91.2,
+            "lead": 91.2,
+            "switch": 91.2,
+            "closer": 91.2,
+            "moveset": [
+              "Scratch",
+              "Brick Break",
+              "Rock Slide"
+            ],
+            "stats": {
+              "product": 1923,
+              "atk": 116.2,
+              "def": 114.1,
+              "hp": 145
+            }
+          },
+          "switch": {
+            "name": "Stunfisk",
+            "speciesId": "stunfisk",
+            "types": [
+              "ground",
+              "electric"
+            ],
+            "overall": 90.7,
+            "lead": 90.7,
+            "switch": 90.7,
+            "closer": 90.7,
+            "moveset": [
+              "Thunder Shock",
+              "Mud Bomb",
+              "Discharge"
+            ],
+            "stats": {
+              "product": 2212,
+              "atk": 101.4,
+              "def": 126.6,
+              "hp": 172
+            }
+          },
+          "closer": {
+            "name": "Rillaboom",
+            "speciesId": "rillaboom",
+            "types": [
+              "grass"
+            ],
+            "overall": 90.6,
+            "lead": 90.6,
+            "switch": 90.6,
+            "closer": 90.6,
+            "moveset": [
+              "Scratch",
+              "Drum Beating",
+              "Earth Power"
+            ],
+            "stats": {
+              "product": 1696,
+              "atk": 132.4,
+              "def": 99.3,
+              "hp": 129
+            }
+          },
+          "team_score": 61.0,
+          "meta_coverage_pct": 30.0,
+          "shared_counter_penalty": 2
+        }
+      },
+      "note": "Coverage-optimised from open Great League scores; PvPoke does not publish a stable cup-specific ranking file for every themed cup, so role scores = overall score here."
+    },
+    "fighting_cup": {
+      "label": "Fighting Cup (Great League Edition)",
+      "cp_cap": 1500,
+      "pool_size_top40": 95,
+      "top_10": [
+        {
+          "name": "Annihilape (Shadow)",
+          "speciesId": "annihilape_shadow",
+          "types": [
+            "fighting",
+            "ghost"
+          ],
+          "overall": 90.2,
+          "lead": 90.2,
+          "switch": 90.2,
+          "closer": 90.2,
+          "moveset": [
+            "Low Kick",
+            "Rage Fist",
+            "Ice Punch"
+          ],
+          "stats": {
+            "product": 1817,
+            "atk": 123.3,
+            "def": 105.2,
+            "hp": 140
+          }
+        },
+        {
+          "name": "Machamp (Shadow)",
+          "speciesId": "machamp_shadow",
+          "types": [
+            "fighting"
+          ],
+          "overall": 90.2,
+          "lead": 90.2,
+          "switch": 90.2,
+          "closer": 90.2,
+          "moveset": [
+            "Karate Chop",
+            "Cross Chop",
+            "Rock Slide"
+          ],
+          "stats": {
+            "product": 1656,
+            "atk": 135.4,
+            "def": 98.6,
+            "hp": 124
+          }
+        },
+        {
+          "name": "Annihilape",
+          "speciesId": "annihilape",
+          "types": [
+            "fighting",
+            "ghost"
+          ],
+          "overall": 89.8,
+          "lead": 89.8,
+          "switch": 89.8,
+          "closer": 89.8,
+          "moveset": [
+            "Low Kick",
+            "Rage Fist",
+            "Ice Punch"
+          ],
+          "stats": {
+            "product": 1817,
+            "atk": 123.3,
+            "def": 105.2,
+            "hp": 140
+          }
+        },
+        {
+          "name": "Medicham",
+          "speciesId": "medicham",
+          "types": [
+            "fighting",
+            "psychic"
+          ],
+          "overall": 89.7,
+          "lead": 89.7,
+          "switch": 89.7,
+          "closer": 89.7,
+          "moveset": [
+            "Psycho Cut",
+            "Ice Punch",
+            "Dynamic Punch"
+          ],
+          "stats": {
+            "product": 2103,
+            "atk": 106.9,
+            "def": 139.4,
+            "hp": 141
+          }
+        },
+        {
+          "name": "Machamp",
+          "speciesId": "machamp",
+          "types": [
+            "fighting"
+          ],
+          "overall": 88.7,
+          "lead": 88.7,
+          "switch": 88.7,
+          "closer": 88.7,
+          "moveset": [
+            "Karate Chop",
+            "Cross Chop",
+            "Rock Slide"
+          ],
+          "stats": {
+            "product": 1656,
+            "atk": 135.4,
+            "def": 98.6,
+            "hp": 124
+          }
+        },
+        {
+          "name": "Flamigo",
+          "speciesId": "flamigo",
+          "types": [
+            "flying",
+            "fighting"
+          ],
+          "overall": 87.7,
+          "lead": 87.7,
+          "switch": 87.7,
+          "closer": 87.7,
+          "moveset": [
+            "Peck",
+            "Upper Hand",
+            "Triple Axel"
+          ],
+          "stats": {
+            "product": 1622,
+            "atk": 137.9,
+            "def": 95.5,
+            "hp": 123
+          }
+        },
+        {
+          "name": "Kommo-o",
+          "speciesId": "kommo_o",
+          "types": [
+            "dragon",
+            "fighting"
+          ],
+          "overall": 86,
+          "lead": 86,
+          "switch": 86,
+          "closer": 86,
+          "moveset": [
+            "Dragon Tail",
+            "Clanging Scales",
+            "Upper Hand"
+          ],
+          "stats": {
+            "product": 1808,
+            "atk": 123.7,
+            "def": 137.8,
+            "hp": 106
+          }
+        },
+        {
+          "name": "Throh",
+          "speciesId": "throh",
+          "types": [
+            "fighting"
+          ],
+          "overall": 85.1,
+          "lead": 85.1,
+          "switch": 85.1,
+          "closer": 85.1,
+          "moveset": [
+            "Low Kick",
+            "Brick Break",
+            "Body Slam"
+          ],
+          "stats": {
+            "product": 2032,
+            "atk": 110.2,
+            "def": 107.7,
+            "hp": 171
+          }
+        },
+        {
+          "name": "Hakamo-o",
+          "speciesId": "hakamo_o",
+          "types": [
+            "dragon",
+            "fighting"
+          ],
+          "overall": 84.9,
+          "lead": 84.9,
+          "switch": 84.9,
+          "closer": 84.9,
+          "moveset": [
+            "Dragon Tail",
+            "Brick Break",
+            "Rock Tomb"
+          ],
+          "stats": {
+            "product": 1942,
+            "atk": 115.5,
+            "def": 135.5,
+            "hp": 124
+          }
+        },
+        {
+          "name": "Primeape (Shadow)",
+          "speciesId": "primeape_shadow",
+          "types": [
+            "fighting"
+          ],
+          "overall": 84.5,
+          "lead": 84.5,
+          "switch": 84.5,
+          "closer": 84.5,
+          "moveset": [
+            "Karate Chop",
+            "Rage Fist",
+            "Cross Chop"
+          ],
+          "stats": {
+            "product": 1611,
+            "atk": 138.7,
+            "def": 100.1,
+            "hp": 116
+          }
+        }
+      ],
+      "teams": {
+        "balanced": {
+          "lead": {
+            "name": "Machamp (Shadow)",
+            "speciesId": "machamp_shadow",
+            "types": [
+              "fighting"
+            ],
+            "overall": 90.2,
+            "lead": 90.2,
+            "switch": 90.2,
+            "closer": 90.2,
+            "moveset": [
+              "Karate Chop",
+              "Cross Chop",
+              "Rock Slide"
+            ],
+            "stats": {
+              "product": 1656,
+              "atk": 135.4,
+              "def": 98.6,
+              "hp": 124
+            }
+          },
+          "switch": {
+            "name": "Flamigo",
+            "speciesId": "flamigo",
+            "types": [
+              "flying",
+              "fighting"
+            ],
+            "overall": 87.7,
+            "lead": 87.7,
+            "switch": 87.7,
+            "closer": 87.7,
+            "moveset": [
+              "Peck",
+              "Upper Hand",
+              "Triple Axel"
+            ],
+            "stats": {
+              "product": 1622,
+              "atk": 137.9,
+              "def": 95.5,
+              "hp": 123
+            }
+          },
+          "closer": {
+            "name": "Kommo-o",
+            "speciesId": "kommo_o",
+            "types": [
+              "dragon",
+              "fighting"
+            ],
+            "overall": 86,
+            "lead": 86,
+            "switch": 86,
+            "closer": 86,
+            "moveset": [
+              "Dragon Tail",
+              "Clanging Scales",
+              "Upper Hand"
+            ],
+            "stats": {
+              "product": 1808,
+              "atk": 123.7,
+              "def": 137.8,
+              "hp": 106
+            }
+          },
+          "team_score": 42.8,
+          "meta_coverage_pct": 0.0,
+          "shared_counter_penalty": 5
+        },
+        "meta": {
+          "lead": {
+            "name": "Machamp (Shadow)",
+            "speciesId": "machamp_shadow",
+            "types": [
+              "fighting"
+            ],
+            "overall": 90.2,
+            "lead": 90.2,
+            "switch": 90.2,
+            "closer": 90.2,
+            "moveset": [
+              "Karate Chop",
+              "Cross Chop",
+              "Rock Slide"
+            ],
+            "stats": {
+              "product": 1656,
+              "atk": 135.4,
+              "def": 98.6,
+              "hp": 124
+            }
+          },
+          "switch": {
+            "name": "Flamigo",
+            "speciesId": "flamigo",
+            "types": [
+              "flying",
+              "fighting"
+            ],
+            "overall": 87.7,
+            "lead": 87.7,
+            "switch": 87.7,
+            "closer": 87.7,
+            "moveset": [
+              "Peck",
+              "Upper Hand",
+              "Triple Axel"
+            ],
+            "stats": {
+              "product": 1622,
+              "atk": 137.9,
+              "def": 95.5,
+              "hp": 123
+            }
+          },
+          "closer": {
+            "name": "Kommo-o",
+            "speciesId": "kommo_o",
+            "types": [
+              "dragon",
+              "fighting"
+            ],
+            "overall": 86,
+            "lead": 86,
+            "switch": 86,
+            "closer": 86,
+            "moveset": [
+              "Dragon Tail",
+              "Clanging Scales",
+              "Upper Hand"
+            ],
+            "stats": {
+              "product": 1808,
+              "atk": 123.7,
+              "def": 137.8,
+              "hp": 106
+            }
+          },
+          "team_score": 42.8,
+          "meta_coverage_pct": 0.0,
+          "shared_counter_penalty": 5
+        },
+        "spice": {
+          "lead": {
+            "name": "Flamigo",
+            "speciesId": "flamigo",
+            "types": [
+              "flying",
+              "fighting"
+            ],
+            "overall": 87.7,
+            "lead": 87.7,
+            "switch": 87.7,
+            "closer": 87.7,
+            "moveset": [
+              "Peck",
+              "Upper Hand",
+              "Triple Axel"
+            ],
+            "stats": {
+              "product": 1622,
+              "atk": 137.9,
+              "def": 95.5,
+              "hp": 123
+            }
+          },
+          "switch": {
+            "name": "Kommo-o",
+            "speciesId": "kommo_o",
+            "types": [
+              "dragon",
+              "fighting"
+            ],
+            "overall": 86,
+            "lead": 86,
+            "switch": 86,
+            "closer": 86,
+            "moveset": [
+              "Dragon Tail",
+              "Clanging Scales",
+              "Upper Hand"
+            ],
+            "stats": {
+              "product": 1808,
+              "atk": 123.7,
+              "def": 137.8,
+              "hp": 106
+            }
+          },
+          "closer": {
+            "name": "Primeape (Shadow)",
+            "speciesId": "primeape_shadow",
+            "types": [
+              "fighting"
+            ],
+            "overall": 84.5,
+            "lead": 84.5,
+            "switch": 84.5,
+            "closer": 84.5,
+            "moveset": [
+              "Karate Chop",
+              "Rage Fist",
+              "Cross Chop"
+            ],
+            "stats": {
+              "product": 1611,
+              "atk": 138.7,
+              "def": 100.1,
+              "hp": 116
+            }
+          },
+          "team_score": 41.6,
+          "meta_coverage_pct": 0.0,
+          "shared_counter_penalty": 5
+        }
+      },
+      "note": "Coverage-optimised from open Great League scores; PvPoke does not publish a stable cup-specific ranking file for every themed cup, so role scores = overall score here."
+    },
+    "jungle_cup": {
+      "label": "Jungle Cup (Great League Edition)",
+      "cp_cap": 1500,
+      "pool_size_top40": 418,
+      "top_10": [
+        {
+          "name": "Vigoroth",
+          "speciesId": "vigoroth",
+          "types": [
+            "normal"
+          ],
+          "overall": 91.5,
+          "lead": 91.5,
+          "switch": 91.5,
+          "closer": 91.5,
+          "moveset": [
+            "Scratch",
+            "Brick Break",
+            "Rock Slide"
+          ],
+          "stats": {
+            "product": 1923,
+            "atk": 116.2,
+            "def": 114.1,
+            "hp": 145
+          }
+        },
+        {
+          "name": "Dunsparce",
+          "speciesId": "dunsparce",
+          "types": [
+            "normal"
+          ],
+          "overall": 91.4,
+          "lead": 91.4,
+          "switch": 91.4,
+          "closer": 91.4,
+          "moveset": [
+            "Rollout",
+            "Drill Run",
+            "Rock Slide"
+          ],
+          "stats": {
+            "product": 2139,
+            "atk": 104.7,
+            "def": 110.9,
+            "hp": 184
+          }
+        },
+        {
+          "name": "Vigoroth (Shadow)",
+          "speciesId": "vigoroth_shadow",
+          "types": [
+            "normal"
+          ],
+          "overall": 91.2,
+          "lead": 91.2,
+          "switch": 91.2,
+          "closer": 91.2,
+          "moveset": [
+            "Scratch",
+            "Brick Break",
+            "Rock Slide"
+          ],
+          "stats": {
+            "product": 1923,
+            "atk": 116.2,
+            "def": 114.1,
+            "hp": 145
+          }
+        },
+        {
+          "name": "Clodsire",
+          "speciesId": "clodsire",
+          "types": [
+            "poison",
+            "ground"
+          ],
+          "overall": 91.1,
+          "lead": 91.1,
+          "switch": 91.1,
+          "closer": 91.1,
+          "moveset": [
+            "Poison Sting",
+            "Earthquake",
+            "Stone Edge"
+          ],
+          "stats": {
+            "product": 2367,
+            "atk": 95,
+            "def": 119.7,
+            "hp": 208
+          }
+        },
+        {
+          "name": "Stunfisk",
+          "speciesId": "stunfisk",
+          "types": [
+            "ground",
+            "electric"
+          ],
+          "overall": 90.7,
+          "lead": 90.7,
+          "switch": 90.7,
+          "closer": 90.7,
+          "moveset": [
+            "Thunder Shock",
+            "Mud Bomb",
+            "Discharge"
+          ],
+          "stats": {
+            "product": 2212,
+            "atk": 101.4,
+            "def": 126.6,
+            "hp": 172
+          }
+        },
+        {
+          "name": "Rillaboom",
+          "speciesId": "rillaboom",
+          "types": [
+            "grass"
+          ],
+          "overall": 90.6,
+          "lead": 90.6,
+          "switch": 90.6,
+          "closer": 90.6,
+          "moveset": [
+            "Scratch",
+            "Drum Beating",
+            "Earth Power"
+          ],
+          "stats": {
+            "product": 1696,
+            "atk": 132.4,
+            "def": 99.3,
+            "hp": 129
+          }
+        },
+        {
+          "name": "Toxapex",
+          "speciesId": "toxapex",
+          "types": [
+            "poison",
+            "water"
+          ],
+          "overall": 90.6,
+          "lead": 90.6,
+          "switch": 90.6,
+          "closer": 90.6,
+          "moveset": [
+            "Bite",
+            "Brine",
+            "Sludge Wave"
+          ],
+          "stats": {
+            "product": 2433,
+            "atk": 91.9,
+            "def": 224.3,
+            "hp": 118
+          }
+        },
+        {
+          "name": "Lopunny",
+          "speciesId": "lopunny",
+          "types": [
+            "normal"
+          ],
+          "overall": 90.5,
+          "lead": 90.5,
+          "switch": 90.5,
+          "closer": 90.5,
+          "moveset": [
+            "Low Kick",
+            "Triple Axel",
+            "Thunder Punch"
+          ],
+          "stats": {
+            "product": 1996,
+            "atk": 112,
+            "def": 143.6,
+            "hp": 124
+          }
+        },
+        {
+          "name": "Fearow",
+          "speciesId": "fearow",
+          "types": [
+            "normal",
+            "flying"
+          ],
+          "overall": 90.3,
+          "lead": 90.3,
+          "switch": 90.3,
+          "closer": 90.3,
+          "moveset": [
+            "Peck",
+            "Drill Peck",
+            "Drill Run"
+          ],
+          "stats": {
+            "product": 1706,
+            "atk": 131.4,
+            "def": 104.6,
+            "hp": 124
+          }
+        },
+        {
+          "name": "Charjabug",
+          "speciesId": "charjabug",
+          "types": [
+            "bug",
+            "electric"
+          ],
+          "overall": 90.2,
+          "lead": 90.2,
+          "switch": 90.2,
+          "closer": 90.2,
+          "moveset": [
+            "Volt Switch",
+            "X Scissor",
+            "Discharge"
+          ],
+          "stats": {
+            "product": 1949,
+            "atk": 114.7,
+            "def": 134.8,
+            "hp": 126
+          }
+        }
+      ],
+      "teams": {
+        "balanced": {
+          "lead": {
+            "name": "Vigoroth (Shadow)",
+            "speciesId": "vigoroth_shadow",
+            "types": [
+              "normal"
+            ],
+            "overall": 91.2,
+            "lead": 91.2,
+            "switch": 91.2,
+            "closer": 91.2,
+            "moveset": [
+              "Scratch",
+              "Brick Break",
+              "Rock Slide"
+            ],
+            "stats": {
+              "product": 1923,
+              "atk": 116.2,
+              "def": 114.1,
+              "hp": 145
+            }
+          },
+          "switch": {
+            "name": "Stunfisk",
+            "speciesId": "stunfisk",
+            "types": [
+              "ground",
+              "electric"
+            ],
+            "overall": 90.7,
+            "lead": 90.7,
+            "switch": 90.7,
+            "closer": 90.7,
+            "moveset": [
+              "Thunder Shock",
+              "Mud Bomb",
+              "Discharge"
+            ],
+            "stats": {
+              "product": 2212,
+              "atk": 101.4,
+              "def": 126.6,
+              "hp": 172
+            }
+          },
+          "closer": {
+            "name": "Rillaboom",
+            "speciesId": "rillaboom",
+            "types": [
+              "grass"
+            ],
+            "overall": 90.6,
+            "lead": 90.6,
+            "switch": 90.6,
+            "closer": 90.6,
+            "moveset": [
+              "Scratch",
+              "Drum Beating",
+              "Earth Power"
+            ],
+            "stats": {
+              "product": 1696,
+              "atk": 132.4,
+              "def": 99.3,
+              "hp": 129
+            }
+          },
+          "team_score": 54.0,
+          "meta_coverage_pct": 10.0,
+          "shared_counter_penalty": 2
+        },
+        "meta": {
+          "lead": {
+            "name": "Vigoroth (Shadow)",
+            "speciesId": "vigoroth_shadow",
+            "types": [
+              "normal"
+            ],
+            "overall": 91.2,
+            "lead": 91.2,
+            "switch": 91.2,
+            "closer": 91.2,
+            "moveset": [
+              "Scratch",
+              "Brick Break",
+              "Rock Slide"
+            ],
+            "stats": {
+              "product": 1923,
+              "atk": 116.2,
+              "def": 114.1,
+              "hp": 145
+            }
+          },
+          "switch": {
+            "name": "Stunfisk",
+            "speciesId": "stunfisk",
+            "types": [
+              "ground",
+              "electric"
+            ],
+            "overall": 90.7,
+            "lead": 90.7,
+            "switch": 90.7,
+            "closer": 90.7,
+            "moveset": [
+              "Thunder Shock",
+              "Mud Bomb",
+              "Discharge"
+            ],
+            "stats": {
+              "product": 2212,
+              "atk": 101.4,
+              "def": 126.6,
+              "hp": 172
+            }
+          },
+          "closer": {
+            "name": "Rillaboom",
+            "speciesId": "rillaboom",
+            "types": [
+              "grass"
+            ],
+            "overall": 90.6,
+            "lead": 90.6,
+            "switch": 90.6,
+            "closer": 90.6,
+            "moveset": [
+              "Scratch",
+              "Drum Beating",
+              "Earth Power"
+            ],
+            "stats": {
+              "product": 1696,
+              "atk": 132.4,
+              "def": 99.3,
+              "hp": 129
+            }
+          },
+          "team_score": 54.0,
+          "meta_coverage_pct": 10.0,
+          "shared_counter_penalty": 2
+        },
+        "spice": {
+          "lead": {
+            "name": "Toxapex",
+            "speciesId": "toxapex",
+            "types": [
+              "poison",
+              "water"
+            ],
+            "overall": 90.6,
+            "lead": 90.6,
+            "switch": 90.6,
+            "closer": 90.6,
+            "moveset": [
+              "Bite",
+              "Brine",
+              "Sludge Wave"
+            ],
+            "stats": {
+              "product": 2433,
+              "atk": 91.9,
+              "def": 224.3,
+              "hp": 118
+            }
+          },
+          "switch": {
+            "name": "Cradily (Shadow)",
+            "speciesId": "cradily_shadow",
+            "types": [
+              "rock",
+              "grass"
+            ],
+            "overall": 89.6,
+            "lead": 89.6,
+            "switch": 89.6,
+            "closer": 89.6,
+            "moveset": [
+              "Infestation",
+              "Rock Slide",
+              "Grass Knot"
+            ],
+            "stats": {
+              "product": 2126,
+              "atk": 105.2,
+              "def": 140.3,
+              "hp": 144
+            }
+          },
+          "closer": {
+            "name": "Snorlax (Shadow)",
+            "speciesId": "snorlax_shadow",
+            "types": [
+              "normal"
+            ],
+            "overall": 89.3,
+            "lead": 89.3,
+            "switch": 89.3,
+            "closer": 89.3,
+            "moveset": [
+              "Psywave",
+              "Body Slam",
+              "Super Power"
+            ],
+            "stats": {
+              "product": 2073,
+              "atk": 108.4,
+              "def": 102.2,
+              "hp": 187
+            }
+          },
+          "team_score": 53.1,
+          "meta_coverage_pct": 15.0,
+          "shared_counter_penalty": 3
+        }
+      },
+      "note": "Coverage-optimised from open Great League scores; PvPoke does not publish a stable cup-specific ranking file for every themed cup, so role scores = overall score here."
+    }
+  }
+}

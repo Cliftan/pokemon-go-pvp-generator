@@ -1,0 +1,4 @@
+# Generated PvPoke data — fetch_pvpoke.py re-downloads it, no need to commit
+data/
+__pycache__/
+*.pyc
