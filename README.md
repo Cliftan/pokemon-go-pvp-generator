@@ -101,11 +101,30 @@ at the start of a season (or after a move rebalance) to refresh.
    penalties. Meta coverage is the share of the top 20 the team
    beats with at least one member.
 
-Three styles per format:
+Six styles per format:
 
 - **Balanced** — role-optimised, as above.
 - **Meta** — highest-overall trio with the best coverage.
 - **Spice** — no top-5 overall Pokémon; best role scores from ranks 6–30.
+- **ABB** — lead A, then safe switch + closer (the two backline
+  Pokémon, B + B) share at least one type. The first B lures out
+  the opponent's counter to B, the lead A removes that counter,
+  the second B sweeps. The duplicate-type penalty is not applied
+  here — sharing a type is the point.
+- **ABA** — lead A and closer A share at least one type; the safe
+  switch B in the middle is a pivot of a different type that
+  covers the lead/closer's shared weakness. Exception: Fighting
+  Cup has no ABA team — every Pokémon there is Fighting-type, so
+  the switch can never be a different type, and no team is
+  invented for it.
+- **Budget** — same role logic as Balanced, but the pool excludes
+  Legendary, Mythical, Mega, Shadow and Ultra Beast Pokémon.
+  Legendary/Mythical/Ultra Beast are the species' own GameMaster
+  tags; a non-Shadow version of a shadow-eligible species is
+  allowed (only the "(Shadow)" form is excluded), and Palkia
+  (Origin) is excluded because it is Legendary by tag, not
+  because "(Origin)" is blanket-excluded. See `generator.py`
+  for the exact rule.
 
 Themed cups filter the **full** Great League list (1,157 entries,
 `data/great_league_full.json`) by allowed type, using GameMaster

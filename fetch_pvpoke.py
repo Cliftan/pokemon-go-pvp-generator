@@ -66,6 +66,12 @@ def main():
             "name": p["speciesName"],
             "types": [t for t in p.get("types", []) if t != "none"],
             "baseStats": p.get("baseStats", {}),
+            # GameMaster tags (legendary, mythical, mega, shadow, ...).
+            # generator.py uses these for the Budget style: a species
+            # is Legendary/Mythical only if its own tags say so, and
+            # a Shadow form is only the "(Shadow)" form, not every
+            # shadow-eligible species (see Budget rule in generator.py).
+            "tags": p.get("tags", []),
         }
     snapshot["pokemon_types"] = types
     print(f"  {len(types)} species")

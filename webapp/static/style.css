@@ -251,6 +251,10 @@ input[type="checkbox"] { width: 20px; height: 20px; min-height: 0; accent-color:
 .btn-teal { background: var(--accent); border-color: var(--accent); color: #fff; }
 .btn.danger { background: none; color: #c0392b; border-color: #e0a9a0; }
 .btn.small { padding: 0.35rem 0.8rem; font-size: 0.9rem; min-height: 32px; }
+/* Reroll fetches in the background — the disabled "Rerolling…" state. */
+.btn:disabled { opacity: 0.6; cursor: wait; }
+/* One-line explainer under the Style select. */
+.style-explainer { margin: 0.3rem 0 0; font-size: 0.85rem; }
 .inline { display: inline-block; margin: 0.3rem 0.5rem 0.3rem 0; }
 .inline label { display: inline-block; margin-right: 0.5rem; }
 .inline input { width: auto; min-width: 10rem; }

@@ -81,6 +81,18 @@ FORMAT_ACCENTS = {
 # (the generated_teams.json file itself carries no date field).
 META_UPDATED = "Dec 2, 2026"
 
+# Team styles, in display order: (label, one-line explainer).
+# Definitions live in generator.py; the Flask app only reads the
+# pre-built teams from generated_teams.json, never hardcodes them.
+STYLES = {
+    "balanced": ("Balanced", "Three different types and coverage — the all-rounder."),
+    "meta": ("Meta", "Highest-overall trio with the best coverage."),
+    "spice": ("Spice", "No top-5 Pokemon; best role scores from ranks 6-30."),
+    "abb": ("ABB", "Two in the back share a type; first lures the counter, second sweeps."),
+    "aba": ("ABA", "Lead and closer share a type, switch covers it."),
+    "budget": ("Budget", "No Legendary, Mythical, Mega or Shadow Pokemon."),
+}
+
 
 def _format_sub(key, fmt):
     """Sub-line for a format card: CP cap plus edition note."""
@@ -177,6 +189,7 @@ def create_app():
             "meta_updated": META_UPDATED,
             "nav_box_count": box_count,
             "nav_saved_count": saved_count,
+            "styles": STYLES,
         }
 
     @app.route("/register", methods=["GET", "POST"])
@@ -240,6 +253,10 @@ def create_app():
         for p in fmt["top_10"]:
             seen[p["speciesId"]] = p
         for team in fmt["teams"].values():
+            if not team:
+                # A style can legitimately have no team for a format
+                # (Fighting Cup ABA) — skip it, never crash on None.
+                continue
             for role in ("lead", "switch", "closer"):
                 p = team[role]
                 seen[p["speciesId"]] = p
@@ -350,7 +367,19 @@ def create_app():
         box_only = request.values.get("box_only") == "1"
         if format_key not in FORMATS:
             format_key = "great"
-        if style not in ("balanced", "meta", "spice"):
+        if style not in STYLES:
+            style = "balanced"
+        if FORMATS[format_key]["teams"].get(style) is None:
+            # No team satisfies this style's rule for this format
+            # (e.g. ABA in Fighting Cup: every Pokemon there is
+            # Fighting-type, so the switch can never be a different
+            # type). Say so and fall back to Balanced, never serve
+            # a silently different team.
+            flash(
+                f"No {STYLES[style][0]} team can be built for "
+                f"{FORMATS[format_key]['label']} — showing a Balanced "
+                "team instead."
+            )
             style = "balanced"
         if box_only and "user_id" not in session:
             # Signed-out visitor asked for box-only (e.g. by editing

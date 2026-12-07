@@ -25,10 +25,60 @@ top-3 list):
      (share of the top-20 the team beats with at least one member)
      - shared-counter penalty.
 
-Three styles per format:
+Styles per format:
   Balanced — role-optimised, as above.
   Meta     — highest-overall trio with the best coverage.
   Spice    — no top-5 overall Pokemon; best role scores from ranks 6-30.
+  ABB      — lead A, then safe switch + closer (the two backline
+             Pokemon, B + B) share at least one type. The first B
+             lures out the opponent's counter to B, the lead A
+             removes that counter, the second B sweeps. Scored like
+             Balanced, plus a bonus for the shared backline type and
+             for the lead beating the backline's shared counters.
+             The duplicate-type-pair penalty is NOT applied here:
+             sharing a type is the point of ABB, not a flaw.
+  ABA      — lead A and closer A share at least one type; the safe
+             switch B in the middle is a pivot of a different type
+             that covers the lead/closer's shared weakness (it beats
+             the counters the lead and closer share). Same scoring
+             as ABB, with the shared type on lead + closer.
+  Budget   — same role logic as Balanced, but the candidate pool is
+             filtered first to exclude Legendary, Mythical, Mega and
+             Shadow Pokemon. Rule, exactly:
+               * Legendary / Mythical — the species' own GameMaster
+                 tags (from data/pvpoke_snapshot.json, which stores
+                 PvPoke's gamemaster tags) contain "legendary" or
+                 "mythical". Checked on the exact speciesId, then
+                 on the base species (speciesId minus "_shadow").
+                 Palkia (Origin) is Legendary by tag, so it is
+                 excluded; "(Origin)" is NOT blanket-excluded by
+                 string — a non-legendary Origin form would pass.
+               * Mega — tags contain "mega", or speciesId contains
+                 "mega", or the name contains "(Mega)", "(Primal)"
+                 or "(Crowned". Primal/Crowned forms are Mega-
+                 equivalent forms; Kyogre (Primal) is also
+                 Legendary by tag, Zacian (Crowned Sword) too.
+               * Shadow — the name contains "(Shadow)" or the
+                 speciesId ends in "_shadow". A non-Shadow version
+                 of a shadow-eligible species IS allowed: the tag
+                 "shadoweligible" on its own does not exclude it.
+               * Ultra Beast — tags contain "ultrabeast". This is
+                 an addition to the four named categories, not in
+                 the original list: Ultra Beasts (e.g. Necrozma
+                 (Dawn Wings), Kartana) are raid-only like
+                 Legendaries, so a "common, cheap-to-build" team
+                 must not contain them. PvPoke's GameMaster tags
+                 Necrozma as "ultrabeast", not "legendary", so
+                 without this rule it would wrongly pass as Budget.
+             If a format has fewer than 3 budget-eligible Pokemon
+             in its pool, no Budget team is generated for it (the
+             output records None) rather than inventing one.
+  ABB/ABA also require the three members to be three different
+  base species (e.g. Altaria and Altaria (Shadow) count as the
+  same species) and at most one Mega-equivalent per team
+  (a speciesId containing "mega" or "primal", or a name with
+  "(Mega)" or "(Primal)" — Primal Reversion counts as a Mega
+  Evolution in GO Battle League, so it counts here too).
 
 Themed cups (Daydream Destinations, Great League Edition):
   the cup is the Great League pool filtered by allowed types,
@@ -78,6 +128,34 @@ def types_of(snap, species_id):
     base = species_id.replace("_shadow", "")
     info = snap["pokemon_types"].get(base)
     return info["types"] if info else []
+
+def tags_of(snap, species_id):
+    """GameMaster tags for a species, exact id first, then base id."""
+    info = snap["pokemon_types"].get(species_id)
+    if info and info.get("tags"):
+        return info["tags"]
+    base = species_id.replace("_shadow", "")
+    info = snap["pokemon_types"].get(base)
+    return info.get("tags", []) if info else []
+
+def is_budget_eligible(snap, p):
+    """Budget rule (see module docstring): no Legendary, Mythical,
+    Mega or Shadow Pokemon. A non-Shadow version of a
+    shadow-eligible species is allowed."""
+    name = p["name"]
+    sid = p["speciesId"]
+    if "(Shadow)" in name or sid.endswith("_shadow"):
+        return False
+    tags = tags_of(snap, sid)
+    if "legendary" in tags or "mythical" in tags:
+        return False
+    if "ultrabeast" in tags:
+        return False
+    if "mega" in tags or "mega" in sid:
+        return False
+    if "(Mega)" in name or "(Primal)" in name or "(Crowned" in name:
+        return False
+    return True
 
 def build_pool(snap, fmt_key, allowed_types=None):
     """Return list of dicts merging overall + role scores for one format."""
@@ -148,18 +226,113 @@ def shared_counter_penalty(team):
             c[opp] += 1
     return sum(v - 1 for v in c.values() if v > 1)
 
-def team_score(pool_top20, team):
+def team_score(pool_top20, team, apply_dup_penalty=True):
     mean_overall = sum(m["overall"] for m in team) / 3
     cov = coverage(pool_top20, team)
     penalty = shared_counter_penalty(team)
     dup_type = 0
-    seen = set()
-    for m in team:
-        key = tuple(sorted(m["types"]))
-        if key in seen:
-            dup_type += 1
-        seen.add(key)
+    if apply_dup_penalty:
+        seen = set()
+        for m in team:
+            key = tuple(sorted(m["types"]))
+            if key in seen:
+                dup_type += 1
+            seen.add(key)
     return round(mean_overall * 0.6 + cov * 100 * 0.35 - penalty * 2 - dup_type * 3, 1), round(cov * 100, 0)
+
+def _shared_counters(a, b):
+    """Counters (top 5 each) shared by two team members."""
+    return set(list(a["counters"])[:5]) & set(list(b["counters"])[:5])
+
+def _covers(attacker, opponents):
+    """How many of `opponents` the attacker beats (PvPoke matchups)."""
+    return sum(1 for o in opponents if o in attacker["matchups"])
+
+def _base_species(name):
+    """Base species of a display name: 'Altaria (Shadow)' -> 'altaria',
+    'Sableye (Mega)' -> 'sableye'. Form variants count as the same
+    species for ABB/ABA team-building."""
+    return name.split("(")[0].strip().lower()
+
+def _mega_equivalents(team):
+    """Mega + Primal forms in a team (both count as one Mega
+    Evolution in GO Battle League)."""
+    n = 0
+    for m in team:
+        if "mega" in m["speciesId"] or "primal" in m["speciesId"]:
+            n += 1
+        elif "(Mega)" in m["name"] or "(Primal)" in m["name"]:
+            n += 1
+    return n
+
+def _search_constrained(pool, constraint, bonus):
+    """Bounded search like pick_team, but only teams satisfying
+    `constraint(lead, switch, closer)`, scored with the duplicate-
+    type penalty switched off (sharing a type is the point here)
+    plus `bonus(lead, switch, closer)`. The three members must be
+    three different base species, and at most one Mega-equivalent
+    is allowed. Returns the pick_team-style dict, or None if no
+    combination satisfies the constraint."""
+    top20 = pool[:20]
+    candidates = pool[:30]
+    for width in (12, 20):
+        leads = sorted(candidates, key=lambda p: -p["lead"])[:width]
+        switches = sorted(candidates, key=lambda p: -p["switch"])[:width]
+        closers = sorted(candidates, key=lambda p: -p["closer"])[:width]
+        best, best_key = None, None
+        for lead, switch, closer in itertools.product(leads, switches, closers):
+            team = [lead, switch, closer]
+            if len({_base_species(m["name"]) for m in team}) < 3:
+                continue
+            if _mega_equivalents(team) > 1:
+                continue
+            if not constraint(lead, switch, closer):
+                continue
+            score, cov = team_score(top20, team, apply_dup_penalty=False)
+            key = (score + (lead["lead"] + switch["switch"] + closer["closer"]) / 30.0
+                   + bonus(lead, switch, closer))
+            if best_key is None or key > best_key:
+                best, best_key = (lead, switch, closer, score, cov), key
+        if best is not None:
+            lead, switch, closer, score, cov = best
+            return {
+                "lead": serialise(lead), "switch": serialise(switch),
+                "closer": serialise(closer), "team_score": score,
+                "meta_coverage_pct": cov,
+                "shared_counter_penalty": shared_counter_penalty([lead, switch, closer]),
+            }
+    return None
+
+def pick_abb(pool):
+    """ABB: switch + closer share a type; lead beats their shared counters."""
+    def constraint(lead, switch, closer):
+        return bool(set(switch["types"]) & set(closer["types"]))
+    def bonus(lead, switch, closer):
+        shared = set(switch["types"]) & set(closer["types"])
+        sc = _shared_counters(switch, closer)
+        return 3 * len(shared) + 2 * _covers(lead, sc)
+    return _search_constrained(pool, constraint, bonus)
+
+def pick_aba(pool):
+    """ABA: lead + closer share a type; switch is a different-type
+    pivot that beats the counters lead and closer share."""
+    def constraint(lead, switch, closer):
+        shared = set(lead["types"]) & set(closer["types"])
+        return bool(shared) and not (set(switch["types"]) & shared)
+    def bonus(lead, switch, closer):
+        shared = set(lead["types"]) & set(closer["types"])
+        sc = _shared_counters(lead, closer)
+        return 3 * len(shared) + 2 * _covers(switch, sc)
+    return _search_constrained(pool, constraint, bonus)
+
+def pick_budget(pool, snap):
+    """Budget: Balanced role logic on a pool filtered to exclude
+    Legendary / Mythical / Mega / Shadow Pokemon (see
+    is_budget_eligible). Returns None if fewer than 3 eligible."""
+    budget_pool = [p for p in pool if is_budget_eligible(snap, p)]
+    if len(budget_pool) < 3:
+        return None
+    return pick_team(budget_pool, "balanced")
 
 def pick_team(pool, style):
     top20 = pool[:20]
@@ -218,6 +391,17 @@ def serialise(p):
             "switch": round(p["switch"], 1), "closer": round(p["closer"], 1),
             "moveset": p["moveset"], "stats": p["stats"]}
 
+STYLES = ("balanced", "meta", "spice", "abb", "aba", "budget")
+
+def build_teams(pool, snap):
+    """All six styles for one pool. ABB/ABA/Budget return None if
+    no team satisfies their rule (never an invented team)."""
+    teams = {style: pick_team(pool, style) for style in ("balanced", "meta", "spice")}
+    teams["abb"] = pick_abb(pool)
+    teams["aba"] = pick_aba(pool)
+    teams["budget"] = pick_budget(pool, snap)
+    return teams
+
 def generate_all():
     snap = load_snapshot()
     out = {"season": snap["season"], "source": snap["source"], "formats": {}}
@@ -227,15 +411,19 @@ def generate_all():
             "label": fmt["label"], "cp_cap": fmt["cp_cap"],
             "pool_size_top40": len(pool),
             "top_10": [serialise(p) for p in pool[:10]],
-            "teams": {style: pick_team(pool, style) for style in ("balanced", "meta", "spice")},
+            "teams": build_teams(pool, snap),
         }
-        print(f"{fmt['label']}: balanced = " +
-              ", ".join(out["formats"][fmt_key]["teams"]["balanced"][r]["name"]
-                        for r in ("lead", "switch", "closer")))
+        for style in STYLES:
+            t = out["formats"][fmt_key]["teams"][style]
+            if t:
+                print(f"{fmt['label']}: {style} = " +
+                      ", ".join(t[r]["name"] for r in ("lead", "switch", "closer")))
+            else:
+                print(f"{fmt['label']}: {style} = NONE (no team satisfies the rule)")
     # Themed cups: full Great League pool, type-filtered
     for key, (label, allowed) in THEMED_CUPS.items():
         pool = build_themed_pool(snap, allowed)
-        teams = {style: pick_team(pool, style) for style in ("balanced", "meta", "spice")}
+        teams = build_teams(pool, snap)
         out["formats"][key] = {
             "label": f"{label} (Great League Edition)", "cp_cap": 1500,
             "pool_size_top40": len(pool),
@@ -243,11 +431,13 @@ def generate_all():
             "teams": teams,
             "note": "Coverage-optimised from open Great League scores; PvPoke does not publish a stable cup-specific ranking file for every themed cup, so role scores = overall score here.",
         }
-        if teams["balanced"]:
-            print(f"{label}: balanced = " +
-                  ", ".join(teams["balanced"][r]["name"] for r in ("lead", "switch", "closer")))
-        else:
-            print(f"{label}: no team — pool too small ({len(pool)})")
+        for style in STYLES:
+            t = teams[style]
+            if t:
+                print(f"{label}: {style} = " +
+                      ", ".join(t[r]["name"] for r in ("lead", "switch", "closer")))
+            else:
+                print(f"{label}: {style} = NONE (no team satisfies the rule)")
     (HERE / "generated_teams.json").write_text(json.dumps(out, indent=2))
     return out
 

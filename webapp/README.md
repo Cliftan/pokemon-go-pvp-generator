@@ -14,11 +14,19 @@ multi-device sync matter.
 
 - All 11 Daydream Destinations formats (Little, Great, Ultra,
   Master, Mega Great/Ultra/Master, Mountain, Holiday, Fighting,
-  Jungle Cups), Balanced / Meta / Spice teams from live PvPoke
-  rankings in `../generated_teams.json`.
+  Jungle Cups), Balanced / Meta / Spice / ABB / ABA / Budget teams
+  from live PvPoke rankings in `../generated_teams.json`.
+  ABB: the two backline Pokemon share a type (first lures the
+  counter, second sweeps). ABA: lead and closer share a type, the
+  switch covers it — except Fighting Cup, which has no ABA team
+  (every Pokemon there is Fighting-type, so the switch can never
+  be a different type). Budget: no Legendary, Mythical, Mega,
+  Shadow or Ultra Beast Pokemon.
 - Anyone can generate teams, reroll, and view rankings without an
-  account. Register / sign in / sign out is only needed to save
-  teams and to build from your own box. Passwords are hashed with
+  account. Reroll fetches in the background and swaps only the
+  team and threat sections in place — no full page reload.
+  Register / sign in / sign out is only needed to save teams and
+  to build from your own box. Passwords are hashed with
   Werkzeug (`generate_password_hash`) and never stored in plain text.
 - My Box: add one by one, paste a list, or upload a CSV (Name
   required, CP/Form when present). CP is checked against each
