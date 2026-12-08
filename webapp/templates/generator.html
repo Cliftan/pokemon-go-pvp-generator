@@ -7,7 +7,7 @@
   {% for key, fmt in formats.items() %}
   <a class="format-card {% if key == format_key %}active{% endif %}"
      style="--fmt-accent: {{ format_accents[key] }}"
-     href="{{ url_for('generator') }}?format={{ key }}&amp;style={{ style }}{% if box_only %}&amp;box_only=1{% endif %}">
+     href="{{ url_for('generator') }}?format={{ key }}&amp;style={{ style }}{% if box_only %}&amp;box_only=1{% endif %}{% if anchor %}&amp;anchor={{ anchor|urlencode }}{% endif %}">
     <span class="format-name">{{ format_names[key] }}</span>
     <span class="format-sub">{{ format_subs[key] }}</span>
   </a>
@@ -26,6 +26,13 @@
           {% endfor %}
         </select>
       </div>
+      <div class="anchor-field">
+        <span class="field-label">Anchor</span>
+        <input type="text" name="anchor" list="anchor-list" value="{{ anchor or '' }}" placeholder="e.g. Quagsire" autocomplete="off">
+        <datalist id="anchor-list">
+          {% for p in anchor_options %}<option value="{{ p.name }}">{% endfor %}
+        </datalist>
+      </div>
       <div class="box-field">
         {% if session.get('user_id') %}
         <label class="check"><input type="checkbox" name="box_only" value="1" {% if box_only %}checked{% endif %}> Build from my box only</label>
@@ -37,6 +44,9 @@
       <button class="btn btn-primary" type="submit">Generate team</button>
     </div>
     <p class="hint style-explainer" id="style-explainer">{{ styles[style][1] }}</p>
+    {% if anchor_pokemon %}
+    <p class="hint">Anchored around <strong>{{ anchor_pokemon.name }}</strong> — the other two are picked from this format's meta pool by role score and type coverage.</p>
+    {% endif %}
   </form>
   <p class="hint">Live now: {{ season_dates[format_key] }}.</p>
   {% if session.get('user_id') %}
@@ -44,8 +54,9 @@
   {% else %}
   <p class="hint"><a href="{{ url_for('login', next=url_for('generator')) }}">Sign in</a> to build from your box — upload your CalcyIV CSV and generate teams only from Pokemon you own.</p>
   {% endif %}
-  <form method="post" action="{{ url_for('generator') }}?format={{ format_key }}&amp;style={{ style }}" class="inline" id="reroll-form">
+  <form method="post" action="{{ url_for('generator') }}?format={{ format_key }}&amp;style={{ style }}{% if anchor %}&amp;anchor={{ anchor|urlencode }}{% endif %}" class="inline" id="reroll-form">
     <input type="hidden" name="reroll" value="1">
+    {% if anchor %}<input type="hidden" name="anchor" value="{{ anchor }}">{% endif %}
     <button class="btn" type="submit" id="reroll-btn">Reroll — a different trio from this format's top 10</button>
   </form>
 </section>

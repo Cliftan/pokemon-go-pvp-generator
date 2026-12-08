@@ -28,6 +28,18 @@ multi-device sync matter.
   Register / sign in / sign out is only needed to save teams and
   to build from your own box. Passwords are hashed with
   Werkzeug (`generate_password_hash`) and never stored in plain text.
+- Anchor: type a Pokemon (e.g. Quagsire) and the team is built
+  around it — it takes whichever role it scores best in, and the
+  other two are picked from the format's meta pool by role score
+  and type diversity, still following the chosen style (ABB/ABA
+  sharing rules, Budget eligibility, Spice's top-5 exclusion).
+  Reroll keeps the anchor and re-rolls only the other two. If the
+  anchor is not in that format's pool, or breaks the style's rule
+  (e.g. a Legendary anchor with Budget), the site says so and
+  shows a normal team instead — it never silently swaps forms
+  (anchoring "Sableye (Mega)" in Great League falls back rather
+  than becoming Sableye (Shadow)). With "Build from my box" the
+  anchor must be one you own.
 - My Box: add one by one, paste a list, or upload a CSV (Name
   required, CP/Form when present). CP is checked against each
   league cap; species-only matches are flagged "form unconfirmed".

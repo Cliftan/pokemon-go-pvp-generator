@@ -265,7 +265,7 @@ def _mega_equivalents(team):
             n += 1
     return n
 
-def _search_constrained(pool, constraint, bonus):
+def _search_constrained(pool, constraint, bonus, snap=None):
     """Bounded search like pick_team, but only teams satisfying
     `constraint(lead, switch, closer)`, scored with the duplicate-
     type penalty switched off (sharing a type is the point here)
@@ -296,14 +296,14 @@ def _search_constrained(pool, constraint, bonus):
         if best is not None:
             lead, switch, closer, score, cov = best
             return {
-                "lead": serialise(lead), "switch": serialise(switch),
-                "closer": serialise(closer), "team_score": score,
+                "lead": serialise(lead, snap), "switch": serialise(switch, snap),
+                "closer": serialise(closer, snap), "team_score": score,
                 "meta_coverage_pct": cov,
                 "shared_counter_penalty": shared_counter_penalty([lead, switch, closer]),
             }
     return None
 
-def pick_abb(pool):
+def pick_abb(pool, snap=None):
     """ABB: switch + closer share a type; lead beats their shared counters."""
     def constraint(lead, switch, closer):
         return bool(set(switch["types"]) & set(closer["types"]))
@@ -311,9 +311,9 @@ def pick_abb(pool):
         shared = set(switch["types"]) & set(closer["types"])
         sc = _shared_counters(switch, closer)
         return 3 * len(shared) + 2 * _covers(lead, sc)
-    return _search_constrained(pool, constraint, bonus)
+    return _search_constrained(pool, constraint, bonus, snap)
 
-def pick_aba(pool):
+def pick_aba(pool, snap=None):
     """ABA: lead + closer share a type; switch is a different-type
     pivot that beats the counters lead and closer share."""
     def constraint(lead, switch, closer):
@@ -323,7 +323,7 @@ def pick_aba(pool):
         shared = set(lead["types"]) & set(closer["types"])
         sc = _shared_counters(lead, closer)
         return 3 * len(shared) + 2 * _covers(switch, sc)
-    return _search_constrained(pool, constraint, bonus)
+    return _search_constrained(pool, constraint, bonus, snap)
 
 def pick_budget(pool, snap):
     """Budget: Balanced role logic on a pool filtered to exclude
@@ -332,9 +332,9 @@ def pick_budget(pool, snap):
     budget_pool = [p for p in pool if is_budget_eligible(snap, p)]
     if len(budget_pool) < 3:
         return None
-    return pick_team(budget_pool, "balanced")
+    return pick_team(budget_pool, "balanced", snap)
 
-def pick_team(pool, style):
+def pick_team(pool, style, snap=None):
     top20 = pool[:20]
     if style == "meta":
         candidates = pool[:12]
@@ -380,25 +380,32 @@ def pick_team(pool, style):
         best = (lead, switch, closer, score, cov)
     lead, switch, closer, score, cov = best
     return {
-        "lead": serialise(lead), "switch": serialise(switch), "closer": serialise(closer),
-        "team_score": score, "meta_coverage_pct": cov,
+        "lead": serialise(lead, snap), "switch": serialise(switch, snap),
+        "closer": serialise(closer, snap), "team_score": score,
+        "meta_coverage_pct": cov,
         "shared_counter_penalty": shared_counter_penalty([lead, switch, closer]),
     }
 
-def serialise(p):
+def serialise(p, snap=None):
+    # "budget" is the Budget-style eligibility flag (no Legendary /
+    # Mythical / Mega / Shadow / Ultra Beast, per is_budget_eligible).
+    # The Flask site reads it when building an anchored Budget team,
+    # since it has no GameMaster tags of its own. Without a snapshot
+    # it defaults to True — never silently exclude a Pokemon.
     return {"name": p["name"], "speciesId": p["speciesId"], "types": p["types"],
             "overall": p["overall"], "lead": round(p["lead"], 1),
             "switch": round(p["switch"], 1), "closer": round(p["closer"], 1),
-            "moveset": p["moveset"], "stats": p["stats"]}
+            "moveset": p["moveset"], "stats": p["stats"],
+            "budget": is_budget_eligible(snap, p) if snap is not None else True}
 
 STYLES = ("balanced", "meta", "spice", "abb", "aba", "budget")
 
 def build_teams(pool, snap):
     """All six styles for one pool. ABB/ABA/Budget return None if
     no team satisfies their rule (never an invented team)."""
-    teams = {style: pick_team(pool, style) for style in ("balanced", "meta", "spice")}
-    teams["abb"] = pick_abb(pool)
-    teams["aba"] = pick_aba(pool)
+    teams = {style: pick_team(pool, style, snap) for style in ("balanced", "meta", "spice")}
+    teams["abb"] = pick_abb(pool, snap)
+    teams["aba"] = pick_aba(pool, snap)
     teams["budget"] = pick_budget(pool, snap)
     return teams
 
@@ -410,7 +417,7 @@ def generate_all():
         out["formats"][fmt_key] = {
             "label": fmt["label"], "cp_cap": fmt["cp_cap"],
             "pool_size_top40": len(pool),
-            "top_10": [serialise(p) for p in pool[:10]],
+            "top_10": [serialise(p, snap) for p in pool[:10]],
             "teams": build_teams(pool, snap),
         }
         for style in STYLES:
@@ -427,7 +434,7 @@ def generate_all():
         out["formats"][key] = {
             "label": f"{label} (Great League Edition)", "cp_cap": 1500,
             "pool_size_top40": len(pool),
-            "top_10": [serialise(p) for p in pool[:10]],
+            "top_10": [serialise(p, snap) for p in pool[:10]],
             "teams": teams,
             "note": "Coverage-optimised from open Great League scores; PvPoke does not publish a stable cup-specific ranking file for every themed cup, so role scores = overall score here.",
         }

@@ -267,15 +267,177 @@ def create_app():
         team = fmt["teams"].get(style) or fmt["teams"]["balanced"]
         return [team["lead"], team["switch"], team["closer"]], team
 
-    def reroll_team(format_key, style):
+    def find_anchor(pool, name):
+        """Find the Pokemon an anchor name refers to, in `pool`.
+
+        Exact name first ("Galarian Stunfisk" also matches
+        "Stunfisk (Galarian)"). A name with no form in it ("Stunfisk")
+        matches the highest-ranked form of that species — but a name
+        that names a form ("Sableye (Mega)") never silently swaps to
+        a different form ("Sableye (Shadow)"): if that exact form is
+        not in this format's pool, it is not found."""
+        norm = _norm(name)
+        for p in pool:
+            if _norm(p["name"]) == norm:
+                return p
+            if _norm(p["name"].replace("(", " ").replace(")", " ")) == norm:
+                return p
+        if "(" in name:
+            return None
+        base = _base_name(name)
+        for p in sorted(pool, key=lambda p: -p["overall"]):
+            if base and _base_name(p["name"]) == base:
+                return p
+        return None
+
+    def _is_mega(p):
+        return ("mega" in p["speciesId"] or "primal" in p["speciesId"]
+                or "(Mega)" in p["name"] or "(Primal)" in p["name"])
+
+    def _base_species(name):
+        return name.split("(")[0].strip().lower()
+
+    def anchor_team(pool, format_key, style, anchor):
+        """Build a team around one Pokemon (the anchor), picking the
+        other two from `pool` by role score and type diversity.
+
+        The anchor takes whichever role (Lead / Safe Switch / Closer)
+        it scores best in; the partners fill the other two roles.
+        Style rules still apply where they can: ABB needs the back
+        two to share a type, ABA needs lead + closer to share one,
+        Budget needs all three Budget-eligible (the "budget" flag
+        comes from generator.py's GameMaster tags), Spice excludes
+        top-5 overall Pokemon. Returns (team, meta, error) — error
+        is a human-readable string when no team satisfies the rule,
+        and the caller falls back to a normal team.
+
+        Honest limit: the Flask site only has the top-10 + pre-built
+        team members per format (no full matchup data), so partners
+        are chosen by role score and type diversity, not by simulated
+        matchups the way generator.py does it."""
+        top5 = {p["speciesId"] for p in FORMATS[format_key]["top_10"][:5]}
+        if style == "spice" and anchor["speciesId"] in top5:
+            return [], None, (
+                f"{anchor['name']} is top-5 in {FORMATS[format_key]['label']}, "
+                "and Spice excludes top-5 Pokemon — showing a normal team instead."
+            )
+        if style == "budget" and not anchor.get("budget", True):
+            return [], None, (
+                f"{anchor['name']} is not Budget-eligible (Legendary, Mythical, "
+                "Mega, Shadow or Ultra Beast) — showing a normal team instead."
+            )
+        roles = ("lead", "switch", "closer")
+        others = [p for p in pool if p["speciesId"] != anchor["speciesId"]]
+        best, best_key = None, None
+        for anchor_role in roles:
+            rest_roles = [r for r in roles if r != anchor_role]
+            for i, p1 in enumerate(others):
+                for p2 in others[i + 1:]:
+                    for a, b in ((p1, p2), (p2, p1)):
+                        team = {anchor_role: anchor,
+                                rest_roles[0]: a, rest_roles[1]: b}
+                        members = [team["lead"], team["switch"], team["closer"]]
+                        if len({_base_species(m["name"]) for m in members}) < 3:
+                            continue
+                        if sum(1 for m in members if _is_mega(m)) > 1:
+                            continue
+                        if style == "budget" and not all(
+                                m.get("budget", True) for m in members):
+                            continue
+                        if style == "spice" and any(
+                                m["speciesId"] in top5 for m in members):
+                            continue
+                        shared = set()
+                        if style == "abb":
+                            shared = set(team["switch"]["types"]) & set(team["closer"]["types"])
+                            if not shared:
+                                continue
+                        elif style == "aba":
+                            shared = set(team["lead"]["types"]) & set(team["closer"]["types"])
+                            if not shared or (set(team["switch"]["types"]) & shared):
+                                continue
+                        # Role scores, plus a bonus for the shared type
+                        # in ABB/ABA and a penalty for duplicated type
+                        # pairs in the other styles.
+                        key = sum(m[r] for m, r in
+                                  ((team["lead"], "lead"), (team["switch"], "switch"),
+                                   (team["closer"], "closer")))
+                        if style in ("abb", "aba"):
+                            key += 3 * len(shared)
+                        else:
+                            seen = set()
+                            for m in members:
+                                t = tuple(sorted(m["types"]))
+                                if t in seen:
+                                    key -= 3
+                                seen.add(t)
+                        if style == "meta":
+                            key += sum(m["overall"] for m in members) / 10.0
+                        if best_key is None or key > best_key:
+                            best, best_key = members, key
+        if best is None:
+            return [], None, (
+                f"No {STYLES[style][0]} team can be built around "
+                f"{anchor['name']} for {FORMATS[format_key]['label']} — "
+                "showing a normal team instead."
+            )
+        meta = {"team_score": round(sum(m["overall"] for m in best) / 3, 1),
+                "meta_coverage_pct": None, "shared_counter_penalty": None}
+        return best, meta, None
+
+    def reroll_team(format_key, style, anchor=None):
         """A different trio from the format's top 10, seeded by a
         per-format reroll counter in the session. Deterministic for
-        a given counter, so refresh does not reshuffle the team."""
+        a given counter, so refresh does not reshuffle the team.
+        With an anchor, the anchor stays and only the other two
+        are re-rolled."""
         pool = sorted(
             pool_for_format(format_key), key=lambda p: -p["overall"]
         )[:10]
         count = session.get("reroll", {}).get(format_key, 0)
         rng = random.Random(f"{format_key}:{style}:{count}")
+        if anchor is not None:
+            # Partners must be different base species from the anchor
+            # and from each other (Quagsire + Quagsire (Shadow) is
+            # the same species twice, not a team of three).
+            others = [p for p in pool
+                      if p["speciesId"] != anchor["speciesId"]
+                      and _base_species(p["name"]) != _base_species(anchor["name"])]
+            if len(others) < 2:
+                return [anchor], {"team_score": round(anchor["overall"], 1),
+                                  "meta_coverage_pct": None,
+                                  "shared_counter_penalty": None}
+            first = rng.choice(others)
+            second_pool = [p for p in others
+                           if _base_species(p["name"]) != _base_species(first["name"])]
+            if not second_pool:
+                # Degenerate pool (essentially never with a top-10):
+                # fall through to a plain reroll rather than serving
+                # a two-Pokemon team.
+                picks = rng.sample(pool, 3)
+                picks.sort(key=lambda p: -p["lead"])
+                lead = picks[0]
+                rest = sorted(picks[1:], key=lambda p: -p["switch"])
+                switch, closer = rest[0], rest[1]
+                score = round(sum(p["overall"] for p in picks) / 3, 1)
+                return [lead, switch, closer], {
+                    "team_score": score, "meta_coverage_pct": None,
+                    "shared_counter_penalty": None,
+                }
+            picks = [anchor, first, rng.choice(second_pool)]
+            # Anchor keeps its best role; partners take the rest by role score.
+            anchor_role = max(("lead", "switch", "closer"),
+                              key=lambda r: anchor[r])
+            rest_roles = [r for r in ("lead", "switch", "closer") if r != anchor_role]
+            rest = sorted([p for p in picks if p is not anchor],
+                          key=lambda p: -p[rest_roles[0]])
+            team = {anchor_role: anchor, rest_roles[0]: rest[0],
+                    rest_roles[1]: rest[1]}
+            members = [team["lead"], team["switch"], team["closer"]]
+            score = round(sum(p["overall"] for p in members) / 3, 1)
+            return members, {"team_score": score,
+                             "meta_coverage_pct": None,
+                             "shared_counter_penalty": None}
         picks = rng.sample(pool, 3)
         # Order by role scores: best lead first, then switch, closer.
         picks.sort(key=lambda p: -p["lead"])
@@ -365,10 +527,24 @@ def create_app():
         format_key = request.values.get("format", "great")
         style = request.values.get("style", "balanced")
         box_only = request.values.get("box_only") == "1"
+        anchor_name = (request.values.get("anchor") or "").strip()
         if format_key not in FORMATS:
             format_key = "great"
         if style not in STYLES:
             style = "balanced"
+        # Anchor: one Pokemon the team is built around. It must be in
+        # this format's meta pool (or in the user's box when box-only);
+        # otherwise fall back to a normal team and say so.
+        anchor = None
+        if anchor_name:
+            anchor = find_anchor(pool_for_format(format_key), anchor_name)
+            if not anchor:
+                flash(
+                    f"Couldn't find {anchor_name} in "
+                    f"{FORMATS[format_key]['label']} — showing a normal "
+                    "team instead."
+                )
+                anchor_name = ""
         if FORMATS[format_key]["teams"].get(style) is None:
             # No team satisfies this style's rule for this format
             # (e.g. ABA in Fighting Cup: every Pokemon there is
@@ -390,9 +566,15 @@ def create_app():
             counters = session.get("reroll", {})
             counters[format_key] = counters.get(format_key, 0) + 1
             session["reroll"] = counters
-            team, meta = reroll_team(format_key, style)
+            team, meta = reroll_team(format_key, style, anchor)
         elif box_only:
-            team, meta, error = box_team(format_key, style)
+            team, meta, error = box_team(format_key, style, anchor)
+            if error:
+                flash(error)
+                team, meta = team_for(format_key, style)
+        elif anchor:
+            team, meta, error = anchor_team(
+                pool_for_format(format_key), format_key, style, anchor)
             if error:
                 flash(error)
                 team, meta = team_for(format_key, style)
@@ -411,10 +593,13 @@ def create_app():
             "generator.html", formats=FORMATS, format_key=format_key,
             style=style, team=team, meta=meta, plans=plans,
             box_only=box_only, counts=eligible_counts(),
-            season_dates=SEASON_DATES,
+            season_dates=SEASON_DATES, anchor=anchor_name,
+            anchor_pokemon=anchor,
+            anchor_options=sorted(pool_for_format(format_key),
+                                  key=lambda p: -p["overall"]),
         )
 
-    def box_team(format_key, style):
+    def box_team(format_key, style, anchor=None):
         """Build a team only from the user's owned, CP-legal Pokemon."""
         fmt = FORMATS[format_key]
         cap = fmt["cp_cap"]
@@ -430,6 +615,23 @@ def create_app():
                 f"Only {len(owned)} Pokemon from your box are eligible for "
                 f"{fmt['label']} (need 3). Add more to your box first."
             )
+        if anchor is not None:
+            # The anchor must be one the user actually owns (and is
+            # CP-legal here); otherwise fall back to a normal box team.
+            # Exact form first, then the same species in another form.
+            owned_anchor = next(
+                (p for p in owned if p["speciesId"] == anchor["speciesId"]), None)
+            if owned_anchor is None:
+                owned_anchor = next(
+                    (p for p in owned
+                     if _base_species(p["name"]) == _base_species(anchor["name"])),
+                    None)
+            if owned_anchor is None:
+                return [], None, (
+                    f"{anchor['name']} isn't in your box for "
+                    f"{fmt['label']} — showing a normal box team instead."
+                )
+            return anchor_team(owned, format_key, style, owned_anchor)
         owned.sort(key=lambda p: -p["overall"])
         lead = max(owned, key=lambda p: p["lead"])
         rest = [p for p in owned if p is not lead]
