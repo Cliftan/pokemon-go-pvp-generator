@@ -205,20 +205,20 @@ Top 10: Tinkaton, Clefable, Corviknight, Muk (Alolan), Zygarde (Complete Forme),
 ## Master League: Mega Edition — CP cap none
 Top 10: Kyogre (Primal), Palkia (Origin), Gyarados (Mega), Garchomp (Mega), Zacian (Crowned Sword), Dragonite (Mega), Rayquaza (Mega), Groudon (Primal), Dialga (Origin), Mewtwo (Mega Y)
 
-### Balanced — team score 70.5, meta coverage 50.0%
-- **Lead: Rayquaza (Mega)** (dragon, flying) — overall 92.3, lead 95.8 / switch 85.7 / closer 88 — Dragon Tail / Breaking Swipe / Dragon Ascent
-- **Switch: Zacian (Crowned Sword)** (fairy, steel) — overall 93, lead 66.3 / switch 93 / closer 73.6 — Metal Claw / Close Combat / Behemoth Blade
-- **Closer: Kyogre (Primal)** (water) — overall 99.5, lead 97.9 / switch 69.9 / closer 100 — Waterfall / Avalanche / Thunder
-
-### Meta — team score 70.5, meta coverage 50.0%
+### Balanced — team score 63.5, meta coverage 40.0%
 - **Lead: Kyogre (Primal)** (water) — overall 99.5, lead 97.9 / switch 69.9 / closer 100 — Waterfall / Avalanche / Thunder
-- **Switch: Zacian (Crowned Sword)** (fairy, steel) — overall 93, lead 66.3 / switch 93 / closer 73.6 — Metal Claw / Close Combat / Behemoth Blade
-- **Closer: Rayquaza (Mega)** (dragon, flying) — overall 92.3, lead 95.8 / switch 85.7 / closer 88 — Dragon Tail / Breaking Swipe / Dragon Ascent
+- **Switch: Palkia (Origin)** (water, dragon) — overall 94.9, lead 80 / switch 69.1 / closer 71.2 — Dragon Breath / Aqua Tail / Spacial Rend
+- **Closer: Zacian (Crowned Sword)** (fairy, steel) — overall 93, lead 66.3 / switch 93 / closer 73.6 — Metal Claw / Close Combat / Behemoth Blade
 
-### Spice — team score 62.2, meta coverage 50.0%
+### Meta — team score 69.1, meta coverage 50.0%
+- **Lead: Garchomp (Mega)** (dragon, ground) — overall 93.2, lead 100 / switch 100 / closer 78.8 — Dragon Tail / Earth Power / Twister
+- **Switch: Zacian (Crowned Sword)** (fairy, steel) — overall 93, lead 66.3 / switch 93 / closer 73.6 — Metal Claw / Close Combat / Behemoth Blade
+- **Closer: Dialga (Origin)** (steel, dragon) — overall 91.6, lead 81.1 / switch 74.2 / closer 76.9 — Dragon Breath / Roar Of Time / Iron Head
+
+### Spice — team score 62.4, meta coverage 45.0%
 - **Lead: Dragonite (Mega)** (dragon, flying) — overall 92.4, lead 96 / switch 88.4 / closer 86.1 — Dragon Breath / Thunder Punch / Super Power / Outrage Plus
 - **Switch: Kyogre** (water) — overall 89.2, lead 66.6 / switch 89.2 / closer 67.1 — Waterfall / Avalanche / Origin Pulse
-- **Closer: Groudon (Primal)** (fire, ground) — overall 92, lead 86 / switch 53.5 / closer 97.9 — Dragon Tail / Precipice Blades / Fire Punch
+- **Closer: Dialga (Origin)** (steel, dragon) — overall 91.6, lead 81.1 / switch 74.2 / closer 76.9 — Dragon Breath / Roar Of Time / Iron Head
 
 ### Abb — team score 69.1, meta coverage 50.0%
 - **Lead: Garchomp (Mega)** (dragon, ground) — overall 93.2, lead 100 / switch 100 / closer 78.8 — Dragon Tail / Earth Power / Twister

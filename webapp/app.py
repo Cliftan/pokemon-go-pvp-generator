@@ -291,8 +291,33 @@ def create_app():
         return None
 
     def _is_mega(p):
+        # Mega-equivalent: a Mega Evolution or a Primal Reversion
+        # (Primal counts as your Mega in GO Battle League). Crowned
+        # forms are form changes, not Mega Evolutions, so they do
+        # not count against the one-Mega-per-team limit.
         return ("mega" in p["speciesId"] or "primal" in p["speciesId"]
                 or "(Mega)" in p["name"] or "(Primal)" in p["name"])
+
+    def _enforce_one_mega(pool, picks):
+        """Drop extra Mega-equivalents from `picks`, replacing the
+        lowest-overall extra Mega/Primal with the highest-overall
+        non-Mega from `pool` that is not already picked and is a
+        different base species. Returns a legal trio (or the input
+        unchanged if no replacement exists)."""
+        picks = list(picks)
+        while sum(1 for p in picks if _is_mega(p)) > 1:
+            megas = [p for p in picks if _is_mega(p)]
+            drop = min(megas, key=lambda p: p["overall"])
+            picked_ids = {p["speciesId"] for p in picks}
+            picked_base = {_base_species(p["name"]) for p in picks}
+            rest = [p for p in sorted(pool, key=lambda p: -p["overall"])
+                    if p["speciesId"] not in picked_ids
+                    and _base_species(p["name"]) not in picked_base
+                    and not _is_mega(p)]
+            if not rest:
+                break
+            picks[picks.index(drop)] = rest[0]
+        return picks
 
     def _base_species(name):
         return name.split("(")[0].strip().lower()
@@ -399,17 +424,21 @@ def create_app():
         if anchor is not None:
             # Partners must be different base species from the anchor
             # and from each other (Quagsire + Quagsire (Shadow) is
-            # the same species twice, not a team of three).
+            # the same species twice, not a team of three). If the
+            # anchor is a Mega/Primal, partners must not be — one
+            # Mega-equivalent per team.
             others = [p for p in pool
                       if p["speciesId"] != anchor["speciesId"]
-                      and _base_species(p["name"]) != _base_species(anchor["name"])]
+                      and _base_species(p["name"]) != _base_species(anchor["name"])
+                      and not (_is_mega(anchor) and _is_mega(p))]
             if len(others) < 2:
                 return [anchor], {"team_score": round(anchor["overall"], 1),
                                   "meta_coverage_pct": None,
                                   "shared_counter_penalty": None}
             first = rng.choice(others)
             second_pool = [p for p in others
-                           if _base_species(p["name"]) != _base_species(first["name"])]
+                           if _base_species(p["name"]) != _base_species(first["name"])
+                           and not (_is_mega(first) and _is_mega(p))]
             if not second_pool:
                 # Degenerate pool (essentially never with a top-10):
                 # fall through to a plain reroll rather than serving
@@ -439,6 +468,9 @@ def create_app():
                              "meta_coverage_pct": None,
                              "shared_counter_penalty": None}
         picks = rng.sample(pool, 3)
+        # One Mega-equivalent per team: a random sample from a Mega
+        # format's top 10 can easily contain two Megas/Primals.
+        picks = _enforce_one_mega(pool, picks)
         # Order by role scores: best lead first, then switch, closer.
         picks.sort(key=lambda p: -p["lead"])
         lead = picks[0]
@@ -639,6 +671,8 @@ def create_app():
         closer = max([p for p in rest if p is not switch],
                      key=lambda p: p["closer"])
         team = [lead, switch, closer]
+        # One Mega-equivalent per team, same as everywhere else.
+        team = _enforce_one_mega(owned, team)
         meta = {"team_score": round(sum(p["overall"] for p in team) / 3, 1),
                 "meta_coverage_pct": None, "shared_counter_penalty": None}
         return team, meta, None

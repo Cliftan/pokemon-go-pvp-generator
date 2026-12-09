@@ -4463,30 +4463,53 @@
       "teams": {
         "balanced": {
           "lead": {
-            "name": "Rayquaza (Mega)",
-            "speciesId": "rayquaza_mega",
+            "name": "Kyogre (Primal)",
+            "speciesId": "kyogre_primal",
             "types": [
-              "dragon",
-              "flying"
+              "water"
             ],
-            "overall": 92.3,
-            "lead": 95.8,
-            "switch": 85.7,
-            "closer": 88,
+            "overall": 99.5,
+            "lead": 97.9,
+            "switch": 69.9,
+            "closer": 100,
             "moveset": [
-              "Dragon Tail",
-              "Breaking Swipe",
-              "Dragon Ascent"
+              "Waterfall",
+              "Avalanche",
+              "Thunder"
             ],
             "stats": {
-              "product": 12643,
-              "atk": 329.3,
-              "def": 189,
-              "hp": 203
+              "product": 14340,
+              "atk": 309.2,
+              "def": 237.8,
+              "hp": 195
             },
             "budget": false
           },
           "switch": {
+            "name": "Palkia (Origin)",
+            "speciesId": "palkia_origin",
+            "types": [
+              "water",
+              "dragon"
+            ],
+            "overall": 94.9,
+            "lead": 80,
+            "switch": 69.1,
+            "closer": 71.2,
+            "moveset": [
+              "Dragon Breath",
+              "Aqua Tail",
+              "Spacial Rend"
+            ],
+            "stats": {
+              "product": 8650,
+              "atk": 252.9,
+              "def": 199.9,
+              "hp": 171
+            },
+            "budget": false
+          },
+          "closer": {
             "name": "Zacian (Crowned Sword)",
             "speciesId": "zacian_crowned_sword",
             "types": [
@@ -4510,54 +4533,32 @@
             },
             "budget": false
           },
-          "closer": {
-            "name": "Kyogre (Primal)",
-            "speciesId": "kyogre_primal",
-            "types": [
-              "water"
-            ],
-            "overall": 99.5,
-            "lead": 97.9,
-            "switch": 69.9,
-            "closer": 100,
-            "moveset": [
-              "Waterfall",
-              "Avalanche",
-              "Thunder"
-            ],
-            "stats": {
-              "product": 14340,
-              "atk": 309.2,
-              "def": 237.8,
-              "hp": 195
-            },
-            "budget": false
-          },
-          "team_score": 70.5,
-          "meta_coverage_pct": 50.0,
-          "shared_counter_penalty": 2
+          "team_score": 63.5,
+          "meta_coverage_pct": 40.0,
+          "shared_counter_penalty": 4
         },
         "meta": {
           "lead": {
-            "name": "Kyogre (Primal)",
-            "speciesId": "kyogre_primal",
+            "name": "Garchomp (Mega)",
+            "speciesId": "garchomp_mega",
             "types": [
-              "water"
+              "dragon",
+              "ground"
             ],
-            "overall": 99.5,
-            "lead": 97.9,
-            "switch": 69.9,
-            "closer": 100,
+            "overall": 93.2,
+            "lead": 100,
+            "switch": 100,
+            "closer": 78.8,
             "moveset": [
-              "Waterfall",
-              "Avalanche",
-              "Thunder"
+              "Dragon Tail",
+              "Earth Power",
+              "Twister"
             ],
             "stats": {
-              "product": 14340,
-              "atk": 309.2,
-              "def": 237.8,
-              "hp": 195
+              "product": 12618,
+              "atk": 297.4,
+              "def": 199.1,
+              "hp": 213
             },
             "budget": false
           },
@@ -4586,30 +4587,30 @@
             "budget": false
           },
           "closer": {
-            "name": "Rayquaza (Mega)",
-            "speciesId": "rayquaza_mega",
+            "name": "Dialga (Origin)",
+            "speciesId": "dialga_origin",
             "types": [
-              "dragon",
-              "flying"
+              "steel",
+              "dragon"
             ],
-            "overall": 92.3,
-            "lead": 95.8,
-            "switch": 85.7,
-            "closer": 88,
+            "overall": 91.6,
+            "lead": 81.1,
+            "switch": 74.2,
+            "closer": 76.9,
             "moveset": [
-              "Dragon Tail",
-              "Breaking Swipe",
-              "Dragon Ascent"
+              "Dragon Breath",
+              "Roar Of Time",
+              "Iron Head"
             ],
             "stats": {
-              "product": 12643,
-              "atk": 329.3,
-              "def": 189,
-              "hp": 203
+              "product": 8887,
+              "atk": 239.4,
+              "def": 201.6,
+              "hp": 184
             },
             "budget": false
           },
-          "team_score": 70.5,
+          "team_score": 69.1,
           "meta_coverage_pct": 50.0,
           "shared_counter_penalty": 2
         },
@@ -4663,32 +4664,32 @@
             "budget": false
           },
           "closer": {
-            "name": "Groudon (Primal)",
-            "speciesId": "groudon_primal",
+            "name": "Dialga (Origin)",
+            "speciesId": "dialga_origin",
             "types": [
-              "fire",
-              "ground"
+              "steel",
+              "dragon"
             ],
-            "overall": 92,
-            "lead": 86,
-            "switch": 53.5,
-            "closer": 97.9,
+            "overall": 91.6,
+            "lead": 81.1,
+            "switch": 74.2,
+            "closer": 76.9,
             "moveset": [
-              "Dragon Tail",
-              "Precipice Blades",
-              "Fire Punch"
+              "Dragon Breath",
+              "Roar Of Time",
+              "Iron Head"
             ],
             "stats": {
-              "product": 14340,
-              "atk": 309.2,
-              "def": 237.8,
-              "hp": 195
+              "product": 8887,
+              "atk": 239.4,
+              "def": 201.6,
+              "hp": 184
             },
             "budget": false
           },
-          "team_score": 62.2,
-          "meta_coverage_pct": 50.0,
-          "shared_counter_penalty": 5
+          "team_score": 62.4,
+          "meta_coverage_pct": 45.0,
+          "shared_counter_penalty": 4
         },
         "abb": {
           "lead": {

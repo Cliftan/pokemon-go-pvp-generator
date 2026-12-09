@@ -354,8 +354,14 @@ def pick_team(pool, style, snap=None):
         ids = {m["speciesId"] for m in team}
         if len(ids) < 3:
             continue
-        # one Mega per team (Mega Edition formats)
-        if sum(1 for m in team if "mega" in m["speciesId"]) > 1:
+        # One Mega-equivalent per team: a Mega Evolution or a Primal
+        # Reversion (Primal counts as your Mega in GO Battle League).
+        # The old check here only looked for "mega" in the speciesId,
+        # so it missed Primals — Mega Master teams shipped with both
+        # Mega Rayquaza and Primal Kyogre. Crowned forms (Zacian /
+        # Zamazenta) are form changes, not Mega Evolutions, so they
+        # do not count against the limit.
+        if _mega_equivalents(team) > 1:
             continue
         score, cov = team_score(top20, team)
         # role bonus for the balanced style
@@ -375,6 +381,18 @@ def pick_team(pool, style, snap=None):
                 break
         if len(distinct) < 3:
             return None
+        # One Mega-equivalent per team here too: drop the
+        # lowest-overall extra Mega/Primal for the best remaining
+        # non-Mega candidate.
+        while _mega_equivalents(distinct) > 1:
+            megas = [m for m in distinct if _mega_equivalents([m]) > 0]
+            drop = min(megas, key=lambda m: m["overall"])
+            rest = [p for p in sorted(candidates, key=lambda p: -p["overall"])
+                    if p["speciesId"] not in {d["speciesId"] for d in distinct}
+                    and _mega_equivalents([p]) == 0]
+            if not rest:
+                break
+            distinct[distinct.index(drop)] = rest[0]
         lead, switch, closer = distinct
         score, cov = team_score(top20, [lead, switch, closer])
         best = (lead, switch, closer, score, cov)
