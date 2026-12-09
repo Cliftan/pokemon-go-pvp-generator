@@ -38,37 +38,37 @@ Top 10: Wynaut, Hoothoot, Bronzor, Togepi, Binacle, Ducklett, Hoothoot (Shadow),
 - **Closer: Bronzor** (steel, psychic) — overall 97.1, lead 90.5 / switch 83.8 / closer 100 — Tackle / Gyro Ball / Payback
 
 ## Great League — CP cap 1500
-Top 10: Melmetal, Mimikyu (Busted), Clefable, Cramorant, Ninetales (Shadow), Altaria, Florges, Corsola (Galarian), Quagsire, Quagsire (Shadow)
+Top 10: Melmetal, Mimikyu (Busted), Cramorant, Quagsire (Shadow), Quagsire, Ninetales (Shadow), Clefable, Altaria, Lopunny, Florges
 
-### Balanced — team score 68.8, meta coverage 50.0%
-- **Lead: Clefable** (fairy) — overall 92.4, lead 91.8 / switch 89.9 / closer 84.3 — Fairy Wind / Mystical Fire / Moonblast
-- **Switch: Mimikyu (Busted)** (ghost, fairy) — overall 93.5, lead 100 / switch 100 / closer 100 — Shadow Claw / Shadow Sneak / Play Rough
-- **Closer: Rillaboom** (grass) — overall 90.6, lead 86.1 / switch 87.9 / closer 90.6 — Scratch / Drum Beating / Earth Power
-
-### Meta — team score 69.0, meta coverage 50.0%
+### Balanced — team score 72.7, meta coverage 60.0%
 - **Lead: Mimikyu (Busted)** (ghost, fairy) — overall 93.5, lead 100 / switch 100 / closer 100 — Shadow Claw / Shadow Sneak / Play Rough
-- **Switch: Clefable** (fairy) — overall 92.4, lead 91.8 / switch 89.9 / closer 84.3 — Fairy Wind / Mystical Fire / Moonblast
-- **Closer: Quagsire (Shadow)** (water, ground) — overall 91.6, lead 83.4 / switch 76.3 / closer 84 — Mud Shot / Aqua Tail / Stone Edge
+- **Switch: Melmetal** (steel) — overall 94.1, lead 88.3 / switch 91.2 / closer 87.2 — Thunder Shock / Double Iron Bash / Dynamic Punch
+- **Closer: Toxapex** (poison, water) — overall 90.8, lead 90.8 / switch 90.8 / closer 92.8 — Bite / Brine / Sludge Wave
 
-### Spice — team score 70.3, meta coverage 50.0%
-- **Lead: Florges** (fairy) — overall 91.9, lead 90.4 / switch 83 / closer 82.8 — Fairy Wind / Chilling Water / Moonblast
-- **Switch: Sableye (Shadow)** (dark, ghost) — overall 90.7, lead 89.9 / switch 90.7 / closer 90.7 — Shadow Claw / Foul Play / Drain Punch
-- **Closer: Stunfisk (Galarian)** (ground, steel) — overall 91.5, lead 92.3 / switch 79.6 / closer 91.2 — Mud Shot / Rock Slide / Earthquake
-
-### Abb — team score 66.5, meta coverage 55.0%
-- **Lead: Florges** (fairy) — overall 91.9, lead 90.4 / switch 83 / closer 82.8 — Fairy Wind / Chilling Water / Moonblast
-- **Switch: Mimikyu (Busted)** (ghost, fairy) — overall 93.5, lead 100 / switch 100 / closer 100 — Shadow Claw / Shadow Sneak / Play Rough
-- **Closer: Sableye (Shadow)** (dark, ghost) — overall 90.7, lead 89.9 / switch 90.7 / closer 90.7 — Shadow Claw / Foul Play / Drain Punch
-
-### Aba — team score 62.7, meta coverage 50.0%
+### Meta — team score 72.9, meta coverage 60.0%
 - **Lead: Mimikyu (Busted)** (ghost, fairy) — overall 93.5, lead 100 / switch 100 / closer 100 — Shadow Claw / Shadow Sneak / Play Rough
-- **Switch: Quagsire** (water, ground) — overall 91.6, lead 85.5 / switch 91.6 / closer 81.5 — Mud Shot / Aqua Tail / Stone Edge
-- **Closer: Sableye (Shadow)** (dark, ghost) — overall 90.7, lead 89.9 / switch 90.7 / closer 90.7 — Shadow Claw / Foul Play / Drain Punch
+- **Switch: Altaria** (dragon, flying) — overall 91.9, lead 84 / switch 91.9 / closer 81.6 — Dragon Breath / Moonblast / Flamethrower
+- **Closer: Melmetal** (steel) — overall 94.1, lead 88.3 / switch 91.2 / closer 87.2 — Thunder Shock / Double Iron Bash / Dynamic Punch
 
-### Budget — team score 65.3, meta coverage 40.0%
-- **Lead: Clefable** (fairy) — overall 92.4, lead 91.8 / switch 89.9 / closer 84.3 — Fairy Wind / Mystical Fire / Moonblast
+### Spice — team score 70.2, meta coverage 50.0%
+- **Lead: Clefable** (fairy) — overall 92.2, lead 91.2 / switch 89.3 / closer 83.7 — Fairy Wind / Mystical Fire / Moonblast
+- **Switch: Sableye (Shadow)** (dark, ghost) — overall 90.7, lead 90.4 / switch 90 / closer 90.7 — Shadow Claw / Foul Play / Drain Punch
+- **Closer: Stunfisk (Galarian)** (ground, steel) — overall 90.4, lead 92.5 / switch 78 / closer 91.8 — Mud Shot / Rock Slide / Earthquake
+
+### Abb — team score 71.7, meta coverage 60.0%
+- **Lead: Altaria (Shadow)** (dragon, flying) — overall 90.7, lead 90.7 / switch 90.7 / closer 82.4 — Dragon Breath / Moonblast / Flamethrower
+- **Switch: Quagsire** (water, ground) — overall 92.4, lead 85.8 / switch 92.4 / closer 82.1 — Mud Shot / Aqua Tail / Stone Edge
+- **Closer: Stunfisk (Galarian)** (ground, steel) — overall 90.4, lead 92.5 / switch 78 / closer 91.8 — Mud Shot / Rock Slide / Earthquake
+
+### Aba — team score 68.2, meta coverage 50.0%
+- **Lead: Toxapex** (poison, water) — overall 90.8, lead 90.8 / switch 90.8 / closer 92.8 — Bite / Brine / Sludge Wave
+- **Switch: Vigoroth (Shadow)** (normal) — overall 91.3, lead 83.9 / switch 92.9 / closer 91.3 — Scratch / Brick Break / Rock Slide
+- **Closer: Clodsire** (poison, ground) — overall 91.6, lead 90.2 / switch 79.5 / closer 95.8 — Poison Sting / Earthquake / Stone Edge
+
+### Budget — team score 66.8, meta coverage 50.0%
+- **Lead: Clefable** (fairy) — overall 92.2, lead 91.2 / switch 89.3 / closer 83.7 — Fairy Wind / Mystical Fire / Moonblast
 - **Switch: Mimikyu (Busted)** (ghost, fairy) — overall 93.5, lead 100 / switch 100 / closer 100 — Shadow Claw / Shadow Sneak / Play Rough
-- **Closer: Rillaboom** (grass) — overall 90.6, lead 86.1 / switch 87.9 / closer 90.6 — Scratch / Drum Beating / Earth Power
+- **Closer: Toxapex** (poison, water) — overall 90.8, lead 90.8 / switch 90.8 / closer 92.8 — Bite / Brine / Sludge Wave
 
 ## Ultra League — CP cap 2500
 Top 10: Tinkaton, Corviknight, Clefable, Zygarde (Complete Forme), Corviknight (Shadow), Florges, Virizion, Feraligatr (Shadow), Mimikyu (Busted), Muk (Alolan)
@@ -137,37 +137,37 @@ Top 10: Palkia (Origin), Zacian (Crowned Sword), Kyurem (White), Metagross, Kyog
 - **Closer: Metagross** (steel, psychic) — overall 93.9, lead 94.7 / switch 91.7 / closer 95.5 — Shadow Claw / Meteor Mash / Earthquake
 
 ## Great League: Mega Edition — CP cap 1500
-Top 10: Sableye (Mega), Melmetal, Mimikyu (Busted), Clefable, Ninetales (Shadow), Cramorant, Altaria, Florges, Corsola (Galarian), Tinkaton
+Top 10: Sableye (Mega), Melmetal, Mimikyu (Busted), Clefable, Cramorant, Ninetales (Shadow), Quagsire, Quagsire (Shadow), Altaria, Florges
 
-### Balanced — team score 71.0, meta coverage 50.0%
-- **Lead: Florges** (fairy) — overall 92.1, lead 90.8 / switch 83.5 / closer 83.6 — Fairy Wind / Chilling Water / Moonblast
-- **Switch: Sableye (Mega)** (dark, ghost) — overall 94.3, lead 89.1 / switch 92.8 / closer 86.8 — Shadow Claw / Foul Play / Dazzling Gleam / Night Shade Plus
-- **Closer: Stunfisk (Galarian)** (ground, steel) — overall 91.1, lead 90.7 / switch 78.7 / closer 89.9 — Mud Shot / Rock Slide / Earthquake
+### Balanced — team score 68.8, meta coverage 60.0%
+- **Lead: Mimikyu (Busted)** (ghost, fairy) — overall 93.5, lead 100 / switch 100 / closer 100 — Shadow Claw / Shadow Sneak / Play Rough
+- **Switch: Sableye (Mega)** (dark, ghost) — overall 94.2, lead 88.6 / switch 92.1 / closer 87.1 — Shadow Claw / Foul Play / Dazzling Gleam / Night Shade Plus
+- **Closer: Marowak** (ground) — overall 91.2, lead 91.2 / switch 91.2 / closer 91.2 — Mud Slap / Bone Club / Rock Slide
 
-### Meta — team score 67.8, meta coverage 45.0%
-- **Lead: Florges** (fairy) — overall 92.1, lead 90.8 / switch 83.5 / closer 83.6 — Fairy Wind / Chilling Water / Moonblast
-- **Switch: Sableye (Mega)** (dark, ghost) — overall 94.3, lead 89.1 / switch 92.8 / closer 86.8 — Shadow Claw / Foul Play / Dazzling Gleam / Night Shade Plus
-- **Closer: Melmetal** (steel) — overall 93.9, lead 87 / switch 90.2 / closer 84.9 — Thunder Shock / Double Iron Bash / Dynamic Punch
+### Meta — team score 67.7, meta coverage 45.0%
+- **Lead: Mimikyu (Busted)** (ghost, fairy) — overall 93.5, lead 100 / switch 100 / closer 100 — Shadow Claw / Shadow Sneak / Play Rough
+- **Switch: Melmetal** (steel) — overall 93.9, lead 87.5 / switch 90.4 / closer 85.4 — Thunder Shock / Double Iron Bash / Dynamic Punch
+- **Closer: Ninetales (Shadow)** (fire) — overall 92.4, lead 84 / switch 87.6 / closer 82 — Ember / Weather Ball Fire / Energy Ball
 
-### Spice — team score 68.6, meta coverage 50.0%
-- **Lead: Florges** (fairy) — overall 92.1, lead 90.8 / switch 83.5 / closer 83.6 — Fairy Wind / Chilling Water / Moonblast
-- **Switch: Cramorant** (flying, water) — overall 92.2, lead 92.2 / switch 92.2 / closer 82.7 — Peck / Surf / Fly
-- **Closer: Stunfisk (Galarian)** (ground, steel) — overall 91.1, lead 90.7 / switch 78.7 / closer 89.9 — Mud Shot / Rock Slide / Earthquake
+### Spice — team score 69.5, meta coverage 65.0%
+- **Lead: Corviknight** (flying, steel) — overall 91.5, lead 87.7 / switch 89 / closer 86.1 — Sand Attack / Air Cutter / Iron Head
+- **Switch: Altaria (Shadow)** (dragon, flying) — overall 90.7, lead 90.7 / switch 90.7 / closer 82.2 — Dragon Breath / Moonblast / Flamethrower
+- **Closer: Clodsire** (poison, ground) — overall 91.4, lead 89.6 / switch 79.5 / closer 94.6 — Poison Sting / Earthquake / Stone Edge
 
-### Abb — team score 64.9, meta coverage 50.0%
-- **Lead: Stunfisk (Galarian)** (ground, steel) — overall 91.1, lead 90.7 / switch 78.7 / closer 89.9 — Mud Shot / Rock Slide / Earthquake
-- **Switch: Sableye (Mega)** (dark, ghost) — overall 94.3, lead 89.1 / switch 92.8 / closer 86.8 — Shadow Claw / Foul Play / Dazzling Gleam / Night Shade Plus
-- **Closer: Hydreigon (Shadow)** (dark, dragon) — overall 91.4, lead 90.8 / switch 85.7 / closer 91.4 — Dragon Breath / Brutal Swing / Fly
+### Abb — team score 68.8, meta coverage 60.0%
+- **Lead: Marowak** (ground) — overall 91.2, lead 91.2 / switch 91.2 / closer 91.2 — Mud Slap / Bone Club / Rock Slide
+- **Switch: Sableye (Mega)** (dark, ghost) — overall 94.2, lead 88.6 / switch 92.1 / closer 87.1 — Shadow Claw / Foul Play / Dazzling Gleam / Night Shade Plus
+- **Closer: Mimikyu (Busted)** (ghost, fairy) — overall 93.5, lead 100 / switch 100 / closer 100 — Shadow Claw / Shadow Sneak / Play Rough
 
-### Aba — team score 67.3, meta coverage 45.0%
-- **Lead: Clefable** (fairy) — overall 92.8, lead 92.4 / switch 90.5 / closer 85 — Fairy Wind / Mystical Fire / Moonblast
-- **Switch: Quagsire** (water, ground) — overall 91.5, lead 84.7 / switch 91.5 / closer 91.5 — Mud Shot / Aqua Tail / Stone Edge
-- **Closer: Mimikyu (Busted)** (ghost, fairy) — overall 93.6, lead 100 / switch 100 / closer 100 — Shadow Claw / Shadow Sneak / Play Rough
+### Aba — team score 65.8, meta coverage 60.0%
+- **Lead: Toxapex** (poison, water) — overall 90.7, lead 90.7 / switch 90.7 / closer 91.8 — Bite / Brine / Sludge Wave
+- **Switch: Vigoroth (Shadow)** (normal) — overall 91, lead 82.8 / switch 92.1 / closer 91 — Scratch / Brick Break / Rock Slide
+- **Closer: Quagsire** (water, ground) — overall 92.3, lead 85 / switch 92.3 / closer 92.3 — Mud Shot / Aqua Tail / Stone Edge
 
-### Budget — team score 63.3, meta coverage 35.0%
-- **Lead: Florges** (fairy) — overall 92.1, lead 90.8 / switch 83.5 / closer 83.6 — Fairy Wind / Chilling Water / Moonblast
-- **Switch: Cramorant** (flying, water) — overall 92.2, lead 92.2 / switch 92.2 / closer 82.7 — Peck / Surf / Fly
-- **Closer: Stunfisk (Galarian)** (ground, steel) — overall 91.1, lead 90.7 / switch 78.7 / closer 89.9 — Mud Shot / Rock Slide / Earthquake
+### Budget — team score 63.6, meta coverage 35.0%
+- **Lead: Clefable** (fairy) — overall 92.5, lead 91.6 / switch 89.9 / closer 84.5 — Fairy Wind / Mystical Fire / Moonblast
+- **Switch: Mimikyu (Busted)** (ghost, fairy) — overall 93.5, lead 100 / switch 100 / closer 100 — Shadow Claw / Shadow Sneak / Play Rough
+- **Closer: Rillaboom** (grass) — overall 90.5, lead 85.3 / switch 86.5 / closer 90.5 — Scratch / Drum Beating / Earth Power
 
 ## Ultra League: Mega Edition — CP cap 2500
 Top 10: Tinkaton, Clefable, Corviknight, Muk (Alolan), Zygarde (Complete Forme), Florges, Corviknight (Shadow), Mimikyu (Busted), Feraligatr, Feraligatr (Shadow)
@@ -236,136 +236,136 @@ Top 10: Kyogre (Primal), Palkia (Origin), Gyarados (Mega), Garchomp (Mega), Zaci
 - **Closer: Kingambit** (dark, steel) — overall 74, lead 72 / switch 66.1 / closer 62.4 — Low Kick / Kowtow Cleave / Iron Head
 
 ## Mountain Cup (Great League Edition) — CP cap 1500
-Top 10: Melmetal, Quagsire, Quagsire (Shadow), Corviknight, Stunfisk (Galarian), Marowak, Corviknight (Shadow), Clodsire, Tinkaton, Marowak (Shadow)
+Top 10: Melmetal, Quagsire (Shadow), Quagsire, Clodsire, Corviknight, Corviknight (Shadow), Marowak, Marowak (Shadow), Tinkaton, Stunfisk
 
-### Balanced — team score 55.9, meta coverage 20.0%
-- **Lead: Quagsire** (water, ground) — overall 91.6, lead 91.6 / switch 91.6 / closer 91.6 — Mud Shot / Aqua Tail / Stone Edge
-- **Switch: Stunfisk (Galarian)** (ground, steel) — overall 91.5, lead 91.5 / switch 91.5 / closer 91.5 — Mud Shot / Rock Slide / Earthquake
-- **Closer: Corviknight (Shadow)** (flying, steel) — overall 91.2, lead 91.2 / switch 91.2 / closer 91.2 — Sand Attack / Air Cutter / Iron Head
+### Balanced — team score 57.9, meta coverage 20.0%
+- **Lead: Quagsire (Shadow)** (water, ground) — overall 92.5, lead 92.5 / switch 92.5 / closer 92.5 — Mud Shot / Aqua Tail / Stone Edge
+- **Switch: Corviknight** (flying, steel) — overall 91.5, lead 91.5 / switch 91.5 / closer 91.5 — Sand Attack / Air Cutter / Iron Head
+- **Closer: Stunfisk (Galarian)** (ground, steel) — overall 90.4, lead 90.4 / switch 90.4 / closer 90.4 — Mud Shot / Rock Slide / Earthquake
 
-### Meta — team score 55.9, meta coverage 20.0%
-- **Lead: Quagsire** (water, ground) — overall 91.6, lead 91.6 / switch 91.6 / closer 91.6 — Mud Shot / Aqua Tail / Stone Edge
-- **Switch: Stunfisk (Galarian)** (ground, steel) — overall 91.5, lead 91.5 / switch 91.5 / closer 91.5 — Mud Shot / Rock Slide / Earthquake
-- **Closer: Corviknight (Shadow)** (flying, steel) — overall 91.2, lead 91.2 / switch 91.2 / closer 91.2 — Sand Attack / Air Cutter / Iron Head
+### Meta — team score 57.9, meta coverage 20.0%
+- **Lead: Quagsire (Shadow)** (water, ground) — overall 92.5, lead 92.5 / switch 92.5 / closer 92.5 — Mud Shot / Aqua Tail / Stone Edge
+- **Switch: Corviknight** (flying, steel) — overall 91.5, lead 91.5 / switch 91.5 / closer 91.5 — Sand Attack / Air Cutter / Iron Head
+- **Closer: Stunfisk (Galarian)** (ground, steel) — overall 90.4, lead 90.4 / switch 90.4 / closer 90.4 — Mud Shot / Rock Slide / Earthquake
 
-### Spice — team score 54.9, meta coverage 20.0%
-- **Lead: Empoleon** (water, steel) — overall 90.1, lead 90.1 / switch 90.1 / closer 90.1 — Metal Sound / Hydro Cannon / Drill Peck
-- **Switch: Hippowdon** (ground) — overall 89.7, lead 89.7 / switch 89.7 / closer 89.7 — Sand Attack / Weather Ball Rock / Earth Power
-- **Closer: Lapras** (water, ice) — overall 89.7, lead 89.7 / switch 89.7 / closer 89.7 — Psywave / Sparkling Aria / Ice Beam
+### Spice — team score 58.8, meta coverage 30.0%
+- **Lead: Corviknight (Shadow)** (flying, steel) — overall 91.3, lead 91.3 / switch 91.3 / closer 91.3 — Sand Attack / Air Cutter / Iron Head
+- **Switch: Stunfisk** (ground, electric) — overall 90.5, lead 90.5 / switch 90.5 / closer 90.5 — Thunder Shock / Mud Bomb / Discharge
+- **Closer: Lapras** (water, ice) — overall 89.8, lead 89.8 / switch 89.8 / closer 89.8 — Psywave / Sparkling Aria / Ice Beam
 
-### Abb — team score 53.8, meta coverage 20.0%
-- **Lead: Stunfisk (Galarian)** (ground, steel) — overall 91.5, lead 91.5 / switch 91.5 / closer 91.5 — Mud Shot / Rock Slide / Earthquake
-- **Switch: Corviknight (Shadow)** (flying, steel) — overall 91.2, lead 91.2 / switch 91.2 / closer 91.2 — Sand Attack / Air Cutter / Iron Head
-- **Closer: Tinkaton** (fairy, steel) — overall 91.1, lead 91.1 / switch 91.1 / closer 91.1 — Fairy Wind / Gigaton Hammer / Bulldoze
+### Abb — team score 57.7, meta coverage 20.0%
+- **Lead: Corviknight** (flying, steel) — overall 91.5, lead 91.5 / switch 91.5 / closer 91.5 — Sand Attack / Air Cutter / Iron Head
+- **Switch: Clodsire** (poison, ground) — overall 91.6, lead 91.6 / switch 91.6 / closer 91.6 — Poison Sting / Earthquake / Stone Edge
+- **Closer: Stunfisk (Galarian)** (ground, steel) — overall 90.4, lead 90.4 / switch 90.4 / closer 90.4 — Mud Shot / Rock Slide / Earthquake
 
-### Aba — team score 53.8, meta coverage 20.0%
-- **Lead: Stunfisk (Galarian)** (ground, steel) — overall 91.5, lead 91.5 / switch 91.5 / closer 91.5 — Mud Shot / Rock Slide / Earthquake
-- **Switch: Corviknight (Shadow)** (flying, steel) — overall 91.2, lead 91.2 / switch 91.2 / closer 91.2 — Sand Attack / Air Cutter / Iron Head
-- **Closer: Clodsire** (poison, ground) — overall 91.1, lead 91.1 / switch 91.1 / closer 91.1 — Poison Sting / Earthquake / Stone Edge
+### Aba — team score 57.7, meta coverage 20.0%
+- **Lead: Clodsire** (poison, ground) — overall 91.6, lead 91.6 / switch 91.6 / closer 91.6 — Poison Sting / Earthquake / Stone Edge
+- **Switch: Corviknight** (flying, steel) — overall 91.5, lead 91.5 / switch 91.5 / closer 91.5 — Sand Attack / Air Cutter / Iron Head
+- **Closer: Stunfisk (Galarian)** (ground, steel) — overall 90.4, lead 90.4 / switch 90.4 / closer 90.4 — Mud Shot / Rock Slide / Earthquake
 
-### Budget — team score 53.4, meta coverage 15.0%
-- **Lead: Stunfisk (Galarian)** (ground, steel) — overall 91.5, lead 91.5 / switch 91.5 / closer 91.5 — Mud Shot / Rock Slide / Earthquake
-- **Switch: Hippowdon** (ground) — overall 89.7, lead 89.7 / switch 89.7 / closer 89.7 — Sand Attack / Weather Ball Rock / Earth Power
-- **Closer: Lapras** (water, ice) — overall 89.7, lead 89.7 / switch 89.7 / closer 89.7 — Psywave / Sparkling Aria / Ice Beam
+### Budget — team score 55.8, meta coverage 15.0%
+- **Lead: Quagsire** (water, ground) — overall 92.4, lead 92.4 / switch 92.4 / closer 92.4 — Mud Shot / Aqua Tail / Stone Edge
+- **Switch: Stunfisk** (ground, electric) — overall 90.5, lead 90.5 / switch 90.5 / closer 90.5 — Thunder Shock / Mud Bomb / Discharge
+- **Closer: Lapras** (water, ice) — overall 89.8, lead 89.8 / switch 89.8 / closer 89.8 — Psywave / Sparkling Aria / Ice Beam
 
 Note: Coverage-optimised from open Great League scores; PvPoke does not publish a stable cup-specific ranking file for every themed cup, so role scores = overall score here.
 
 ## Holiday Cup (Great League Edition) — CP cap 1500
-Top 10: Mimikyu (Busted), Cramorant, Altaria, Corsola (Galarian), Corviknight, Vigoroth, Dunsparce, Corviknight (Shadow), Vigoroth (Shadow), Jellicent
+Top 10: Mimikyu (Busted), Cramorant, Altaria, Lopunny, Corsola (Galarian), Corviknight, Vigoroth, Corviknight (Shadow), Vigoroth (Shadow), Jellicent
 
-### Balanced — team score 59.2, meta coverage 35.0%
-- **Lead: Altaria** (dragon, flying) — overall 92, lead 92 / switch 92 / closer 92 — Dragon Breath / Moonblast / Flamethrower
-- **Switch: Corviknight** (flying, steel) — overall 91.5, lead 91.5 / switch 91.5 / closer 91.5 — Sand Attack / Air Cutter / Iron Head
-- **Closer: Vigoroth (Shadow)** (normal) — overall 91.2, lead 91.2 / switch 91.2 / closer 91.2 — Scratch / Brick Break / Rock Slide
-
-### Meta — team score 59.2, meta coverage 35.0%
-- **Lead: Altaria** (dragon, flying) — overall 92, lead 92 / switch 92 / closer 92 — Dragon Breath / Moonblast / Flamethrower
-- **Switch: Corviknight** (flying, steel) — overall 91.5, lead 91.5 / switch 91.5 / closer 91.5 — Sand Attack / Air Cutter / Iron Head
-- **Closer: Vigoroth (Shadow)** (normal) — overall 91.2, lead 91.2 / switch 91.2 / closer 91.2 — Scratch / Brick Break / Rock Slide
-
-### Spice — team score 61.0, meta coverage 30.0%
-- **Lead: Vigoroth (Shadow)** (normal) — overall 91.2, lead 91.2 / switch 91.2 / closer 91.2 — Scratch / Brick Break / Rock Slide
-- **Switch: Stunfisk** (ground, electric) — overall 90.7, lead 90.7 / switch 90.7 / closer 90.7 — Thunder Shock / Mud Bomb / Discharge
-- **Closer: Rillaboom** (grass) — overall 90.6, lead 90.6 / switch 90.6 / closer 90.6 — Scratch / Drum Beating / Earth Power
-
-### Abb — team score 57.4, meta coverage 35.0%
-- **Lead: Vigoroth** (normal) — overall 91.5, lead 91.5 / switch 91.5 / closer 91.5 — Scratch / Brick Break / Rock Slide
-- **Switch: Cramorant** (flying, water) — overall 92.3, lead 92.3 / switch 92.3 / closer 92.3 — Peck / Surf / Fly
-- **Closer: Altaria** (dragon, flying) — overall 92, lead 92 / switch 92 / closer 92 — Dragon Breath / Moonblast / Flamethrower
-
-### Aba — team score 57.4, meta coverage 35.0%
-- **Lead: Cramorant** (flying, water) — overall 92.3, lead 92.3 / switch 92.3 / closer 92.3 — Peck / Surf / Fly
-- **Switch: Vigoroth** (normal) — overall 91.5, lead 91.5 / switch 91.5 / closer 91.5 — Scratch / Brick Break / Rock Slide
-- **Closer: Altaria** (dragon, flying) — overall 92, lead 92 / switch 92 / closer 92 — Dragon Breath / Moonblast / Flamethrower
-
-### Budget — team score 57.7, meta coverage 25.0%
+### Balanced — team score 58.0, meta coverage 30.0%
 - **Lead: Mimikyu (Busted)** (ghost, fairy) — overall 93.5, lead 93.5 / switch 93.5 / closer 93.5 — Shadow Claw / Shadow Sneak / Play Rough
-- **Switch: Rillaboom** (grass) — overall 90.6, lead 90.6 / switch 90.6 / closer 90.6 — Scratch / Drum Beating / Earth Power
-- **Closer: Lopunny** (normal) — overall 90.5, lead 90.5 / switch 90.5 / closer 90.5 — Low Kick / Triple Axel / Thunder Punch
+- **Switch: Altaria** (dragon, flying) — overall 91.9, lead 91.9 / switch 91.9 / closer 91.9 — Dragon Breath / Moonblast / Flamethrower
+- **Closer: Lopunny** (normal) — overall 91.9, lead 91.9 / switch 91.9 / closer 91.9 — Low Kick / Triple Axel / Thunder Punch
+
+### Meta — team score 58.0, meta coverage 30.0%
+- **Lead: Mimikyu (Busted)** (ghost, fairy) — overall 93.5, lead 93.5 / switch 93.5 / closer 93.5 — Shadow Claw / Shadow Sneak / Play Rough
+- **Switch: Altaria** (dragon, flying) — overall 91.9, lead 91.9 / switch 91.9 / closer 91.9 — Dragon Breath / Moonblast / Flamethrower
+- **Closer: Lopunny** (normal) — overall 91.9, lead 91.9 / switch 91.9 / closer 91.9 — Low Kick / Triple Axel / Thunder Punch
+
+### Spice — team score 57.0, meta coverage 30.0%
+- **Lead: Corviknight (Shadow)** (flying, steel) — overall 91.3, lead 91.3 / switch 91.3 / closer 91.3 — Sand Attack / Air Cutter / Iron Head
+- **Switch: Sableye (Shadow)** (dark, ghost) — overall 90.7, lead 90.7 / switch 90.7 / closer 90.7 — Shadow Claw / Foul Play / Drain Punch
+- **Closer: Stunfisk** (ground, electric) — overall 90.5, lead 90.5 / switch 90.5 / closer 90.5 — Thunder Shock / Mud Bomb / Discharge
+
+### Abb — team score 57.2, meta coverage 35.0%
+- **Lead: Vigoroth (Shadow)** (normal) — overall 91.3, lead 91.3 / switch 91.3 / closer 91.3 — Scratch / Brick Break / Rock Slide
+- **Switch: Altaria** (dragon, flying) — overall 91.9, lead 91.9 / switch 91.9 / closer 91.9 — Dragon Breath / Moonblast / Flamethrower
+- **Closer: Corviknight (Shadow)** (flying, steel) — overall 91.3, lead 91.3 / switch 91.3 / closer 91.3 — Sand Attack / Air Cutter / Iron Head
+
+### Aba — team score 57.2, meta coverage 35.0%
+- **Lead: Altaria** (dragon, flying) — overall 91.9, lead 91.9 / switch 91.9 / closer 91.9 — Dragon Breath / Moonblast / Flamethrower
+- **Switch: Vigoroth (Shadow)** (normal) — overall 91.3, lead 91.3 / switch 91.3 / closer 91.3 — Scratch / Brick Break / Rock Slide
+- **Closer: Corviknight (Shadow)** (flying, steel) — overall 91.3, lead 91.3 / switch 91.3 / closer 91.3 — Sand Attack / Air Cutter / Iron Head
+
+### Budget — team score 58.0, meta coverage 30.0%
+- **Lead: Mimikyu (Busted)** (ghost, fairy) — overall 93.5, lead 93.5 / switch 93.5 / closer 93.5 — Shadow Claw / Shadow Sneak / Play Rough
+- **Switch: Altaria** (dragon, flying) — overall 91.9, lead 91.9 / switch 91.9 / closer 91.9 — Dragon Breath / Moonblast / Flamethrower
+- **Closer: Lopunny** (normal) — overall 91.9, lead 91.9 / switch 91.9 / closer 91.9 — Low Kick / Triple Axel / Thunder Punch
 
 Note: Coverage-optimised from open Great League scores; PvPoke does not publish a stable cup-specific ranking file for every themed cup, so role scores = overall score here.
 
 ## Fighting Cup (Great League Edition) — CP cap 1500
-Top 10: Annihilape (Shadow), Machamp (Shadow), Annihilape, Medicham, Machamp, Flamigo, Kommo-o, Throh, Hakamo-o, Primeape (Shadow)
+Top 10: Annihilape (Shadow), Machamp (Shadow), Annihilape, Medicham, Machamp, Flamigo, Kommo-o, Primeape (Shadow), Hakamo-o, Throh
 
-### Balanced — team score 42.8, meta coverage 0.0%
-- **Lead: Machamp (Shadow)** (fighting) — overall 90.2, lead 90.2 / switch 90.2 / closer 90.2 — Karate Chop / Cross Chop / Rock Slide
-- **Switch: Flamigo** (flying, fighting) — overall 87.7, lead 87.7 / switch 87.7 / closer 87.7 — Peck / Upper Hand / Triple Axel
-- **Closer: Kommo-o** (dragon, fighting) — overall 86, lead 86 / switch 86 / closer 86 — Dragon Tail / Clanging Scales / Upper Hand
+### Balanced — team score 41.1, meta coverage 0.0%
+- **Lead: Annihilape** (fighting, ghost) — overall 89.8, lead 89.8 / switch 89.8 / closer 89.8 — Low Kick / Rage Fist / Ice Punch
+- **Switch: Medicham** (fighting, psychic) — overall 89.7, lead 89.7 / switch 89.7 / closer 89.7 — Psycho Cut / Ice Punch / Dynamic Punch
+- **Closer: Kommo-o** (dragon, fighting) — overall 85.8, lead 85.8 / switch 85.8 / closer 85.8 — Dragon Tail / Clanging Scales / Upper Hand
 
-### Meta — team score 42.8, meta coverage 0.0%
-- **Lead: Machamp (Shadow)** (fighting) — overall 90.2, lead 90.2 / switch 90.2 / closer 90.2 — Karate Chop / Cross Chop / Rock Slide
-- **Switch: Flamigo** (flying, fighting) — overall 87.7, lead 87.7 / switch 87.7 / closer 87.7 — Peck / Upper Hand / Triple Axel
-- **Closer: Kommo-o** (dragon, fighting) — overall 86, lead 86 / switch 86 / closer 86 — Dragon Tail / Clanging Scales / Upper Hand
+### Meta — team score 41.1, meta coverage 0.0%
+- **Lead: Annihilape** (fighting, ghost) — overall 89.8, lead 89.8 / switch 89.8 / closer 89.8 — Low Kick / Rage Fist / Ice Punch
+- **Switch: Medicham** (fighting, psychic) — overall 89.7, lead 89.7 / switch 89.7 / closer 89.7 — Psycho Cut / Ice Punch / Dynamic Punch
+- **Closer: Kommo-o** (dragon, fighting) — overall 85.8, lead 85.8 / switch 85.8 / closer 85.8 — Dragon Tail / Clanging Scales / Upper Hand
 
-### Spice — team score 41.6, meta coverage 0.0%
-- **Lead: Flamigo** (flying, fighting) — overall 87.7, lead 87.7 / switch 87.7 / closer 87.7 — Peck / Upper Hand / Triple Axel
-- **Switch: Kommo-o** (dragon, fighting) — overall 86, lead 86 / switch 86 / closer 86 — Dragon Tail / Clanging Scales / Upper Hand
-- **Closer: Primeape (Shadow)** (fighting) — overall 84.5, lead 84.5 / switch 84.5 / closer 84.5 — Karate Chop / Rage Fist / Cross Chop
+### Spice — team score 39.4, meta coverage 0.0%
+- **Lead: Flamigo** (flying, fighting) — overall 88.2, lead 88.2 / switch 88.2 / closer 88.2 — Peck / Upper Hand / Triple Axel
+- **Switch: Kommo-o** (dragon, fighting) — overall 85.8, lead 85.8 / switch 85.8 / closer 85.8 — Dragon Tail / Clanging Scales / Upper Hand
+- **Closer: Blaziken (Shadow)** (fire, fighting) — overall 83.1, lead 83.1 / switch 83.1 / closer 83.1 — Ember / Aura Sphere / Blaze Kick
 
-### Abb — team score 42.2, meta coverage 0.0%
-- **Lead: Machamp (Shadow)** (fighting) — overall 90.2, lead 90.2 / switch 90.2 / closer 90.2 — Karate Chop / Cross Chop / Rock Slide
-- **Switch: Kommo-o** (dragon, fighting) — overall 86, lead 86 / switch 86 / closer 86 — Dragon Tail / Clanging Scales / Upper Hand
-- **Closer: Hakamo-o** (dragon, fighting) — overall 84.9, lead 84.9 / switch 84.9 / closer 84.9 — Dragon Tail / Brick Break / Rock Tomb
+### Abb — team score 41.1, meta coverage 0.0%
+- **Lead: Kommo-o** (dragon, fighting) — overall 85.8, lead 85.8 / switch 85.8 / closer 85.8 — Dragon Tail / Clanging Scales / Upper Hand
+- **Switch: Annihilape** (fighting, ghost) — overall 89.8, lead 89.8 / switch 89.8 / closer 89.8 — Low Kick / Rage Fist / Ice Punch
+- **Closer: Medicham** (fighting, psychic) — overall 89.7, lead 89.7 / switch 89.7 / closer 89.7 — Psycho Cut / Ice Punch / Dynamic Punch
 
-### Budget — team score 41.5, meta coverage 0.0%
-- **Lead: Flamigo** (flying, fighting) — overall 87.7, lead 87.7 / switch 87.7 / closer 87.7 — Peck / Upper Hand / Triple Axel
-- **Switch: Kommo-o** (dragon, fighting) — overall 86, lead 86 / switch 86 / closer 86 — Dragon Tail / Clanging Scales / Upper Hand
-- **Closer: Primeape** (fighting) — overall 83.7, lead 83.7 / switch 83.7 / closer 83.7 — Karate Chop / Rage Fist / Cross Chop
+### Budget — team score 41.1, meta coverage 0.0%
+- **Lead: Annihilape** (fighting, ghost) — overall 89.8, lead 89.8 / switch 89.8 / closer 89.8 — Low Kick / Rage Fist / Ice Punch
+- **Switch: Medicham** (fighting, psychic) — overall 89.7, lead 89.7 / switch 89.7 / closer 89.7 — Psycho Cut / Ice Punch / Dynamic Punch
+- **Closer: Kommo-o** (dragon, fighting) — overall 85.8, lead 85.8 / switch 85.8 / closer 85.8 — Dragon Tail / Clanging Scales / Upper Hand
 
 Note: Coverage-optimised from open Great League scores; PvPoke does not publish a stable cup-specific ranking file for every themed cup, so role scores = overall score here.
 
 ## Jungle Cup (Great League Edition) — CP cap 1500
-Top 10: Vigoroth, Dunsparce, Vigoroth (Shadow), Clodsire, Stunfisk, Rillaboom, Toxapex, Lopunny, Fearow, Charjabug
+Top 10: Lopunny, Clodsire, Vigoroth, Vigoroth (Shadow), Toxapex, Rillaboom, Stunfisk, Fearow, Dunsparce, Charjabug
 
-### Balanced — team score 54.0, meta coverage 10.0%
-- **Lead: Vigoroth (Shadow)** (normal) — overall 91.2, lead 91.2 / switch 91.2 / closer 91.2 — Scratch / Brick Break / Rock Slide
-- **Switch: Stunfisk** (ground, electric) — overall 90.7, lead 90.7 / switch 90.7 / closer 90.7 — Thunder Shock / Mud Bomb / Discharge
+### Balanced — team score 54.5, meta coverage 5.0%
+- **Lead: Clodsire** (poison, ground) — overall 91.6, lead 91.6 / switch 91.6 / closer 91.6 — Poison Sting / Earthquake / Stone Edge
+- **Switch: Vigoroth (Shadow)** (normal) — overall 91.3, lead 91.3 / switch 91.3 / closer 91.3 — Scratch / Brick Break / Rock Slide
 - **Closer: Rillaboom** (grass) — overall 90.6, lead 90.6 / switch 90.6 / closer 90.6 — Scratch / Drum Beating / Earth Power
 
-### Meta — team score 54.0, meta coverage 10.0%
-- **Lead: Vigoroth (Shadow)** (normal) — overall 91.2, lead 91.2 / switch 91.2 / closer 91.2 — Scratch / Brick Break / Rock Slide
-- **Switch: Stunfisk** (ground, electric) — overall 90.7, lead 90.7 / switch 90.7 / closer 90.7 — Thunder Shock / Mud Bomb / Discharge
+### Meta — team score 54.5, meta coverage 5.0%
+- **Lead: Clodsire** (poison, ground) — overall 91.6, lead 91.6 / switch 91.6 / closer 91.6 — Poison Sting / Earthquake / Stone Edge
+- **Switch: Vigoroth (Shadow)** (normal) — overall 91.3, lead 91.3 / switch 91.3 / closer 91.3 — Scratch / Brick Break / Rock Slide
 - **Closer: Rillaboom** (grass) — overall 90.6, lead 90.6 / switch 90.6 / closer 90.6 — Scratch / Drum Beating / Earth Power
 
-### Spice — team score 53.1, meta coverage 15.0%
-- **Lead: Toxapex** (poison, water) — overall 90.6, lead 90.6 / switch 90.6 / closer 90.6 — Bite / Brine / Sludge Wave
-- **Switch: Cradily (Shadow)** (rock, grass) — overall 89.6, lead 89.6 / switch 89.6 / closer 89.6 — Infestation / Rock Slide / Grass Knot
-- **Closer: Snorlax (Shadow)** (normal) — overall 89.3, lead 89.3 / switch 89.3 / closer 89.3 — Psywave / Body Slam / Super Power
+### Spice — team score 55.4, meta coverage 10.0%
+- **Lead: Rillaboom** (grass) — overall 90.6, lead 90.6 / switch 90.6 / closer 90.6 — Scratch / Drum Beating / Earth Power
+- **Switch: Cradily (Shadow)** (rock, grass) — overall 89.4, lead 89.4 / switch 89.4 / closer 89.4 — Infestation / Rock Slide / Grass Knot
+- **Closer: Snorlax (Shadow)** (normal) — overall 89.4, lead 89.4 / switch 89.4 / closer 89.4 — Psywave / Body Slam / Super Power
 
-### Abb — team score 51.8, meta coverage 15.0%
-- **Lead: Vigoroth (Shadow)** (normal) — overall 91.2, lead 91.2 / switch 91.2 / closer 91.2 — Scratch / Brick Break / Rock Slide
-- **Switch: Clodsire** (poison, ground) — overall 91.1, lead 91.1 / switch 91.1 / closer 91.1 — Poison Sting / Earthquake / Stone Edge
-- **Closer: Toxapex** (poison, water) — overall 90.6, lead 90.6 / switch 90.6 / closer 90.6 — Bite / Brine / Sludge Wave
+### Abb — team score 49.3, meta coverage 15.0%
+- **Lead: Dunsparce** (normal) — overall 90.2, lead 90.2 / switch 90.2 / closer 90.2 — Rollout / Drill Run / Rock Slide
+- **Switch: Electrode (Hisuian)** (electric, grass) — overall 90.1, lead 90.1 / switch 90.1 / closer 90.1 — Thunder Shock / Wild Charge / Energy Ball
+- **Closer: Charjabug (Shadow)** (bug, electric) — overall 89.9, lead 89.9 / switch 89.9 / closer 89.9 — Volt Switch / X Scissor / Discharge
 
-### Aba — team score 51.8, meta coverage 15.0%
-- **Lead: Clodsire** (poison, ground) — overall 91.1, lead 91.1 / switch 91.1 / closer 91.1 — Poison Sting / Earthquake / Stone Edge
-- **Switch: Vigoroth (Shadow)** (normal) — overall 91.2, lead 91.2 / switch 91.2 / closer 91.2 — Scratch / Brick Break / Rock Slide
-- **Closer: Toxapex** (poison, water) — overall 90.6, lead 90.6 / switch 90.6 / closer 90.6 — Bite / Brine / Sludge Wave
+### Aba — team score 49.3, meta coverage 15.0%
+- **Lead: Electrode (Hisuian)** (electric, grass) — overall 90.1, lead 90.1 / switch 90.1 / closer 90.1 — Thunder Shock / Wild Charge / Energy Ball
+- **Switch: Dunsparce** (normal) — overall 90.2, lead 90.2 / switch 90.2 / closer 90.2 — Rollout / Drill Run / Rock Slide
+- **Closer: Charjabug (Shadow)** (bug, electric) — overall 89.9, lead 89.9 / switch 89.9 / closer 89.9 — Volt Switch / X Scissor / Discharge
 
-### Budget — team score 51.9, meta coverage 10.0%
-- **Lead: Stunfisk** (ground, electric) — overall 90.7, lead 90.7 / switch 90.7 / closer 90.7 — Thunder Shock / Mud Bomb / Discharge
-- **Switch: Rillaboom** (grass) — overall 90.6, lead 90.6 / switch 90.6 / closer 90.6 — Scratch / Drum Beating / Earth Power
-- **Closer: Lopunny** (normal) — overall 90.5, lead 90.5 / switch 90.5 / closer 90.5 — Low Kick / Triple Axel / Thunder Punch
+### Budget — team score 51.8, meta coverage 10.0%
+- **Lead: Clodsire** (poison, ground) — overall 91.6, lead 91.6 / switch 91.6 / closer 91.6 — Poison Sting / Earthquake / Stone Edge
+- **Switch: Electrode (Hisuian)** (electric, grass) — overall 90.1, lead 90.1 / switch 90.1 / closer 90.1 — Thunder Shock / Wild Charge / Energy Ball
+- **Closer: Cradily** (rock, grass) — overall 89.8, lead 89.8 / switch 89.8 / closer 89.8 — Infestation / Rock Slide / Grass Knot
 
 Note: Coverage-optimised from open Great League scores; PvPoke does not publish a stable cup-specific ranking file for every themed cup, so role scores = overall score here.
