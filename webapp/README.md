@@ -55,9 +55,12 @@ multi-device sync matter.
 
 Accounts + a server database. When you sign in on a phone, a
 laptop, or another computer, the server looks up *your* rows in
-`instance/app.db` (SQLite) and shows them. Nothing is stored in
+the database and shows them. Nothing is stored in
 browser localStorage for saved data, so clearing one browser does
-not lose your teams.
+not lose your teams. In production the database is Postgres
+(Neon, free tier) via the `DATABASE_URL` env var; locally, with
+no `DATABASE_URL` set, the app falls back to SQLite in
+`instance/app.db`.
 
 ## Run locally
 
@@ -94,19 +97,23 @@ only for local testing — anyone who knows it could forge sessions.
    `pip install -r requirements.txt`, Start Command
    `gunicorn app:app --bind 0.0.0.0:$PORT`.
 3. Render generates a `SECRET_KEY` for you (see `render.yaml`).
-4. Open the Render URL, create an account, and use it from any device.
+4. For persistent accounts and boxes, create a free Postgres
+   database (the live site uses Neon) and set its pooled
+   connection string as the `DATABASE_URL` env var on the Render
+   service. Without it the app falls back to SQLite on Render's
+   ephemeral disk, and every deploy wipes all accounts, boxes,
+   and saved teams.
+5. Open the Render URL, create an account, and use it from any device.
 
 ## Honest limitations
 
 - **SQLite on a server can reset.** On Render's free tier the
-  SQLite file lives on the server's ephemeral disk, so it can be
-  lost on a redeploy or restart unless you attach a persistent
-  disk (Render: add a disk mounted where `DATABASE_PATH` points,
-  or set `DATABASE_PATH` to that mount). For a small portfolio app
-  SQLite is fine; for real scale the next step is Postgres
-  (Render's free Postgres, or Supabase) — the `users` /
-  `saved_teams` / `box_pokemon` tables map to Postgres almost
-  unchanged.
+  SQLite file lives on the server's ephemeral disk, so it is
+  lost on a redeploy or restart. That is why production uses
+  Postgres (Neon, free tier) via `DATABASE_URL` — deploys no
+  longer touch accounts, boxes, or saved teams (verified
+  Dec 9, 2026: a test account, box, and saved team all survived
+  a redeploy). Local dev still runs on SQLite with no setup.
 - **No password reset by email.** There is no email service in
   this app, so a forgotten password cannot be reset yet. That is
   a deliberate scope cut, not a bug to hide.
@@ -118,6 +125,7 @@ only for local testing — anyone who knows it could forge sessions.
 
 ## Stack
 
-Python 3.11+, Flask, Werkzeug, stdlib `sqlite3`. No ORM, no paid
-services. See `app.py`, `db.py`, `typechart.py` — each file is short
-and commented for a portfolio review.
+Python 3.11+, Flask, Werkzeug, `psycopg` for Postgres (when
+`DATABASE_URL` is set) or stdlib `sqlite3` locally. No ORM, no
+paid services. See `app.py`, `db.py`, `typechart.py` — each file
+is short and commented for a portfolio review.
