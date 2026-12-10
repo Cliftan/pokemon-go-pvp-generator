@@ -24,7 +24,6 @@ import json
 import os
 import random
 import re
-import sqlite3
 from functools import wraps
 
 from flask import (
@@ -33,7 +32,9 @@ from flask import (
 )
 from werkzeug.security import check_password_hash, generate_password_hash
 
-from db import close_db, get_db, init_db
+# IntegrityError covers both backends (sqlite3 and Postgres
+# UniqueViolation) — see db.py.
+from db import IntegrityError, close_db, get_db, init_db
 from typechart import load_move_types, threat_plan
 
 # ---------------------------------------------------------------- data
@@ -172,13 +173,13 @@ def create_app():
             try:
                 db = get_db()
                 box_count = db.execute(
-                    "SELECT COUNT(*) FROM box_pokemon WHERE user_id = ?",
+                    "SELECT COUNT(*) AS n FROM box_pokemon WHERE user_id = ?",
                     (session["user_id"],),
-                ).fetchone()[0]
+                ).fetchone()["n"]
                 saved_count = db.execute(
-                    "SELECT COUNT(*) FROM saved_teams WHERE user_id = ?",
+                    "SELECT COUNT(*) AS n FROM saved_teams WHERE user_id = ?",
                     (session["user_id"],),
-                ).fetchone()[0]
+                ).fetchone()["n"]
             except Exception:
                 box_count = 0
                 saved_count = 0
@@ -207,7 +208,7 @@ def create_app():
                         (username, generate_password_hash(password)),
                     )
                     db.commit()
-                except sqlite3.IntegrityError:
+                except IntegrityError:
                     flash("That username is already taken.")
                     return render_template("register.html")
                 flash("Account created — sign in.")
