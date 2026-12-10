@@ -437,6 +437,13 @@ def generate_all():
             "pool_size_top40": len(pool),
             "top_10": [serialise(p, snap) for p in pool[:10]],
             "teams": build_teams(pool, snap),
+            # Full ranked pool (top 120) for the Flask site: box
+            # matching, anchor partners and the anchor picker. The
+            # prebuilt teams are still built from the top 30 only,
+            # so this does not change any team — it just lets far
+            # more of a user's box count as eligible. Listed last
+            # so the diff stays purely additive.
+            "pool": [serialise(p, snap) for p in pool[:120]],
         }
         for style in STYLES:
             t = out["formats"][fmt_key]["teams"][style]
@@ -454,6 +461,10 @@ def generate_all():
             "pool_size_top40": len(pool),
             "top_10": [serialise(p, snap) for p in pool[:10]],
             "teams": teams,
+            # Same top-120 pool as the open leagues (Fighting Cup
+            # only has 95 eligible Pokemon in total, so it is all
+            # of them). See the open-league branch above.
+            "pool": [serialise(p, snap) for p in pool[:120]],
             "note": "Coverage-optimised from open Great League scores; PvPoke does not publish a stable cup-specific ranking file for every themed cup, so role scores = overall score here.",
         }
         for style in STYLES:

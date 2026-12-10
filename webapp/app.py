@@ -249,26 +249,32 @@ def create_app():
     def pool_for_format(format_key):
         """All Pokemon the generator may use for one format.
 
-        Cached per request: the generator page rebuilds this pool
-        once per box row per format while counting eligibility, so
-        rebuilding it every time made signed-in pages slow."""
+        The ranked top-120 pool from generated_teams.json when
+        present (the old top-10 + team-members pool is the
+        fallback for an older data file). Cached per request: the
+        generator page rebuilds this pool once per box row per
+        format while counting eligibility, so rebuilding it every
+        time made signed-in pages slow."""
         cache = getattr(g, "_pool_cache", None)
         if cache is None:
             cache = g._pool_cache = {}
         if format_key not in cache:
             fmt = FORMATS[format_key]
-            seen = {}
-            for p in fmt["top_10"]:
-                seen[p["speciesId"]] = p
-            for team in fmt["teams"].values():
-                if not team:
-                    # A style can legitimately have no team for a format
-                    # (Fighting Cup ABA) — skip it, never crash on None.
-                    continue
-                for role in ("lead", "switch", "closer"):
-                    p = team[role]
+            if fmt.get("pool"):
+                cache[format_key] = list(fmt["pool"])
+            else:
+                seen = {}
+                for p in fmt["top_10"]:
                     seen[p["speciesId"]] = p
-            cache[format_key] = list(seen.values())
+                for team in fmt["teams"].values():
+                    if not team:
+                        # A style can legitimately have no team for a format
+                        # (Fighting Cup ABA) — skip it, never crash on None.
+                        continue
+                    for role in ("lead", "switch", "closer"):
+                        p = team[role]
+                        seen[p["speciesId"]] = p
+                cache[format_key] = list(seen.values())
         return cache[format_key]
 
     def team_for(format_key, style):
