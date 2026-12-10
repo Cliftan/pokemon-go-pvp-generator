@@ -2,3 +2,8 @@
 data/
 __pycache__/
 *.pyc
+
+# Secrets — never commit (Neon writes DATABASE_URL here)
+.env
+.neon/
+neon.ts
