@@ -247,20 +247,29 @@ def create_app():
 
     # ------------------------------------------------------------ helpers
     def pool_for_format(format_key):
-        """All Pokemon the generator may use for one format."""
-        fmt = FORMATS[format_key]
-        seen = {}
-        for p in fmt["top_10"]:
-            seen[p["speciesId"]] = p
-        for team in fmt["teams"].values():
-            if not team:
-                # A style can legitimately have no team for a format
-                # (Fighting Cup ABA) — skip it, never crash on None.
-                continue
-            for role in ("lead", "switch", "closer"):
-                p = team[role]
+        """All Pokemon the generator may use for one format.
+
+        Cached per request: the generator page rebuilds this pool
+        once per box row per format while counting eligibility, so
+        rebuilding it every time made signed-in pages slow."""
+        cache = getattr(g, "_pool_cache", None)
+        if cache is None:
+            cache = g._pool_cache = {}
+        if format_key not in cache:
+            fmt = FORMATS[format_key]
+            seen = {}
+            for p in fmt["top_10"]:
                 seen[p["speciesId"]] = p
-        return list(seen.values())
+            for team in fmt["teams"].values():
+                if not team:
+                    # A style can legitimately have no team for a format
+                    # (Fighting Cup ABA) — skip it, never crash on None.
+                    continue
+                for role in ("lead", "switch", "closer"):
+                    p = team[role]
+                    seen[p["speciesId"]] = p
+            cache[format_key] = list(seen.values())
+        return cache[format_key]
 
     def team_for(format_key, style):
         fmt = FORMATS[format_key]
@@ -410,31 +419,43 @@ def create_app():
                 "meta_coverage_pct": None, "shared_counter_penalty": None}
         return best, meta, None
 
-    def reroll_team(format_key, style, anchor=None):
+    def reroll_team(format_key, style, anchor=None, pool=None, box=False):
         """A different trio from the format's top 10, seeded by a
         per-format reroll counter in the session. Deterministic for
         a given counter, so refresh does not reshuffle the team.
         With an anchor, the anchor stays and only the other two
-        are re-rolled."""
-        pool = sorted(
-            pool_for_format(format_key), key=lambda p: -p["overall"]
-        )[:10]
+        are re-rolled. With `pool` (a box-only reroll), the trio
+        is sampled from that pool instead — only Pokemon the user
+        owns — and the seed differs so a box reroll is not just a
+        repeat of the normal reroll."""
+        if pool is None:
+            pool = sorted(
+                pool_for_format(format_key), key=lambda p: -p["overall"]
+            )[:10]
+        else:
+            # Strongest owned Pokemon first, same top-10 window as
+            # a normal reroll so box rerolls stay competitive.
+            pool = sorted(pool, key=lambda p: -p["overall"])[:10]
+        if len(pool) < 3:
+            return team_for(format_key, style)
         count = session.get("reroll", {}).get(format_key, 0)
-        rng = random.Random(f"{format_key}:{style}:{count}")
+        rng = random.Random(
+            f"{format_key}:{style}:{count}:{'box' if box else 'all'}")
         if anchor is not None:
             # Partners must be different base species from the anchor
             # and from each other (Quagsire + Quagsire (Shadow) is
             # the same species twice, not a team of three). If the
             # anchor is a Mega/Primal, partners must not be — one
-            # Mega-equivalent per team.
+            # Mega-equivalent per team. With too few partners (a
+            # small owned box), fall through to a plain reroll
+            # rather than serving a one-Pokemon team.
             others = [p for p in pool
                       if p["speciesId"] != anchor["speciesId"]
                       and _base_species(p["name"]) != _base_species(anchor["name"])
                       and not (_is_mega(anchor) and _is_mega(p))]
             if len(others) < 2:
-                return [anchor], {"team_score": round(anchor["overall"], 1),
-                                  "meta_coverage_pct": None,
-                                  "shared_counter_penalty": None}
+                anchor = None
+        if anchor is not None:
             first = rng.choice(others)
             second_pool = [p for p in others
                            if _base_species(p["name"]) != _base_species(first["name"])
@@ -500,24 +521,48 @@ def create_app():
         words = _norm(text).split()
         return " ".join(w for w in words if w not in _FORM_WORDS)
 
+    def _pool_index(fmt):
+        """Name indexes for one format's pool, cached per request.
+
+        exact: normalized name (both "Stunfisk (Galarian)" and
+        "Galarian Stunfisk" spellings) -> Pokemon.
+        base: form-stripped species name -> the highest-overall
+        Pokemon of that species in the pool.
+        Built once; the old version rescanned the whole pool (and
+        re-sorted it) for every box row, which is what made the
+        eligibility counts slow."""
+        cache = getattr(g, "_pool_index_cache", None)
+        if cache is None:
+            cache = g._pool_index_cache = {}
+        if fmt not in cache:
+            pool = pool_for_format(fmt)
+            exact = {}
+            for p in pool:
+                exact.setdefault(_norm(p["name"]), p)
+                exact.setdefault(
+                    _norm(p["name"].replace("(", " ").replace(")", " ")), p)
+            base = {}
+            for p in sorted(pool, key=lambda p: -p["overall"]):
+                base.setdefault(_base_name(p["name"]), p)
+            cache[fmt] = (exact, base)
+        return cache[fmt]
+
     def match_box_entry(name, fmt):
         """Match a box name to a pool Pokemon.
 
         Returns (pokemon, status) where status is 'exact',
         'form unconfirmed' (species matches, form does not), or None.
-        """
-        pool = pool_for_format(fmt)
+        Same matches as before, just index lookups instead of
+        scanning the pool for every row."""
+        exact, base_idx = _pool_index(fmt)
         norm = _norm(name)
-        for p in pool:
-            if _norm(p["name"]) == norm:
-                return p, "exact"
-            # "Galarian Stunfisk" vs "Stunfisk (Galarian)"
-            if _norm(p["name"].replace("(", " ").replace(")", " ")) == norm:
-                return p, "exact"
+        if norm in exact:
+            return exact[norm], "exact"
+        if "(" in name:
+            return None, None
         base = _base_name(name)
-        for p in pool:
-            if _base_name(p["name"]) == base and base:
-                return p, "form unconfirmed"
+        if base and base in base_idx:
+            return base_idx[base], "form unconfirmed"
         return None, None
 
     def box_rows():
@@ -598,7 +643,30 @@ def create_app():
             counters = session.get("reroll", {})
             counters[format_key] = counters.get(format_key, 0) + 1
             session["reroll"] = counters
-            team, meta = reroll_team(format_key, style, anchor)
+            if box_only:
+                # A reroll of a box team must stay inside the box.
+                # This was the bug: the reroll form never sent
+                # box_only, so rerolling served a random trio from
+                # the format's top 10 — Pokemon the user does not
+                # own (e.g. a Cramorant in a box that has none).
+                owned, error = owned_pool_for_format(format_key)
+                if error:
+                    flash(error)
+                    team, meta = reroll_team(format_key, style, anchor)
+                else:
+                    reroll_anchor = anchor
+                    if reroll_anchor is not None:
+                        reroll_anchor = _owned_anchor(owned, reroll_anchor)
+                        if reroll_anchor is None:
+                            flash(
+                                f"{anchor['name']} isn't in your box for "
+                                f"{FORMATS[format_key]['label']} — rerolling "
+                                "from your box without an anchor."
+                            )
+                    team, meta = reroll_team(
+                        format_key, style, reroll_anchor, pool=owned, box=True)
+            else:
+                team, meta = reroll_team(format_key, style, anchor)
         elif box_only:
             team, meta, error = box_team(format_key, style, anchor)
             if error:
@@ -631,8 +699,12 @@ def create_app():
                                   key=lambda p: -p["overall"]),
         )
 
-    def box_team(format_key, style, anchor=None):
-        """Build a team only from the user's owned, CP-legal Pokemon."""
+    def owned_pool_for_format(format_key):
+        """The user's box Pokemon that are legal for one format:
+        matched to the format's pool and under the CP cap.
+        Returns (owned, error) — error is set when fewer than 3
+        are eligible, so the caller can say so instead of serving
+        a team the user does not own."""
         fmt = FORMATS[format_key]
         cap = fmt["cp_cap"]
         owned = []
@@ -643,25 +715,39 @@ def create_app():
             if pokemon and pokemon not in owned:
                 owned.append(pokemon)
         if len(owned) < 3:
-            return [], None, (
+            return [], (
                 f"Only {len(owned)} Pokemon from your box are eligible for "
-                f"{fmt['label']} (need 3). Add more to your box first."
+                f"{fmt['label']} (need 3). Add more to your box first — "
+                "showing a normal team instead."
             )
+        return owned, None
+
+    def _owned_anchor(owned, anchor):
+        """The owned version of an anchor: exact form first, then
+        the same species in another form. None if the user does
+        not own it for this format."""
+        owned_anchor = next(
+            (p for p in owned if p["speciesId"] == anchor["speciesId"]), None)
+        if owned_anchor is None:
+            owned_anchor = next(
+                (p for p in owned
+                 if _base_species(p["name"]) == _base_species(anchor["name"])),
+                None)
+        return owned_anchor
+
+    def box_team(format_key, style, anchor=None):
+        """Build a team only from the user's owned, CP-legal Pokemon."""
+        owned, error = owned_pool_for_format(format_key)
+        if error:
+            return [], None, error
         if anchor is not None:
             # The anchor must be one the user actually owns (and is
             # CP-legal here); otherwise fall back to a normal box team.
-            # Exact form first, then the same species in another form.
-            owned_anchor = next(
-                (p for p in owned if p["speciesId"] == anchor["speciesId"]), None)
-            if owned_anchor is None:
-                owned_anchor = next(
-                    (p for p in owned
-                     if _base_species(p["name"]) == _base_species(anchor["name"])),
-                    None)
+            owned_anchor = _owned_anchor(owned, anchor)
             if owned_anchor is None:
                 return [], None, (
                     f"{anchor['name']} isn't in your box for "
-                    f"{fmt['label']} — showing a normal box team instead."
+                    f"{FORMATS[format_key]['label']} — showing a normal box team instead."
                 )
             return anchor_team(owned, format_key, style, owned_anchor)
         owned.sort(key=lambda p: -p["overall"])

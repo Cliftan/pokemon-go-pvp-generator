@@ -54,10 +54,11 @@
   {% else %}
   <p class="hint"><a href="{{ url_for('login', next=url_for('generator')) }}">Sign in</a> to build from your box — upload your CalcyIV CSV and generate teams only from Pokemon you own.</p>
   {% endif %}
-  <form method="post" action="{{ url_for('generator') }}?format={{ format_key }}&amp;style={{ style }}{% if anchor %}&amp;anchor={{ anchor|urlencode }}{% endif %}" class="inline" id="reroll-form">
+  <form method="post" action="{{ url_for('generator') }}?format={{ format_key }}&amp;style={{ style }}{% if box_only %}&amp;box_only=1{% endif %}{% if anchor %}&amp;anchor={{ anchor|urlencode }}{% endif %}" class="inline" id="reroll-form">
     <input type="hidden" name="reroll" value="1">
+    {% if box_only %}<input type="hidden" name="box_only" value="1">{% endif %}
     {% if anchor %}<input type="hidden" name="anchor" value="{{ anchor }}">{% endif %}
-    <button class="btn" type="submit" id="reroll-btn">Reroll — a different trio from this format's top 10</button>
+    <button class="btn" type="submit" id="reroll-btn">{% if box_only %}Reroll — a different trio from your box{% else %}Reroll — a different trio from this format's top 10{% endif %}</button>
   </form>
 </section>
 
