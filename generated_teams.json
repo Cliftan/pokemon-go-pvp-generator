@@ -21436,9 +21436,9 @@
             "fire",
             "ground"
           ],
-          "overall": 92,
+          "overall": 92.1,
           "lead": 86,
-          "switch": 53.5,
+          "switch": 53.7,
           "closer": 97.9,
           "moveset": [
             "Dragon Tail",
@@ -21484,9 +21484,9 @@
             "psychic"
           ],
           "overall": 90.7,
-          "lead": 91.2,
+          "lead": 91.1,
           "switch": 89.7,
-          "closer": 89.4,
+          "closer": 89.3,
           "moveset": [
             "Psycho Cut",
             "Psystrike",
@@ -22140,9 +22140,9 @@
             "fire",
             "ground"
           ],
-          "overall": 92,
+          "overall": 92.1,
           "lead": 86,
-          "switch": 53.5,
+          "switch": 53.7,
           "closer": 97.9,
           "moveset": [
             "Dragon Tail",
@@ -22188,9 +22188,9 @@
             "psychic"
           ],
           "overall": 90.7,
-          "lead": 91.2,
+          "lead": 91.1,
           "switch": 89.7,
-          "closer": 89.4,
+          "closer": 89.3,
           "moveset": [
             "Psycho Cut",
             "Psystrike",
@@ -22261,7 +22261,7 @@
             "psychic"
           ],
           "overall": 89.5,
-          "lead": 88.5,
+          "lead": 88.4,
           "switch": 91.9,
           "closer": 81.9,
           "moveset": [
@@ -22356,9 +22356,9 @@
             "psychic",
             "flying"
           ],
-          "overall": 87.7,
+          "overall": 87.8,
           "lead": 76.1,
-          "switch": 57.8,
+          "switch": 57.9,
           "closer": 75.1,
           "moveset": [
             "Dragon Tail",
@@ -22446,31 +22446,6 @@
           "budget": false
         },
         {
-          "name": "Chesnaught (Mega)",
-          "speciesId": "chesnaught_mega",
-          "types": [
-            "grass",
-            "fighting"
-          ],
-          "overall": 85.4,
-          "lead": 80.9,
-          "switch": 60.6,
-          "closer": 76.6,
-          "moveset": [
-            "Low Kick",
-            "Thunder Punch",
-            "Super Power",
-            "Seed Bomb Plus"
-          ],
-          "stats": {
-            "product": 10265,
-            "atk": 218.5,
-            "def": 252.5,
-            "hp": 186
-          },
-          "budget": false
-        },
-        {
           "name": "Lugia (Shadow)",
           "speciesId": "lugia_shadow",
           "types": [
@@ -22491,6 +22466,31 @@
             "atk": 174.7,
             "def": 273,
             "hp": 210
+          },
+          "budget": false
+        },
+        {
+          "name": "Chesnaught (Mega)",
+          "speciesId": "chesnaught_mega",
+          "types": [
+            "grass",
+            "fighting"
+          ],
+          "overall": 85.3,
+          "lead": 80.9,
+          "switch": 60.5,
+          "closer": 76.4,
+          "moveset": [
+            "Low Kick",
+            "Thunder Punch",
+            "Super Power",
+            "Seed Bomb Plus"
+          ],
+          "stats": {
+            "product": 10265,
+            "atk": 218.5,
+            "def": 252.5,
+            "hp": 186
           },
           "budget": false
         },
@@ -22689,6 +22689,30 @@
           "budget": false
         },
         {
+          "name": "Charizard (Mega Y)",
+          "speciesId": "charizard_mega_y",
+          "types": [
+            "fire",
+            "flying"
+          ],
+          "overall": 80.3,
+          "lead": 83.6,
+          "switch": 76.7,
+          "closer": 70.4,
+          "moveset": [
+            "Dragon Breath",
+            "Blast Burn",
+            "Air Cutter"
+          ],
+          "stats": {
+            "product": 8994,
+            "atk": 280.6,
+            "def": 190.7,
+            "hp": 168
+          },
+          "budget": false
+        },
+        {
           "name": "Primarina",
           "speciesId": "primarina",
           "types": [
@@ -22711,30 +22735,6 @@
             "hp": 172
           },
           "budget": true
-        },
-        {
-          "name": "Charizard (Mega Y)",
-          "speciesId": "charizard_mega_y",
-          "types": [
-            "fire",
-            "flying"
-          ],
-          "overall": 80.2,
-          "lead": 83.6,
-          "switch": 76.7,
-          "closer": 70.4,
-          "moveset": [
-            "Dragon Breath",
-            "Blast Burn",
-            "Air Cutter"
-          ],
-          "stats": {
-            "product": 8994,
-            "atk": 280.6,
-            "def": 190.7,
-            "hp": 168
-          },
-          "budget": false
         },
         {
           "name": "Solgaleo",
@@ -22833,6 +22833,30 @@
           "budget": false
         },
         {
+          "name": "Gardevoir (Mega)",
+          "speciesId": "gardevoir_mega",
+          "types": [
+            "psychic",
+            "fairy"
+          ],
+          "overall": 78,
+          "lead": 76.9,
+          "switch": 62.5,
+          "closer": 60.1,
+          "moveset": [
+            "Charm",
+            "Triple Axel",
+            "Synchronoise"
+          ],
+          "stats": {
+            "product": 9048,
+            "atk": 286.5,
+            "def": 205,
+            "hp": 154
+          },
+          "budget": false
+        },
+        {
           "name": "Keldeo (Resolute)",
           "speciesId": "keldeo_resolute",
           "types": [
@@ -22863,7 +22887,7 @@
             "dragon",
             "fire"
           ],
-          "overall": 76.6,
+          "overall": 76.5,
           "lead": 69.8,
           "switch": 77.2,
           "closer": 66.2,
@@ -23072,30 +23096,6 @@
           "budget": false
         },
         {
-          "name": "Gardevoir (Mega)",
-          "speciesId": "gardevoir_mega",
-          "types": [
-            "psychic",
-            "fairy"
-          ],
-          "overall": 75.2,
-          "lead": 72.8,
-          "switch": 75.2,
-          "closer": 58.5,
-          "moveset": [
-            "Charm",
-            "Triple Axel",
-            "Shadow Ball"
-          ],
-          "stats": {
-            "product": 9048,
-            "atk": 286.5,
-            "def": 205,
-            "hp": 154
-          },
-          "budget": false
-        },
-        {
           "name": "Keldeo (Ordinary)",
           "speciesId": "keldeo_ordinary",
           "types": [
@@ -23270,7 +23270,7 @@
             "psychic"
           ],
           "overall": 73.7,
-          "lead": 71.7,
+          "lead": 71.5,
           "switch": 71.7,
           "closer": 63.5,
           "moveset": [
@@ -23549,30 +23549,6 @@
           "budget": false
         },
         {
-          "name": "Lucario (Mega)",
-          "speciesId": "lucario_mega",
-          "types": [
-            "fighting",
-            "steel"
-          ],
-          "overall": 70.8,
-          "lead": 65.2,
-          "switch": 70.8,
-          "closer": 61.5,
-          "moveset": [
-            "Force Palm",
-            "Meteor Mash",
-            "Aura Sphere"
-          ],
-          "stats": {
-            "product": 6846,
-            "atk": 273,
-            "def": 159.6,
-            "hp": 157
-          },
-          "budget": false
-        },
-        {
           "name": "Eternatus",
           "speciesId": "eternatus",
           "types": [
@@ -23581,7 +23557,7 @@
           ],
           "overall": 70.7,
           "lead": 65.8,
-          "switch": 67.4,
+          "switch": 67.2,
           "closer": 67.1,
           "moveset": [
             "Dragon Tail",
@@ -23593,6 +23569,30 @@
             "atk": 246.2,
             "def": 173.9,
             "hp": 237
+          },
+          "budget": false
+        },
+        {
+          "name": "Lucario (Mega)",
+          "speciesId": "lucario_mega",
+          "types": [
+            "fighting",
+            "steel"
+          ],
+          "overall": 70.7,
+          "lead": 65.2,
+          "switch": 70.7,
+          "closer": 61.3,
+          "moveset": [
+            "Force Palm",
+            "Meteor Mash",
+            "Aura Sphere"
+          ],
+          "stats": {
+            "product": 6846,
+            "atk": 273,
+            "def": 159.6,
+            "hp": 157
           },
           "budget": false
         },
@@ -23653,7 +23653,7 @@
           "overall": 70.4,
           "lead": 69.5,
           "switch": 67.9,
-          "closer": 60.4,
+          "closer": 60.5,
           "moveset": [
             "Rollout",
             "Hydro Cannon",
@@ -23674,8 +23674,8 @@
             "rock",
             "dark"
           ],
-          "overall": 70.2,
-          "lead": 67.1,
+          "overall": 70.3,
+          "lead": 67.3,
           "switch": 58.2,
           "closer": 62.7,
           "moveset": [
@@ -23723,7 +23723,7 @@
             "water"
           ],
           "overall": 69.6,
-          "lead": 62,
+          "lead": 61.9,
           "switch": 69.6,
           "closer": 62.1,
           "moveset": [
@@ -23748,7 +23748,7 @@
           ],
           "overall": 69.5,
           "lead": 77.3,
-          "switch": 48.1,
+          "switch": 69.5,
           "closer": 56.6,
           "moveset": [
             "Fury Cutter",
@@ -23770,8 +23770,8 @@
             "fighting",
             "flying"
           ],
-          "overall": 69.4,
-          "lead": 63.1,
+          "overall": 69.5,
+          "lead": 63.3,
           "switch": 60,
           "closer": 66.7,
           "moveset": [
@@ -23861,30 +23861,6 @@
           "budget": true
         },
         {
-          "name": "Dragonite (Shadow)",
-          "speciesId": "dragonite_shadow",
-          "types": [
-            "dragon",
-            "flying"
-          ],
-          "overall": 68.5,
-          "lead": 66.1,
-          "switch": 56.8,
-          "closer": 59.1,
-          "moveset": [
-            "Dragon Breath",
-            "Thunder Punch",
-            "Super Power"
-          ],
-          "stats": {
-            "product": 7861,
-            "atk": 233.6,
-            "def": 178.9,
-            "hp": 188
-          },
-          "budget": false
-        },
-        {
           "name": "Lopunny (Mega)",
           "speciesId": "lopunny_mega",
           "types": [
@@ -23933,6 +23909,30 @@
           "budget": true
         },
         {
+          "name": "Dragonite (Shadow)",
+          "speciesId": "dragonite_shadow",
+          "types": [
+            "dragon",
+            "flying"
+          ],
+          "overall": 68.4,
+          "lead": 66.1,
+          "switch": 56.8,
+          "closer": 59.1,
+          "moveset": [
+            "Dragon Breath",
+            "Thunder Punch",
+            "Super Power"
+          ],
+          "stats": {
+            "product": 7861,
+            "atk": 233.6,
+            "def": 178.9,
+            "hp": 188
+          },
+          "budget": false
+        },
+        {
           "name": "Metagross (Shadow)",
           "speciesId": "metagross_shadow",
           "types": [
@@ -23940,7 +23940,7 @@
             "psychic"
           ],
           "overall": 68.4,
-          "lead": 63.4,
+          "lead": 63.3,
           "switch": 68.4,
           "closer": 64.9,
           "moveset": [
@@ -23987,8 +23987,8 @@
             "water",
             "flying"
           ],
-          "overall": 68,
-          "lead": 69.2,
+          "overall": 67.9,
+          "lead": 69,
           "switch": 56.7,
           "closer": 56,
           "moveset": [
@@ -24059,10 +24059,10 @@
             "ghost",
             "fire"
           ],
-          "overall": 67.4,
+          "overall": 67.3,
           "lead": 65.7,
-          "switch": 67.4,
-          "closer": 61.2,
+          "switch": 67.3,
+          "closer": 61,
           "moveset": [
             "Incinerate",
             "Flame Charge",
@@ -24228,7 +24228,7 @@
             "psychic"
           ],
           "overall": 67,
-          "lead": 63.3,
+          "lead": 63.1,
           "switch": 52.6,
           "closer": 57.2,
           "moveset": [
@@ -24411,6 +24411,30 @@
           "budget": false
         },
         {
+          "name": "Raichu (Mega Y)",
+          "speciesId": "raichu_mega_y",
+          "types": [
+            "electric"
+          ],
+          "overall": 66.3,
+          "lead": 66.3,
+          "switch": 56.3,
+          "closer": 57.9,
+          "moveset": [
+            "Volt Switch",
+            "Brick Break",
+            "Trailblaze",
+            "Zap Cannon Plus"
+          ],
+          "stats": {
+            "product": 6339,
+            "atk": 301,
+            "def": 146.2,
+            "hp": 144
+          },
+          "budget": false
+        },
+        {
           "name": "Golisopod",
           "speciesId": "golisopod",
           "types": [
@@ -24433,30 +24457,6 @@
             "hp": 164
           },
           "budget": true
-        },
-        {
-          "name": "Raichu (Mega Y)",
-          "speciesId": "raichu_mega_y",
-          "types": [
-            "electric"
-          ],
-          "overall": 66.2,
-          "lead": 66.2,
-          "switch": 56.3,
-          "closer": 58,
-          "moveset": [
-            "Volt Switch",
-            "Brick Break",
-            "Trailblaze",
-            "Zap Cannon Plus"
-          ],
-          "stats": {
-            "product": 6339,
-            "atk": 301,
-            "def": 146.2,
-            "hp": 144
-          },
-          "budget": false
         },
         {
           "name": "Genesect (Shock)",
@@ -24483,6 +24483,31 @@
           "budget": false
         },
         {
+          "name": "Houndoom (Mega)",
+          "speciesId": "houndoom_mega",
+          "types": [
+            "dark",
+            "fire"
+          ],
+          "overall": 66,
+          "lead": 66.3,
+          "switch": 53.7,
+          "closer": 56.5,
+          "moveset": [
+            "Incinerate",
+            "Flamethrower",
+            "Trailblaze",
+            "Dark Pulse Plus"
+          ],
+          "stats": {
+            "product": 7626,
+            "atk": 258.4,
+            "def": 177.7,
+            "hp": 166
+          },
+          "budget": false
+        },
+        {
           "name": "Salamence (Shadow)",
           "speciesId": "salamence_shadow",
           "types": [
@@ -24503,31 +24528,6 @@
             "atk": 245.3,
             "def": 153.7,
             "hp": 194
-          },
-          "budget": false
-        },
-        {
-          "name": "Houndoom (Mega)",
-          "speciesId": "houndoom_mega",
-          "types": [
-            "dark",
-            "fire"
-          ],
-          "overall": 65.9,
-          "lead": 66.1,
-          "switch": 53.7,
-          "closer": 56.5,
-          "moveset": [
-            "Incinerate",
-            "Flamethrower",
-            "Trailblaze",
-            "Dark Pulse Plus"
-          ],
-          "stats": {
-            "product": 7626,
-            "atk": 258.4,
-            "def": 177.7,
-            "hp": 166
           },
           "budget": false
         },
@@ -24587,7 +24587,7 @@
           "overall": 65.6,
           "lead": 62.8,
           "switch": 54.1,
-          "closer": 59.1,
+          "closer": 59,
           "moveset": [
             "Dragon Breath",
             "Dragon Claw",
@@ -24681,7 +24681,7 @@
             "fairy"
           ],
           "overall": 64.8,
-          "lead": 64.1,
+          "lead": 64.2,
           "switch": 54.1,
           "closer": 64.8,
           "moveset": [
@@ -24799,10 +24799,10 @@
           "types": [
             "dark"
           ],
-          "overall": 63.9,
-          "lead": 63.9,
+          "overall": 64,
+          "lead": 64,
           "switch": 54.5,
-          "closer": 63.9,
+          "closer": 64,
           "moveset": [
             "Sucker Punch",
             "Foul Play",
