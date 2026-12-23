@@ -152,7 +152,7 @@ Top 10: Sableye (Mega), Melmetal, Mimikyu (Busted), Clefable, Cramorant, Ninetal
 ### Spice — team score 69.5, meta coverage 65.0%
 - **Lead: Corviknight** (flying, steel) — overall 91.5, lead 87.7 / switch 89 / closer 86.1 — Sand Attack / Air Cutter / Iron Head
 - **Switch: Altaria (Shadow)** (dragon, flying) — overall 90.7, lead 90.7 / switch 90.7 / closer 82.2 — Dragon Breath / Moonblast / Flamethrower
-- **Closer: Clodsire** (poison, ground) — overall 91.4, lead 89.6 / switch 79.5 / closer 94.6 — Poison Sting / Earthquake / Stone Edge
+- **Closer: Clodsire** (poison, ground) — overall 91.4, lead 89.4 / switch 79.2 / closer 94.4 — Poison Sting / Earthquake / Stone Edge
 
 ### Abb — team score 68.8, meta coverage 60.0%
 - **Lead: Marowak** (ground) — overall 91.2, lead 91.2 / switch 91.2 / closer 91.2 — Mud Slap / Bone Club / Rock Slide
@@ -170,70 +170,70 @@ Top 10: Sableye (Mega), Melmetal, Mimikyu (Busted), Clefable, Cramorant, Ninetal
 - **Closer: Rillaboom** (grass) — overall 90.5, lead 85.3 / switch 86.5 / closer 90.5 — Scratch / Drum Beating / Earth Power
 
 ## Ultra League: Mega Edition — CP cap 2500
-Top 10: Tinkaton, Clefable, Corviknight, Muk (Alolan), Zygarde (Complete Forme), Florges, Corviknight (Shadow), Mimikyu (Busted), Feraligatr, Feraligatr (Shadow)
+Top 10: Tinkaton, Clefable, Corviknight, Muk (Alolan), Florges, Zygarde (Complete Forme), Corviknight (Shadow), Mimikyu (Busted), Feraligatr, Feraligatr (Shadow)
 
-### Balanced — team score 68.7, meta coverage 55.0%
-- **Lead: Empoleon (Shadow)** (water, steel) — overall 91.5, lead 91.5 / switch 83.5 / closer 84.7 — Metal Sound / Hydro Cannon / Drill Peck
-- **Switch: Clefable** (fairy) — overall 93.7, lead 95 / switch 91.5 / closer 87.7 — Fairy Wind / Mystical Fire / Moonblast
-- **Closer: Virizion** (grass, fighting) — overall 91.9, lead 91.9 / switch 91.9 / closer 91.9 — Double Kick / Leaf Blade / Sacred Sword
+### Balanced — team score 69.0, meta coverage 45.0%
+- **Lead: Seismitoad** (water, ground) — overall 91.7, lead 91 / switch 87.7 / closer 83.7 — Mud Shot / Earth Power / Icy Wind
+- **Switch: Jellicent** (water, ghost) — overall 90.9, lead 83.8 / switch 90.9 / closer 86.9 — Hex / Surf / Shadow Ball
+- **Closer: Corviknight** (flying, steel) — overall 93.6, lead 92.3 / switch 87.5 / closer 92 — Sand Attack / Air Cutter / Iron Head
 
-### Meta — team score 69.3, meta coverage 45.0%
-- **Lead: Clefable** (fairy) — overall 93.7, lead 95 / switch 91.5 / closer 87.7 — Fairy Wind / Mystical Fire / Moonblast
+### Meta — team score 67.5, meta coverage 40.0%
+- **Lead: Clefable** (fairy) — overall 93.7, lead 94.8 / switch 91.5 / closer 87.7 — Fairy Wind / Mystical Fire / Moonblast
 - **Switch: Virizion** (grass, fighting) — overall 91.9, lead 91.9 / switch 91.9 / closer 91.9 — Double Kick / Leaf Blade / Sacred Sword
 - **Closer: Feraligatr** (water) — overall 92.1, lead 85.9 / switch 88.3 / closer 87.2 — Shadow Claw / Hydro Cannon / Ice Beam
 
-### Spice — team score 68.1, meta coverage 55.0%
+### Spice — team score 66.3, meta coverage 50.0%
 - **Lead: Mimikyu (Busted)** (ghost, fairy) — overall 92.2, lead 100 / switch 100 / closer 100 — Shadow Claw / Shadow Sneak / Play Rough
 - **Switch: Jellicent** (water, ghost) — overall 90.9, lead 83.8 / switch 90.9 / closer 86.9 — Hex / Surf / Shadow Ball
-- **Closer: Ampharos** (electric) — overall 91.1, lead 83.7 / switch 71.6 / closer 91.1 — Volt Switch / Brutal Swing / Trailblaze
+- **Closer: Ampharos** (electric) — overall 91, lead 83.8 / switch 71.6 / closer 91 — Volt Switch / Brutal Swing / Trailblaze
 
-### Abb — team score 64.0, meta coverage 55.0%
-- **Lead: Skeledirge** (fire, ghost) — overall 91.4, lead 91.4 / switch 91.4 / closer 91.4 — Incinerate / Torch Song / Shadow Ball
+### Abb — team score 66.7, meta coverage 50.0%
+- **Lead: Corviknight** (flying, steel) — overall 93.6, lead 92.3 / switch 87.5 / closer 92 — Sand Attack / Air Cutter / Iron Head
 - **Switch: Jellicent** (water, ghost) — overall 90.9, lead 83.8 / switch 90.9 / closer 86.9 — Hex / Surf / Shadow Ball
-- **Closer: Giratina (Altered)** (ghost, dragon) — overall 91.5, lead 88.8 / switch 82.2 / closer 90.8 — Shadow Claw / Dragon Claw / Shadow Force
+- **Closer: Skeledirge** (fire, ghost) — overall 91.4, lead 91.4 / switch 91.4 / closer 91.4 — Incinerate / Torch Song / Shadow Ball
 
-### Aba — team score 65.7, meta coverage 50.0%
-- **Lead: Clefable** (fairy) — overall 93.7, lead 95 / switch 91.5 / closer 87.7 — Fairy Wind / Mystical Fire / Moonblast
+### Aba — team score 64.0, meta coverage 45.0%
+- **Lead: Clefable** (fairy) — overall 93.7, lead 94.8 / switch 91.5 / closer 87.7 — Fairy Wind / Mystical Fire / Moonblast
 - **Switch: Virizion** (grass, fighting) — overall 91.9, lead 91.9 / switch 91.9 / closer 91.9 — Double Kick / Leaf Blade / Sacred Sword
 - **Closer: Tinkaton** (fairy, steel) — overall 95.6, lead 91.5 / switch 83.8 / closer 94.7 — Fairy Wind / Gigaton Hammer / Bulldoze
 
 ### Budget — team score 66.2, meta coverage 45.0%
-- **Lead: Rillaboom** (grass) — overall 91.1, lead 91.2 / switch 84.9 / closer 91.1 — Scratch / Drum Beating / Earth Power
-- **Switch: Skeledirge** (fire, ghost) — overall 91.4, lead 91.4 / switch 91.4 / closer 91.4 — Incinerate / Torch Song / Shadow Ball
-- **Closer: Greninja** (water, dark) — overall 89.6, lead 89.6 / switch 89.6 / closer 89.6 — Water Shuriken / Hydro Cannon / Brutal Swing
+- **Lead: Skeledirge** (fire, ghost) — overall 91.4, lead 91.4 / switch 91.4 / closer 91.4 — Incinerate / Torch Song / Shadow Ball
+- **Switch: Greninja** (water, dark) — overall 89.6, lead 89.6 / switch 89.6 / closer 89.6 — Water Shuriken / Hydro Cannon / Brutal Swing
+- **Closer: Rillaboom** (grass) — overall 91.1, lead 91 / switch 84.8 / closer 91.1 — Scratch / Drum Beating / Earth Power
 
 ## Master League: Mega Edition — CP cap none
 Top 10: Kyogre (Primal), Palkia (Origin), Gyarados (Mega), Garchomp (Mega), Zacian (Crowned Sword), Dragonite (Mega), Rayquaza (Mega), Groudon (Primal), Dialga (Origin), Mewtwo (Mega Y)
 
 ### Balanced — team score 63.5, meta coverage 40.0%
-- **Lead: Kyogre (Primal)** (water) — overall 99.5, lead 97.9 / switch 69.9 / closer 100 — Waterfall / Avalanche / Thunder
-- **Switch: Palkia (Origin)** (water, dragon) — overall 94.9, lead 80 / switch 69.1 / closer 71.2 — Dragon Breath / Aqua Tail / Spacial Rend
-- **Closer: Zacian (Crowned Sword)** (fairy, steel) — overall 93, lead 66.3 / switch 93 / closer 73.6 — Metal Claw / Close Combat / Behemoth Blade
+- **Lead: Kyogre (Primal)** (water) — overall 99.5, lead 98 / switch 69.9 / closer 100 — Waterfall / Avalanche / Thunder
+- **Switch: Palkia (Origin)** (water, dragon) — overall 94.9, lead 80.1 / switch 69.1 / closer 71.4 — Dragon Breath / Aqua Tail / Spacial Rend
+- **Closer: Zacian (Crowned Sword)** (fairy, steel) — overall 93, lead 66.4 / switch 93 / closer 73.7 — Metal Claw / Close Combat / Behemoth Blade
 
 ### Meta — team score 69.1, meta coverage 50.0%
 - **Lead: Garchomp (Mega)** (dragon, ground) — overall 93.2, lead 100 / switch 100 / closer 78.8 — Dragon Tail / Earth Power / Twister
-- **Switch: Zacian (Crowned Sword)** (fairy, steel) — overall 93, lead 66.3 / switch 93 / closer 73.6 — Metal Claw / Close Combat / Behemoth Blade
-- **Closer: Dialga (Origin)** (steel, dragon) — overall 91.6, lead 81.1 / switch 74.2 / closer 76.9 — Dragon Breath / Roar Of Time / Iron Head
+- **Switch: Zacian (Crowned Sword)** (fairy, steel) — overall 93, lead 66.4 / switch 93 / closer 73.7 — Metal Claw / Close Combat / Behemoth Blade
+- **Closer: Dialga (Origin)** (steel, dragon) — overall 91.6, lead 81.3 / switch 74.2 / closer 76.9 — Dragon Breath / Roar Of Time / Iron Head
 
 ### Spice — team score 62.4, meta coverage 45.0%
-- **Lead: Dragonite (Mega)** (dragon, flying) — overall 92.4, lead 96 / switch 88.4 / closer 86.1 — Dragon Breath / Thunder Punch / Super Power / Outrage Plus
-- **Switch: Kyogre** (water) — overall 89.2, lead 66.6 / switch 89.2 / closer 67.1 — Waterfall / Avalanche / Origin Pulse
-- **Closer: Dialga (Origin)** (steel, dragon) — overall 91.6, lead 81.1 / switch 74.2 / closer 76.9 — Dragon Breath / Roar Of Time / Iron Head
+- **Lead: Dragonite (Mega)** (dragon, flying) — overall 92.5, lead 96 / switch 88.4 / closer 86.1 — Dragon Breath / Thunder Punch / Super Power / Outrage Plus
+- **Switch: Kyogre** (water) — overall 89.2, lead 66.7 / switch 89.2 / closer 67.1 — Waterfall / Avalanche / Origin Pulse
+- **Closer: Dialga (Origin)** (steel, dragon) — overall 91.6, lead 81.3 / switch 74.2 / closer 76.9 — Dragon Breath / Roar Of Time / Iron Head
 
 ### Abb — team score 69.1, meta coverage 50.0%
 - **Lead: Garchomp (Mega)** (dragon, ground) — overall 93.2, lead 100 / switch 100 / closer 78.8 — Dragon Tail / Earth Power / Twister
-- **Switch: Zacian (Crowned Sword)** (fairy, steel) — overall 93, lead 66.3 / switch 93 / closer 73.6 — Metal Claw / Close Combat / Behemoth Blade
-- **Closer: Dialga (Origin)** (steel, dragon) — overall 91.6, lead 81.1 / switch 74.2 / closer 76.9 — Dragon Breath / Roar Of Time / Iron Head
+- **Switch: Zacian (Crowned Sword)** (fairy, steel) — overall 93, lead 66.4 / switch 93 / closer 73.7 — Metal Claw / Close Combat / Behemoth Blade
+- **Closer: Dialga (Origin)** (steel, dragon) — overall 91.6, lead 81.3 / switch 74.2 / closer 76.9 — Dragon Breath / Roar Of Time / Iron Head
 
 ### Aba — team score 69.1, meta coverage 50.0%
-- **Lead: Dialga (Origin)** (steel, dragon) — overall 91.6, lead 81.1 / switch 74.2 / closer 76.9 — Dragon Breath / Roar Of Time / Iron Head
+- **Lead: Dialga (Origin)** (steel, dragon) — overall 91.6, lead 81.3 / switch 74.2 / closer 76.9 — Dragon Breath / Roar Of Time / Iron Head
 - **Switch: Garchomp (Mega)** (dragon, ground) — overall 93.2, lead 100 / switch 100 / closer 78.8 — Dragon Tail / Earth Power / Twister
-- **Closer: Zacian (Crowned Sword)** (fairy, steel) — overall 93, lead 66.3 / switch 93 / closer 73.6 — Metal Claw / Close Combat / Behemoth Blade
+- **Closer: Zacian (Crowned Sword)** (fairy, steel) — overall 93, lead 66.4 / switch 93 / closer 73.7 — Metal Claw / Close Combat / Behemoth Blade
 
 ### Budget — team score 35.5, meta coverage 0.0%
-- **Lead: Florges** (fairy) — overall 73.1, lead 76.5 / switch 58.7 / closer 62.6 — Fairy Wind / Moonblast / Chilling Water
-- **Switch: Primarina** (water, fairy) — overall 80.3, lead 65 / switch 80.3 / closer 62.7 — Waterfall / Moonblast / Hydro Cannon
-- **Closer: Kingambit** (dark, steel) — overall 74, lead 72 / switch 66.1 / closer 62.4 — Low Kick / Kowtow Cleave / Iron Head
+- **Lead: Florges** (fairy) — overall 73.2, lead 76.6 / switch 58.7 / closer 62.6 — Fairy Wind / Moonblast / Chilling Water
+- **Switch: Primarina** (water, fairy) — overall 80.3, lead 65.1 / switch 80.3 / closer 62.7 — Waterfall / Moonblast / Hydro Cannon
+- **Closer: Kingambit** (dark, steel) — overall 74, lead 72.1 / switch 66.1 / closer 62.4 — Low Kick / Kowtow Cleave / Iron Head
 
 ## Mountain Cup (Great League Edition) — CP cap 1500
 Top 10: Melmetal, Quagsire (Shadow), Quagsire, Clodsire, Corviknight, Corviknight (Shadow), Marowak, Marowak (Shadow), Tinkaton, Stunfisk

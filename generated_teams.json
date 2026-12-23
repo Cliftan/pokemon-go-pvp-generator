@@ -14278,7 +14278,7 @@
           "overall": 92.4,
           "lead": 92.4,
           "switch": 92.4,
-          "closer": 83.8,
+          "closer": 84,
           "moveset": [
             "Peck",
             "Surf",
@@ -14349,7 +14349,7 @@
           "overall": 92.3,
           "lead": 83.9,
           "switch": 76.8,
-          "closer": 82.2,
+          "closer": 82,
           "moveset": [
             "Mud Shot",
             "Aqua Tail",
@@ -14621,9 +14621,9 @@
               "ground"
             ],
             "overall": 91.4,
-            "lead": 89.6,
-            "switch": 79.5,
-            "closer": 94.6,
+            "lead": 89.4,
+            "switch": 79.2,
+            "closer": 94.4,
             "moveset": [
               "Poison Sting",
               "Earthquake",
@@ -14976,7 +14976,7 @@
           "overall": 92.4,
           "lead": 92.4,
           "switch": 92.4,
-          "closer": 83.8,
+          "closer": 84,
           "moveset": [
             "Peck",
             "Surf",
@@ -15047,7 +15047,7 @@
           "overall": 92.3,
           "lead": 83.9,
           "switch": 76.8,
-          "closer": 82.2,
+          "closer": 82,
           "moveset": [
             "Mud Shot",
             "Aqua Tail",
@@ -15139,7 +15139,7 @@
             "steel"
           ],
           "overall": 91.7,
-          "lead": 87.5,
+          "lead": 87.4,
           "switch": 91.7,
           "closer": 92.4,
           "moveset": [
@@ -15162,7 +15162,7 @@
             "ghost"
           ],
           "overall": 91.5,
-          "lead": 87.2,
+          "lead": 87,
           "switch": 77.4,
           "closer": 86.7,
           "moveset": [
@@ -15210,9 +15210,9 @@
             "ground"
           ],
           "overall": 91.4,
-          "lead": 89.6,
-          "switch": 79.5,
-          "closer": 94.6,
+          "lead": 89.4,
+          "switch": 79.2,
+          "closer": 94.4,
           "moveset": [
             "Poison Sting",
             "Earthquake",
@@ -15260,7 +15260,7 @@
           "overall": 91.3,
           "lead": 86.1,
           "switch": 87.7,
-          "closer": 84.9,
+          "closer": 85.1,
           "moveset": [
             "Sand Attack",
             "Air Cutter",
@@ -15519,8 +15519,8 @@
           ],
           "overall": 90.5,
           "lead": 90.5,
-          "switch": 88.7,
-          "closer": 82.5,
+          "switch": 88.2,
+          "closer": 82.3,
           "moveset": [
             "Peck",
             "Drill Peck",
@@ -15588,10 +15588,10 @@
             "ground",
             "electric"
           ],
-          "overall": 90.5,
-          "lead": 83.7,
-          "switch": 90.5,
-          "closer": 83.3,
+          "overall": 90.4,
+          "lead": 83.6,
+          "switch": 90.4,
+          "closer": 83.1,
           "moveset": [
             "Thunder Shock",
             "Mud Bomb",
@@ -15612,9 +15612,9 @@
             "dark"
           ],
           "overall": 90.4,
-          "lead": 83.6,
+          "lead": 83.7,
           "switch": 90.4,
-          "closer": 83.6,
+          "closer": 83.8,
           "moveset": [
             "Snarl",
             "Dark Pulse",
@@ -15637,7 +15637,7 @@
           "overall": 90.3,
           "lead": 84,
           "switch": 84.5,
-          "closer": 82.8,
+          "closer": 83,
           "moveset": [
             "Ember",
             "Weather Ball Fire",
@@ -15660,7 +15660,7 @@
           ],
           "overall": 90.2,
           "lead": 90.2,
-          "switch": 85.1,
+          "switch": 84.8,
           "closer": 85.6,
           "moveset": [
             "Metal Sound",
@@ -15684,7 +15684,7 @@
           ],
           "overall": 90.2,
           "lead": 90.7,
-          "switch": 77.1,
+          "switch": 77.2,
           "closer": 90.5,
           "moveset": [
             "Mud Shot",
@@ -15756,7 +15756,7 @@
           "overall": 90.1,
           "lead": 82.6,
           "switch": 90.1,
-          "closer": 84.8,
+          "closer": 84.9,
           "moveset": [
             "Psywave",
             "Foul Play",
@@ -15796,6 +15796,30 @@
           "budget": false
         },
         {
+          "name": "Charjabug (Shadow)",
+          "speciesId": "charjabug_shadow",
+          "types": [
+            "bug",
+            "electric"
+          ],
+          "overall": 90,
+          "lead": 90,
+          "switch": 90,
+          "closer": 90,
+          "moveset": [
+            "Volt Switch",
+            "X Scissor",
+            "Discharge"
+          ],
+          "stats": {
+            "product": 1949,
+            "atk": 114.7,
+            "def": 134.8,
+            "hp": 126
+          },
+          "budget": false
+        },
+        {
           "name": "Empoleon (Shadow)",
           "speciesId": "empoleon_shadow",
           "types": [
@@ -15804,7 +15828,7 @@
           ],
           "overall": 90,
           "lead": 90,
-          "switch": 86,
+          "switch": 85.7,
           "closer": 85.1,
           "moveset": [
             "Metal Sound",
@@ -15890,30 +15914,6 @@
           "budget": true
         },
         {
-          "name": "Charjabug (Shadow)",
-          "speciesId": "charjabug_shadow",
-          "types": [
-            "bug",
-            "electric"
-          ],
-          "overall": 89.9,
-          "lead": 89.9,
-          "switch": 89.9,
-          "closer": 89.9,
-          "moveset": [
-            "Volt Switch",
-            "X Scissor",
-            "Discharge"
-          ],
-          "stats": {
-            "product": 1949,
-            "atk": 114.7,
-            "def": 134.8,
-            "hp": 126
-          },
-          "budget": false
-        },
-        {
           "name": "Malamar (Shadow)",
           "speciesId": "malamar_shadow",
           "types": [
@@ -15947,7 +15947,7 @@
           "overall": 89.8,
           "lead": 83.7,
           "switch": 89.8,
-          "closer": 83.6,
+          "closer": 83.8,
           "moveset": [
             "Infestation",
             "Water Pulse",
@@ -15995,7 +15995,7 @@
           "overall": 89.8,
           "lead": 89.8,
           "switch": 89.8,
-          "closer": 84.5,
+          "closer": 84.3,
           "moveset": [
             "Thunder Shock",
             "Wild Charge",
@@ -16018,7 +16018,7 @@
           ],
           "overall": 89.8,
           "lead": 89.8,
-          "switch": 79.5,
+          "switch": 79.2,
           "closer": 81,
           "moveset": [
             "Wing Attack",
@@ -16110,7 +16110,7 @@
             "psychic"
           ],
           "overall": 89.7,
-          "lead": 83.7,
+          "lead": 83.6,
           "switch": 89.7,
           "closer": 81.7,
           "moveset": [
@@ -16125,29 +16125,6 @@
             "hp": 139
           },
           "budget": true
-        },
-        {
-          "name": "Deoxys (Defense)",
-          "speciesId": "deoxys_defense",
-          "types": [
-            "psychic"
-          ],
-          "overall": 89.6,
-          "lead": 89.6,
-          "switch": 89.6,
-          "closer": 84.9,
-          "moveset": [
-            "Low Kick",
-            "Psycho Boost",
-            "Rock Slide"
-          ],
-          "stats": {
-            "product": 2193,
-            "atk": 101,
-            "def": 221.4,
-            "hp": 98
-          },
-          "budget": false
         },
         {
           "name": "Hippowdon",
@@ -16180,7 +16157,7 @@
             "ice"
           ],
           "overall": 89.6,
-          "lead": 84.4,
+          "lead": 84.5,
           "switch": 80.2,
           "closer": 85.4,
           "moveset": [
@@ -16195,6 +16172,29 @@
             "hp": 179
           },
           "budget": true
+        },
+        {
+          "name": "Deoxys (Defense)",
+          "speciesId": "deoxys_defense",
+          "types": [
+            "psychic"
+          ],
+          "overall": 89.5,
+          "lead": 89.5,
+          "switch": 89.5,
+          "closer": 84.9,
+          "moveset": [
+            "Low Kick",
+            "Psycho Boost",
+            "Rock Slide"
+          ],
+          "stats": {
+            "product": 2193,
+            "atk": 101,
+            "def": 221.4,
+            "hp": 98
+          },
+          "budget": false
         },
         {
           "name": "Hydreigon",
@@ -16465,7 +16465,7 @@
           ],
           "overall": 89.3,
           "lead": 89.3,
-          "switch": 88.2,
+          "switch": 88.4,
           "closer": 89.3,
           "moveset": [
             "Sand Attack",
@@ -16479,29 +16479,6 @@
             "hp": 142
           },
           "budget": false
-        },
-        {
-          "name": "Aromatisse",
-          "speciesId": "aromatisse",
-          "types": [
-            "fairy"
-          ],
-          "overall": 89.2,
-          "lead": 86.2,
-          "switch": 89.2,
-          "closer": 87.7,
-          "moveset": [
-            "Fairy Wind",
-            "Moonblast",
-            "Psyshock"
-          ],
-          "stats": {
-            "product": 1939,
-            "atk": 115.8,
-            "def": 107.3,
-            "hp": 156
-          },
-          "budget": true
         },
         {
           "name": "Cradily (Shadow)",
@@ -16528,39 +16505,15 @@
           "budget": false
         },
         {
-          "name": "Diggersby",
-          "speciesId": "diggersby",
-          "types": [
-            "normal",
-            "ground"
-          ],
-          "overall": 89.1,
-          "lead": 83.7,
-          "switch": 89.1,
-          "closer": 87.1,
-          "moveset": [
-            "Mud Shot",
-            "Dig",
-            "Return"
-          ],
-          "stats": {
-            "product": 2337,
-            "atk": 95.7,
-            "def": 140.3,
-            "hp": 174
-          },
-          "budget": true
-        },
-        {
           "name": "Dragonair (Shadow)",
           "speciesId": "dragonair_shadow",
           "types": [
             "dragon"
           ],
-          "overall": 89.1,
+          "overall": 89.2,
           "lead": 86.6,
           "switch": 90.1,
-          "closer": 89.1,
+          "closer": 89.2,
           "moveset": [
             "Dragon Breath",
             "Wrap",
@@ -16575,6 +16528,53 @@
           "budget": false
         },
         {
+          "name": "Aromatisse",
+          "speciesId": "aromatisse",
+          "types": [
+            "fairy"
+          ],
+          "overall": 89.1,
+          "lead": 86.2,
+          "switch": 89.1,
+          "closer": 87.7,
+          "moveset": [
+            "Fairy Wind",
+            "Moonblast",
+            "Psyshock"
+          ],
+          "stats": {
+            "product": 1939,
+            "atk": 115.8,
+            "def": 107.3,
+            "hp": 156
+          },
+          "budget": true
+        },
+        {
+          "name": "Diggersby",
+          "speciesId": "diggersby",
+          "types": [
+            "normal",
+            "ground"
+          ],
+          "overall": 89.1,
+          "lead": 83.6,
+          "switch": 89.1,
+          "closer": 86.9,
+          "moveset": [
+            "Mud Shot",
+            "Dig",
+            "Return"
+          ],
+          "stats": {
+            "product": 2337,
+            "atk": 95.7,
+            "def": 140.3,
+            "hp": 174
+          },
+          "budget": true
+        },
+        {
           "name": "Feraligatr (Shadow)",
           "speciesId": "feraligatr_shadow",
           "types": [
@@ -16582,7 +16582,7 @@
           ],
           "overall": 89.1,
           "lead": 89.1,
-          "switch": 88.5,
+          "switch": 88.4,
           "closer": 89.1,
           "moveset": [
             "Shadow Claw",
@@ -16630,7 +16630,7 @@
           ],
           "overall": 89.1,
           "lead": 85.1,
-          "switch": 83.6,
+          "switch": 83.4,
           "closer": 89.1,
           "moveset": [
             "Mud Shot",
@@ -16654,7 +16654,7 @@
           ],
           "overall": 89.1,
           "lead": 84.4,
-          "switch": 87.4,
+          "switch": 87.6,
           "closer": 89.1,
           "moveset": [
             "Incinerate",
@@ -16843,7 +16843,7 @@
             "dark"
           ],
           "overall": 88.7,
-          "lead": 84.7,
+          "lead": 84.5,
           "switch": 81.9,
           "closer": 84.6,
           "moveset": [
@@ -16882,6 +16882,30 @@
             "hp": 136
           },
           "budget": false
+        },
+        {
+          "name": "Dewgong",
+          "speciesId": "dewgong",
+          "types": [
+            "water",
+            "ice"
+          ],
+          "overall": 88.5,
+          "lead": 88.5,
+          "switch": 88.5,
+          "closer": 88.5,
+          "moveset": [
+            "Ice Shard",
+            "Icy Wind",
+            "Drill Run"
+          ],
+          "stats": {
+            "product": 2192,
+            "atk": 101.9,
+            "def": 136.9,
+            "hp": 157
+          },
+          "budget": true
         },
         {
           "name": "Dusclops",
@@ -16927,30 +16951,6 @@
             "atk": 109.7,
             "def": 145.4,
             "hp": 128
-          },
-          "budget": true
-        },
-        {
-          "name": "Dewgong",
-          "speciesId": "dewgong",
-          "types": [
-            "water",
-            "ice"
-          ],
-          "overall": 88.4,
-          "lead": 88.4,
-          "switch": 88.4,
-          "closer": 88.4,
-          "moveset": [
-            "Ice Shard",
-            "Icy Wind",
-            "Drill Run"
-          ],
-          "stats": {
-            "product": 2192,
-            "atk": 101.9,
-            "def": 136.9,
-            "hp": 157
           },
           "budget": true
         },
@@ -17504,8 +17504,8 @@
             "fighting"
           ],
           "overall": 87.2,
-          "lead": 84.8,
-          "switch": 83.9,
+          "lead": 84.7,
+          "switch": 83.6,
           "closer": 87.2,
           "moveset": [
             "Peck",
@@ -17551,9 +17551,9 @@
             "water",
             "dark"
           ],
-          "overall": 87.2,
+          "overall": 87.1,
           "lead": 90,
-          "switch": 83.9,
+          "switch": 83.4,
           "closer": 82.8,
           "moveset": [
             "Water Shuriken",
@@ -17575,7 +17575,7 @@
             "dragon"
           ],
           "overall": 87,
-          "lead": 86.4,
+          "lead": 86.6,
           "switch": 87,
           "closer": 84.3,
           "moveset": [
@@ -17747,7 +17747,7 @@
             "fairy"
           ],
           "overall": 93.7,
-          "lead": 95,
+          "lead": 94.8,
           "switch": 91.5,
           "closer": 87.7,
           "moveset": [
@@ -17772,7 +17772,7 @@
           ],
           "overall": 93.6,
           "lead": 92.3,
-          "switch": 87.4,
+          "switch": 87.5,
           "closer": 92,
           "moveset": [
             "Sand Attack",
@@ -17812,13 +17812,36 @@
           "budget": true
         },
         {
+          "name": "Florges",
+          "speciesId": "florges",
+          "types": [
+            "fairy"
+          ],
+          "overall": 93,
+          "lead": 92.4,
+          "switch": 87.2,
+          "closer": 85,
+          "moveset": [
+            "Fairy Wind",
+            "Chilling Water",
+            "Moonblast"
+          ],
+          "stats": {
+            "product": 4037,
+            "atk": 154,
+            "def": 183.2,
+            "hp": 143
+          },
+          "budget": true
+        },
+        {
           "name": "Zygarde (Complete Forme)",
           "speciesId": "zygarde_complete",
           "types": [
             "dragon",
             "ground"
           ],
-          "overall": 93.1,
+          "overall": 93,
           "lead": 92.4,
           "switch": 75.1,
           "closer": 84.1,
@@ -17834,29 +17857,6 @@
             "hp": 264
           },
           "budget": false
-        },
-        {
-          "name": "Florges",
-          "speciesId": "florges",
-          "types": [
-            "fairy"
-          ],
-          "overall": 93,
-          "lead": 92.4,
-          "switch": 87.2,
-          "closer": 85.2,
-          "moveset": [
-            "Fairy Wind",
-            "Chilling Water",
-            "Moonblast"
-          ],
-          "stats": {
-            "product": 4037,
-            "atk": 154,
-            "def": 183.2,
-            "hp": 143
-          },
-          "budget": true
         },
         {
           "name": "Corviknight (Shadow)",
@@ -17937,7 +17937,7 @@
           ],
           "overall": 92.1,
           "lead": 92.1,
-          "switch": 89.5,
+          "switch": 89.7,
           "closer": 86.9,
           "moveset": [
             "Shadow Claw",
@@ -17956,79 +17956,80 @@
       "teams": {
         "balanced": {
           "lead": {
-            "name": "Empoleon (Shadow)",
-            "speciesId": "empoleon_shadow",
+            "name": "Seismitoad",
+            "speciesId": "seismitoad",
             "types": [
               "water",
-              "steel"
+              "ground"
             ],
-            "overall": 91.5,
-            "lead": 91.5,
-            "switch": 83.5,
-            "closer": 84.7,
+            "overall": 91.7,
+            "lead": 91,
+            "switch": 87.7,
+            "closer": 83.7,
             "moveset": [
-              "Metal Sound",
-              "Hydro Cannon",
-              "Drill Peck"
+              "Mud Shot",
+              "Earth Power",
+              "Icy Wind"
             ],
             "stats": {
-              "product": 3856,
-              "atk": 161.9,
-              "def": 150.7,
-              "hp": 158
+              "product": 4043,
+              "atk": 154.1,
+              "def": 132.4,
+              "hp": 198
             },
-            "budget": false
+            "budget": true
           },
           "switch": {
-            "name": "Clefable",
-            "speciesId": "clefable",
+            "name": "Jellicent",
+            "speciesId": "jellicent",
             "types": [
-              "fairy"
+              "water",
+              "ghost"
             ],
-            "overall": 93.7,
-            "lead": 95,
-            "switch": 91.5,
-            "closer": 87.7,
+            "overall": 90.9,
+            "lead": 83.8,
+            "switch": 90.9,
+            "closer": 86.9,
             "moveset": [
-              "Fairy Wind",
-              "Mystical Fire",
-              "Moonblast"
+              "Hex",
+              "Surf",
+              "Shadow Ball"
             ],
             "stats": {
-              "product": 4145,
-              "atk": 150.6,
-              "def": 144,
-              "hp": 191
+              "product": 4410,
+              "atk": 141.5,
+              "def": 158.9,
+              "hp": 196
             },
             "budget": true
           },
           "closer": {
-            "name": "Virizion",
-            "speciesId": "virizion",
+            "name": "Corviknight",
+            "speciesId": "corviknight",
             "types": [
-              "grass",
-              "fighting"
+              "flying",
+              "steel"
             ],
-            "overall": 91.9,
-            "lead": 91.9,
-            "switch": 91.9,
-            "closer": 91.9,
+            "overall": 93.6,
+            "lead": 92.3,
+            "switch": 87.5,
+            "closer": 92,
             "moveset": [
-              "Double Kick",
-              "Leaf Blade",
-              "Sacred Sword"
+              "Sand Attack",
+              "Air Cutter",
+              "Iron Head"
             ],
             "stats": {
-              "product": 4260,
-              "atk": 146,
-              "def": 180,
-              "hp": 162
+              "product": 4522,
+              "atk": 137.8,
+              "def": 170,
+              "hp": 193
             },
-            "budget": false
+            "budget": true
           },
-          "team_score": 68.7,
-          "meta_coverage_pct": 55.0,
-          "shared_counter_penalty": 3
+          "team_score": 69.0,
+          "meta_coverage_pct": 45.0,
+          "shared_counter_penalty": 1
         },
         "meta": {
           "lead": {
@@ -18038,7 +18039,7 @@
               "fairy"
             ],
             "overall": 93.7,
-            "lead": 95,
+            "lead": 94.8,
             "switch": 91.5,
             "closer": 87.7,
             "moveset": [
@@ -18101,8 +18102,8 @@
             },
             "budget": true
           },
-          "team_score": 69.3,
-          "meta_coverage_pct": 45.0,
+          "team_score": 67.5,
+          "meta_coverage_pct": 40.0,
           "shared_counter_penalty": 1
         },
         "spice": {
@@ -18160,10 +18161,10 @@
             "types": [
               "electric"
             ],
-            "overall": 91.1,
-            "lead": 83.7,
+            "overall": 91,
+            "lead": 83.8,
             "switch": 71.6,
-            "closer": 91.1,
+            "closer": 91,
             "moveset": [
               "Volt Switch",
               "Brutal Swing",
@@ -18177,32 +18178,32 @@
             },
             "budget": true
           },
-          "team_score": 68.1,
-          "meta_coverage_pct": 55.0,
+          "team_score": 66.3,
+          "meta_coverage_pct": 50.0,
           "shared_counter_penalty": 3
         },
         "abb": {
           "lead": {
-            "name": "Skeledirge",
-            "speciesId": "skeledirge",
+            "name": "Corviknight",
+            "speciesId": "corviknight",
             "types": [
-              "fire",
-              "ghost"
+              "flying",
+              "steel"
             ],
-            "overall": 91.4,
-            "lead": 91.4,
-            "switch": 91.4,
-            "closer": 91.4,
+            "overall": 93.6,
+            "lead": 92.3,
+            "switch": 87.5,
+            "closer": 92,
             "moveset": [
-              "Incinerate",
-              "Torch Song",
-              "Shadow Ball"
+              "Sand Attack",
+              "Air Cutter",
+              "Iron Head"
             ],
             "stats": {
-              "product": 3995,
-              "atk": 156.4,
-              "def": 141.8,
-              "hp": 180
+              "product": 4522,
+              "atk": 137.8,
+              "def": 170,
+              "hp": 193
             },
             "budget": true
           },
@@ -18231,32 +18232,32 @@
             "budget": true
           },
           "closer": {
-            "name": "Giratina (Altered)",
-            "speciesId": "giratina_altered",
+            "name": "Skeledirge",
+            "speciesId": "skeledirge",
             "types": [
-              "ghost",
-              "dragon"
+              "fire",
+              "ghost"
             ],
-            "overall": 91.5,
-            "lead": 88.8,
-            "switch": 82.2,
-            "closer": 90.8,
+            "overall": 91.4,
+            "lead": 91.4,
+            "switch": 91.4,
+            "closer": 91.4,
             "moveset": [
-              "Shadow Claw",
-              "Dragon Claw",
-              "Shadow Force"
+              "Incinerate",
+              "Torch Song",
+              "Shadow Ball"
             ],
             "stats": {
-              "product": 4613,
-              "atk": 134.5,
-              "def": 168.1,
-              "hp": 204
+              "product": 3995,
+              "atk": 156.4,
+              "def": 141.8,
+              "hp": 180
             },
-            "budget": false
+            "budget": true
           },
-          "team_score": 64.0,
-          "meta_coverage_pct": 55.0,
-          "shared_counter_penalty": 5
+          "team_score": 66.7,
+          "meta_coverage_pct": 50.0,
+          "shared_counter_penalty": 3
         },
         "aba": {
           "lead": {
@@ -18266,7 +18267,7 @@
               "fairy"
             ],
             "overall": 93.7,
-            "lead": 95,
+            "lead": 94.8,
             "switch": 91.5,
             "closer": 87.7,
             "moveset": [
@@ -18330,35 +18331,12 @@
             },
             "budget": true
           },
-          "team_score": 65.7,
-          "meta_coverage_pct": 50.0,
+          "team_score": 64.0,
+          "meta_coverage_pct": 45.0,
           "shared_counter_penalty": 4
         },
         "budget": {
           "lead": {
-            "name": "Rillaboom",
-            "speciesId": "rillaboom",
-            "types": [
-              "grass"
-            ],
-            "overall": 91.1,
-            "lead": 91.2,
-            "switch": 84.9,
-            "closer": 91.1,
-            "moveset": [
-              "Scratch",
-              "Drum Beating",
-              "Earth Power"
-            ],
-            "stats": {
-              "product": 3646,
-              "atk": 170.2,
-              "def": 127.4,
-              "hp": 168
-            },
-            "budget": true
-          },
-          "switch": {
             "name": "Skeledirge",
             "speciesId": "skeledirge",
             "types": [
@@ -18382,7 +18360,7 @@
             },
             "budget": true
           },
-          "closer": {
+          "switch": {
             "name": "Greninja",
             "speciesId": "greninja",
             "types": [
@@ -18403,6 +18381,29 @@
               "atk": 178.7,
               "def": 129.9,
               "hp": 150
+            },
+            "budget": true
+          },
+          "closer": {
+            "name": "Rillaboom",
+            "speciesId": "rillaboom",
+            "types": [
+              "grass"
+            ],
+            "overall": 91.1,
+            "lead": 91,
+            "switch": 84.8,
+            "closer": 91.1,
+            "moveset": [
+              "Scratch",
+              "Drum Beating",
+              "Earth Power"
+            ],
+            "stats": {
+              "product": 3646,
+              "atk": 170.2,
+              "def": 127.4,
+              "hp": 168
             },
             "budget": true
           },
@@ -18443,7 +18444,7 @@
             "fairy"
           ],
           "overall": 93.7,
-          "lead": 95,
+          "lead": 94.8,
           "switch": 91.5,
           "closer": 87.7,
           "moveset": [
@@ -18468,7 +18469,7 @@
           ],
           "overall": 93.6,
           "lead": 92.3,
-          "switch": 87.4,
+          "switch": 87.5,
           "closer": 92,
           "moveset": [
             "Sand Attack",
@@ -18508,13 +18509,36 @@
           "budget": true
         },
         {
+          "name": "Florges",
+          "speciesId": "florges",
+          "types": [
+            "fairy"
+          ],
+          "overall": 93,
+          "lead": 92.4,
+          "switch": 87.2,
+          "closer": 85,
+          "moveset": [
+            "Fairy Wind",
+            "Chilling Water",
+            "Moonblast"
+          ],
+          "stats": {
+            "product": 4037,
+            "atk": 154,
+            "def": 183.2,
+            "hp": 143
+          },
+          "budget": true
+        },
+        {
           "name": "Zygarde (Complete Forme)",
           "speciesId": "zygarde_complete",
           "types": [
             "dragon",
             "ground"
           ],
-          "overall": 93.1,
+          "overall": 93,
           "lead": 92.4,
           "switch": 75.1,
           "closer": 84.1,
@@ -18530,29 +18554,6 @@
             "hp": 264
           },
           "budget": false
-        },
-        {
-          "name": "Florges",
-          "speciesId": "florges",
-          "types": [
-            "fairy"
-          ],
-          "overall": 93,
-          "lead": 92.4,
-          "switch": 87.2,
-          "closer": 85.2,
-          "moveset": [
-            "Fairy Wind",
-            "Chilling Water",
-            "Moonblast"
-          ],
-          "stats": {
-            "product": 4037,
-            "atk": 154,
-            "def": 183.2,
-            "hp": 143
-          },
-          "budget": true
         },
         {
           "name": "Corviknight (Shadow)",
@@ -18633,7 +18634,7 @@
           ],
           "overall": 92.1,
           "lead": 92.1,
-          "switch": 89.5,
+          "switch": 89.7,
           "closer": 86.9,
           "moveset": [
             "Shadow Claw",
@@ -18680,7 +18681,7 @@
             "steel"
           ],
           "overall": 91.8,
-          "lead": 82.9,
+          "lead": 83,
           "switch": 79.9,
           "closer": 86.2,
           "moveset": [
@@ -18754,7 +18755,7 @@
           "overall": 91.6,
           "lead": 85.9,
           "switch": 78.2,
-          "closer": 91.2,
+          "closer": 91,
           "moveset": [
             "Sucker Punch",
             "Fly",
@@ -18778,7 +18779,7 @@
           "overall": 91.5,
           "lead": 91.5,
           "switch": 83.5,
-          "closer": 84.7,
+          "closer": 84.9,
           "moveset": [
             "Metal Sound",
             "Hydro Cannon",
@@ -18800,8 +18801,8 @@
             "dragon"
           ],
           "overall": 91.5,
-          "lead": 88.8,
-          "switch": 82.2,
+          "lead": 88.6,
+          "switch": 82,
           "closer": 90.8,
           "moveset": [
             "Shadow Claw",
@@ -18864,29 +18865,6 @@
           "budget": false
         },
         {
-          "name": "Ampharos",
-          "speciesId": "ampharos",
-          "types": [
-            "electric"
-          ],
-          "overall": 91.1,
-          "lead": 83.7,
-          "switch": 71.6,
-          "closer": 91.1,
-          "moveset": [
-            "Volt Switch",
-            "Brutal Swing",
-            "Trailblaze"
-          ],
-          "stats": {
-            "product": 3814,
-            "atk": 163.7,
-            "def": 137.8,
-            "hp": 169
-          },
-          "budget": true
-        },
-        {
           "name": "Muk (Alolan) (Shadow)",
           "speciesId": "muk_alolan_shadow",
           "types": [
@@ -18917,8 +18895,8 @@
             "grass"
           ],
           "overall": 91.1,
-          "lead": 91.2,
-          "switch": 84.9,
+          "lead": 91,
+          "switch": 84.8,
           "closer": 91.1,
           "moveset": [
             "Scratch",
@@ -18930,6 +18908,29 @@
             "atk": 170.2,
             "def": 127.4,
             "hp": 168
+          },
+          "budget": true
+        },
+        {
+          "name": "Ampharos",
+          "speciesId": "ampharos",
+          "types": [
+            "electric"
+          ],
+          "overall": 91,
+          "lead": 83.8,
+          "switch": 71.6,
+          "closer": 91,
+          "moveset": [
+            "Volt Switch",
+            "Brutal Swing",
+            "Trailblaze"
+          ],
+          "stats": {
+            "product": 3814,
+            "atk": 163.7,
+            "def": 137.8,
+            "hp": 169
           },
           "budget": true
         },
@@ -19036,8 +19037,8 @@
           ],
           "overall": 90.7,
           "lead": 90.8,
-          "switch": 82,
-          "closer": 88.2,
+          "switch": 81.4,
+          "closer": 88,
           "moveset": [
             "Peck",
             "Dive",
@@ -19083,7 +19084,7 @@
             "fairy"
           ],
           "overall": 90.5,
-          "lead": 83.5,
+          "lead": 83.3,
           "switch": 90.5,
           "closer": 90.5,
           "moveset": [
@@ -19106,7 +19107,7 @@
             "ghost"
           ],
           "overall": 90.4,
-          "lead": 91.8,
+          "lead": 92,
           "switch": 82.9,
           "closer": 83.1,
           "moveset": [
@@ -19131,7 +19132,7 @@
           ],
           "overall": 90.4,
           "lead": 91,
-          "switch": 88.6,
+          "switch": 88.8,
           "closer": 89,
           "moveset": [
             "Psywave",
@@ -19147,6 +19148,29 @@
           "budget": true
         },
         {
+          "name": "Melmetal",
+          "speciesId": "melmetal",
+          "types": [
+            "steel"
+          ],
+          "overall": 90.4,
+          "lead": 87.6,
+          "switch": 78.3,
+          "closer": 86.2,
+          "moveset": [
+            "Thunder Shock",
+            "Double Iron Bash",
+            "Dynamic Punch"
+          ],
+          "stats": {
+            "product": 4012,
+            "atk": 155.1,
+            "def": 138.2,
+            "hp": 187
+          },
+          "budget": false
+        },
+        {
           "name": "Walrein (Shadow)",
           "speciesId": "walrein_shadow",
           "types": [
@@ -19154,7 +19178,7 @@
             "water"
           ],
           "overall": 90.4,
-          "lead": 86.2,
+          "lead": 86.4,
           "switch": 87.4,
           "closer": 89.5,
           "moveset": [
@@ -19167,29 +19191,6 @@
             "atk": 145.4,
             "def": 147.7,
             "hp": 200
-          },
-          "budget": false
-        },
-        {
-          "name": "Melmetal",
-          "speciesId": "melmetal",
-          "types": [
-            "steel"
-          ],
-          "overall": 90.3,
-          "lead": 87.6,
-          "switch": 78.5,
-          "closer": 86.2,
-          "moveset": [
-            "Thunder Shock",
-            "Double Iron Bash",
-            "Dynamic Punch"
-          ],
-          "stats": {
-            "product": 4012,
-            "atk": 155.1,
-            "def": 138.2,
-            "hp": 187
           },
           "budget": false
         },
@@ -19224,8 +19225,8 @@
           ],
           "overall": 90.1,
           "lead": 90,
-          "switch": 77.6,
-          "closer": 83.9,
+          "switch": 77.7,
+          "closer": 84.1,
           "moveset": [
             "Astonish",
             "Dynamic Punch",
@@ -19296,7 +19297,7 @@
           ],
           "overall": 90.1,
           "lead": 86.7,
-          "switch": 77.9,
+          "switch": 78,
           "closer": 88.2,
           "moveset": [
             "Powder Snow",
@@ -19310,6 +19311,29 @@
             "hp": 200
           },
           "budget": true
+        },
+        {
+          "name": "Cresselia",
+          "speciesId": "cresselia",
+          "types": [
+            "psychic"
+          ],
+          "overall": 90,
+          "lead": 86.1,
+          "switch": 79.4,
+          "closer": 87,
+          "moveset": [
+            "Psycho Cut",
+            "Grass Knot",
+            "Moonblast"
+          ],
+          "stats": {
+            "product": 5179,
+            "atk": 120.1,
+            "def": 207.2,
+            "hp": 208
+          },
+          "budget": false
         },
         {
           "name": "Dondozo",
@@ -19379,29 +19403,6 @@
             "atk": 154.5,
             "def": 84.3,
             "hp": 309
-          },
-          "budget": false
-        },
-        {
-          "name": "Cresselia",
-          "speciesId": "cresselia",
-          "types": [
-            "psychic"
-          ],
-          "overall": 89.9,
-          "lead": 86.1,
-          "switch": 79.4,
-          "closer": 87,
-          "moveset": [
-            "Psycho Cut",
-            "Grass Knot",
-            "Moonblast"
-          ],
-          "stats": {
-            "product": 5179,
-            "atk": 120.1,
-            "def": 207.2,
-            "hp": 208
           },
           "budget": false
         },
@@ -19483,7 +19484,7 @@
             "flying"
           ],
           "overall": 89.8,
-          "lead": 82.1,
+          "lead": 89.8,
           "switch": 89.8,
           "closer": 85.4,
           "moveset": [
@@ -19553,9 +19554,9 @@
           "types": [
             "fairy"
           ],
-          "overall": 89.1,
+          "overall": 89.2,
           "lead": 85.6,
-          "switch": 89.1,
+          "switch": 89.2,
           "closer": 86,
           "moveset": [
             "Fairy Wind",
@@ -19601,7 +19602,7 @@
             "fairy"
           ],
           "overall": 89,
-          "lead": 87.2,
+          "lead": 87,
           "switch": 78.3,
           "closer": 82.6,
           "moveset": [
@@ -19808,28 +19809,28 @@
           "budget": false
         },
         {
-          "name": "Toucannon",
-          "speciesId": "toucannon",
+          "name": "Articuno",
+          "speciesId": "articuno",
           "types": [
-            "normal",
+            "ice",
             "flying"
           ],
-          "overall": 88.5,
+          "overall": 88.4,
           "lead": 86.1,
-          "switch": 80.3,
-          "closer": 84.2,
+          "switch": 88.4,
+          "closer": 83.9,
           "moveset": [
-            "Peck",
-            "Beak Blast",
-            "Drill Peck"
+            "Powder Snow",
+            "Triple Axel",
+            "Hurricane"
           ],
           "stats": {
-            "product": 3518,
-            "atk": 177.3,
-            "def": 124.7,
-            "hp": 159
+            "product": 4284,
+            "atk": 144.6,
+            "def": 185.1,
+            "hp": 160
           },
-          "budget": true
+          "budget": false
         },
         {
           "name": "Oinkologne (Female)",
@@ -19838,8 +19839,8 @@
             "normal"
           ],
           "overall": 88.4,
-          "lead": 87.5,
-          "switch": 76.2,
+          "lead": 87.3,
+          "switch": 76,
           "closer": 88.4,
           "moveset": [
             "Take Down",
@@ -19851,6 +19852,30 @@
             "atk": 141.8,
             "def": 144.3,
             "hp": 215
+          },
+          "budget": true
+        },
+        {
+          "name": "Toucannon",
+          "speciesId": "toucannon",
+          "types": [
+            "normal",
+            "flying"
+          ],
+          "overall": 88.4,
+          "lead": 85.9,
+          "switch": 80.3,
+          "closer": 84.1,
+          "moveset": [
+            "Peck",
+            "Beak Blast",
+            "Drill Peck"
+          ],
+          "stats": {
+            "product": 3518,
+            "atk": 177.3,
+            "def": 124.7,
+            "hp": 159
           },
           "budget": true
         },
@@ -19877,30 +19902,6 @@
             "hp": 142
           },
           "budget": true
-        },
-        {
-          "name": "Articuno",
-          "speciesId": "articuno",
-          "types": [
-            "ice",
-            "flying"
-          ],
-          "overall": 88.3,
-          "lead": 86.1,
-          "switch": 88.3,
-          "closer": 83.9,
-          "moveset": [
-            "Powder Snow",
-            "Triple Axel",
-            "Hurricane"
-          ],
-          "stats": {
-            "product": 4284,
-            "atk": 144.6,
-            "def": 185.1,
-            "hp": 160
-          },
-          "budget": false
         },
         {
           "name": "Cradily (Shadow)",
@@ -19976,25 +19977,24 @@
           "budget": false
         },
         {
-          "name": "Toucannon (Shadow)",
-          "speciesId": "toucannon_shadow",
+          "name": "Ninetales (Shadow)",
+          "speciesId": "ninetales_shadow",
           "types": [
-            "normal",
-            "flying"
+            "fire"
           ],
           "overall": 88.3,
-          "lead": 86.7,
-          "switch": 80.8,
-          "closer": 85.7,
+          "lead": 83.8,
+          "switch": 78.8,
+          "closer": 84.9,
           "moveset": [
-            "Peck",
-            "Beak Blast",
-            "Drill Peck"
+            "Ember",
+            "Weather Ball Fire",
+            "Energy Ball"
           ],
           "stats": {
-            "product": 3518,
-            "atk": 177.3,
-            "def": 124.7,
+            "product": 4116,
+            "atk": 151.1,
+            "def": 171.2,
             "hp": 159
           },
           "budget": false
@@ -20008,7 +20008,7 @@
           "overall": 88.2,
           "lead": 83,
           "switch": 82.5,
-          "closer": 84.2,
+          "closer": 84.4,
           "moveset": [
             "Bite",
             "Hydro Cannon",
@@ -20021,29 +20021,6 @@
             "hp": 166
           },
           "budget": true
-        },
-        {
-          "name": "Ninetales (Shadow)",
-          "speciesId": "ninetales_shadow",
-          "types": [
-            "fire"
-          ],
-          "overall": 88.2,
-          "lead": 83.8,
-          "switch": 78.9,
-          "closer": 84.7,
-          "moveset": [
-            "Ember",
-            "Weather Ball Fire",
-            "Energy Ball"
-          ],
-          "stats": {
-            "product": 4116,
-            "atk": 151.1,
-            "def": 171.2,
-            "hp": 159
-          },
-          "budget": false
         },
         {
           "name": "Swampert",
@@ -20068,6 +20045,30 @@
             "hp": 177
           },
           "budget": true
+        },
+        {
+          "name": "Toucannon (Shadow)",
+          "speciesId": "toucannon_shadow",
+          "types": [
+            "normal",
+            "flying"
+          ],
+          "overall": 88.2,
+          "lead": 86.5,
+          "switch": 80.5,
+          "closer": 85.5,
+          "moveset": [
+            "Peck",
+            "Beak Blast",
+            "Drill Peck"
+          ],
+          "stats": {
+            "product": 3518,
+            "atk": 177.3,
+            "def": 124.7,
+            "hp": 159
+          },
+          "budget": false
         },
         {
           "name": "Forretress (Shadow)",
@@ -20143,6 +20144,54 @@
           "budget": false
         },
         {
+          "name": "Kingdra",
+          "speciesId": "kingdra",
+          "types": [
+            "water",
+            "dragon"
+          ],
+          "overall": 88,
+          "lead": 86.7,
+          "switch": 88,
+          "closer": 88,
+          "moveset": [
+            "Dragon Breath",
+            "Surf",
+            "Swift"
+          ],
+          "stats": {
+            "product": 3980,
+            "atk": 156.9,
+            "def": 165.6,
+            "hp": 153
+          },
+          "budget": true
+        },
+        {
+          "name": "Kingdra (Shadow)",
+          "speciesId": "kingdra_shadow",
+          "types": [
+            "water",
+            "dragon"
+          ],
+          "overall": 88,
+          "lead": 85.9,
+          "switch": 71.6,
+          "closer": 82.1,
+          "moveset": [
+            "Dragon Breath",
+            "Surf",
+            "Swift"
+          ],
+          "stats": {
+            "product": 3980,
+            "atk": 156.9,
+            "def": 165.6,
+            "hp": 153
+          },
+          "budget": false
+        },
+        {
           "name": "Seaking",
           "speciesId": "seaking",
           "types": [
@@ -20150,7 +20199,7 @@
           ],
           "overall": 88,
           "lead": 84.1,
-          "switch": 86.8,
+          "switch": 86.6,
           "closer": 88,
           "moveset": [
             "Peck",
@@ -20166,6 +20215,29 @@
           "budget": true
         },
         {
+          "name": "Bellibolt",
+          "speciesId": "bellibolt",
+          "types": [
+            "electric"
+          ],
+          "overall": 87.9,
+          "lead": 87.8,
+          "switch": 75,
+          "closer": 87.9,
+          "moveset": [
+            "Sucker Punch",
+            "Parabolic Charge",
+            "Zap Cannon"
+          ],
+          "stats": {
+            "product": 4197,
+            "atk": 148,
+            "def": 141.7,
+            "hp": 200
+          },
+          "budget": true
+        },
+        {
           "name": "Cradily",
           "speciesId": "cradily",
           "types": [
@@ -20173,7 +20245,7 @@
             "grass"
           ],
           "overall": 87.9,
-          "lead": 87,
+          "lead": 86.9,
           "switch": 87.9,
           "closer": 87.9,
           "moveset": [
@@ -20214,87 +20286,16 @@
           "budget": true
         },
         {
-          "name": "Kingdra",
-          "speciesId": "kingdra",
-          "types": [
-            "water",
-            "dragon"
-          ],
-          "overall": 87.9,
-          "lead": 86.7,
-          "switch": 87.9,
-          "closer": 87.9,
-          "moveset": [
-            "Dragon Breath",
-            "Surf",
-            "Swift"
-          ],
-          "stats": {
-            "product": 3980,
-            "atk": 156.9,
-            "def": 165.6,
-            "hp": 153
-          },
-          "budget": true
-        },
-        {
-          "name": "Kingdra (Shadow)",
-          "speciesId": "kingdra_shadow",
-          "types": [
-            "water",
-            "dragon"
-          ],
-          "overall": 87.9,
-          "lead": 85.9,
-          "switch": 71.6,
-          "closer": 82.1,
-          "moveset": [
-            "Dragon Breath",
-            "Surf",
-            "Swift"
-          ],
-          "stats": {
-            "product": 3980,
-            "atk": 156.9,
-            "def": 165.6,
-            "hp": 153
-          },
-          "budget": false
-        },
-        {
-          "name": "Bellibolt",
-          "speciesId": "bellibolt",
-          "types": [
-            "electric"
-          ],
-          "overall": 87.8,
-          "lead": 87.8,
-          "switch": 75,
-          "closer": 87.8,
-          "moveset": [
-            "Sucker Punch",
-            "Parabolic Charge",
-            "Zap Cannon"
-          ],
-          "stats": {
-            "product": 4197,
-            "atk": 148,
-            "def": 141.7,
-            "hp": 200
-          },
-          "budget": true
-        },
-        {
           "name": "Palossand",
           "speciesId": "palossand",
           "types": [
             "ghost",
             "ground"
           ],
-          "overall": 87.8,
+          "overall": 87.9,
           "lead": 89.6,
           "switch": 74.6,
-          "closer": 87.8,
+          "closer": 87.9,
           "moveset": [
             "Astonish",
             "Chilling Water",
@@ -20315,7 +20316,7 @@
             "ground",
             "steel"
           ],
-          "overall": 87.8,
+          "overall": 87.9,
           "lead": 87.2,
           "switch": 72,
           "closer": 86.7,
@@ -20357,6 +20358,55 @@
           "budget": true
         },
         {
+          "name": "Coalossal",
+          "speciesId": "coalossal",
+          "types": [
+            "rock",
+            "fire"
+          ],
+          "overall": 87.6,
+          "lead": 84.8,
+          "switch": 87.6,
+          "closer": 87.6,
+          "moveset": [
+            "Fire Spin",
+            "Rock Slide",
+            "Flame Charge"
+          ],
+          "stats": {
+            "product": 4886,
+            "atk": 127.3,
+            "def": 178.4,
+            "hp": 215
+          },
+          "budget": true
+        },
+        {
+          "name": "Slowbro (Mega)",
+          "speciesId": "slowbro_mega",
+          "types": [
+            "water",
+            "psychic"
+          ],
+          "overall": 87.6,
+          "lead": 86.9,
+          "switch": 75.6,
+          "closer": 87.6,
+          "moveset": [
+            "Confusion",
+            "Drain Punch",
+            "Ice Beam",
+            "Chilling Water Plus"
+          ],
+          "stats": {
+            "product": 4124,
+            "atk": 150.7,
+            "def": 181.1,
+            "hp": 151
+          },
+          "budget": false
+        },
+        {
           "name": "Bombirdier",
           "speciesId": "bombirdier",
           "types": [
@@ -20377,30 +20427,6 @@
             "atk": 164.6,
             "def": 150.8,
             "hp": 152
-          },
-          "budget": true
-        },
-        {
-          "name": "Coalossal",
-          "speciesId": "coalossal",
-          "types": [
-            "rock",
-            "fire"
-          ],
-          "overall": 87.5,
-          "lead": 84.8,
-          "switch": 87.5,
-          "closer": 87.5,
-          "moveset": [
-            "Fire Spin",
-            "Rock Slide",
-            "Flame Charge"
-          ],
-          "stats": {
-            "product": 4886,
-            "atk": 127.3,
-            "def": 178.4,
-            "hp": 215
           },
           "budget": true
         },
@@ -20452,6 +20478,29 @@
           "budget": true
         },
         {
+          "name": "Milotic (Shadow)",
+          "speciesId": "milotic_shadow",
+          "types": [
+            "water"
+          ],
+          "overall": 87.4,
+          "lead": 87,
+          "switch": 71.4,
+          "closer": 87.4,
+          "moveset": [
+            "Waterfall",
+            "Aqua Tail",
+            "Wrap"
+          ],
+          "stats": {
+            "product": 4285,
+            "atk": 145.1,
+            "def": 172.6,
+            "hp": 171
+          },
+          "budget": false
+        },
+        {
           "name": "Malamar",
           "speciesId": "malamar",
           "types": [
@@ -20460,7 +20509,7 @@
           ],
           "overall": 87.3,
           "lead": 83.8,
-          "switch": 72.8,
+          "switch": 73,
           "closer": 83.9,
           "moveset": [
             "Psywave",
@@ -20474,29 +20523,6 @@
             "hp": 180
           },
           "budget": true
-        },
-        {
-          "name": "Milotic (Shadow)",
-          "speciesId": "milotic_shadow",
-          "types": [
-            "water"
-          ],
-          "overall": 87.3,
-          "lead": 87,
-          "switch": 71.4,
-          "closer": 87.3,
-          "moveset": [
-            "Waterfall",
-            "Aqua Tail",
-            "Wrap"
-          ],
-          "stats": {
-            "product": 4285,
-            "atk": 145.1,
-            "def": 172.6,
-            "hp": 171
-          },
-          "budget": false
         },
         {
           "name": "Golisopod (Shadow)",
@@ -20554,7 +20580,7 @@
             "flying"
           ],
           "overall": 87.1,
-          "lead": 85.6,
+          "lead": 85.4,
           "switch": 87.1,
           "closer": 87.1,
           "moveset": [
@@ -20603,7 +20629,7 @@
           "overall": 87.1,
           "lead": 84,
           "switch": 76.6,
-          "closer": 82.7,
+          "closer": 82.6,
           "moveset": [
             "Sand Attack",
             "Weather Ball Rock",
@@ -20624,10 +20650,10 @@
             "dragon",
             "ice"
           ],
-          "overall": 86.9,
-          "lead": 85.9,
+          "overall": 87,
+          "lead": 86.1,
           "switch": 72.3,
-          "closer": 86.9,
+          "closer": 87,
           "moveset": [
             "Dragon Breath",
             "Glaciate",
@@ -20648,9 +20674,9 @@
             "normal",
             "fairy"
           ],
-          "overall": 86.8,
-          "lead": 82.1,
-          "switch": 86.8,
+          "overall": 86.9,
+          "lead": 82.2,
+          "switch": 86.9,
           "closer": 83.1,
           "moveset": [
             "Charge Beam",
@@ -20672,10 +20698,10 @@
             "fighting",
             "ghost"
           ],
-          "overall": 86.6,
+          "overall": 86.7,
           "lead": 83.2,
           "switch": 74,
-          "closer": 86.6,
+          "closer": 86.7,
           "moveset": [
             "Low Kick",
             "Rage Fist",
@@ -20713,6 +20739,53 @@
           "budget": true
         },
         {
+          "name": "Altaria (Mega)",
+          "speciesId": "altaria_mega",
+          "types": [
+            "dragon",
+            "fairy"
+          ],
+          "overall": 86.4,
+          "lead": 86.4,
+          "switch": 86.4,
+          "closer": 88,
+          "moveset": [
+            "Dragon Breath",
+            "Moonblast",
+            "Flamethrower"
+          ],
+          "stats": {
+            "product": 3826,
+            "atk": 163.3,
+            "def": 166.1,
+            "hp": 141
+          },
+          "budget": false
+        },
+        {
+          "name": "Cofagrigus",
+          "speciesId": "cofagrigus",
+          "types": [
+            "ghost"
+          ],
+          "overall": 86.4,
+          "lead": 83.3,
+          "switch": 73.7,
+          "closer": 83.9,
+          "moveset": [
+            "Shadow Claw",
+            "Shadow Ball",
+            "Energy Ball"
+          ],
+          "stats": {
+            "product": 4251,
+            "atk": 146.6,
+            "def": 208.6,
+            "hp": 139
+          },
+          "budget": true
+        },
+        {
           "name": "Cofagrigus (Shadow)",
           "speciesId": "cofagrigus_shadow",
           "types": [
@@ -20721,7 +20794,7 @@
           "overall": 86.4,
           "lead": 86.4,
           "switch": 73.3,
-          "closer": 86.2,
+          "closer": 86.4,
           "moveset": [
             "Shadow Claw",
             "Shadow Ball",
@@ -20744,7 +20817,7 @@
           ],
           "overall": 86.4,
           "lead": 83,
-          "switch": 79.9,
+          "switch": 79.6,
           "closer": 86.4,
           "moveset": [
             "Dragon Breath",
@@ -20769,7 +20842,7 @@
           "overall": 86.4,
           "lead": 86.4,
           "switch": 86.4,
-          "closer": 84.7,
+          "closer": 84.6,
           "moveset": [
             "Powder Snow",
             "Icicle Spear",
@@ -20782,53 +20855,6 @@
             "hp": 196
           },
           "budget": false
-        },
-        {
-          "name": "Altaria (Mega)",
-          "speciesId": "altaria_mega",
-          "types": [
-            "dragon",
-            "fairy"
-          ],
-          "overall": 86.3,
-          "lead": 86.3,
-          "switch": 86.3,
-          "closer": 88,
-          "moveset": [
-            "Dragon Breath",
-            "Moonblast",
-            "Flamethrower"
-          ],
-          "stats": {
-            "product": 3826,
-            "atk": 163.3,
-            "def": 166.1,
-            "hp": 141
-          },
-          "budget": false
-        },
-        {
-          "name": "Cofagrigus",
-          "speciesId": "cofagrigus",
-          "types": [
-            "ghost"
-          ],
-          "overall": 86.3,
-          "lead": 83.2,
-          "switch": 73.7,
-          "closer": 83.9,
-          "moveset": [
-            "Shadow Claw",
-            "Shadow Ball",
-            "Energy Ball"
-          ],
-          "stats": {
-            "product": 4251,
-            "atk": 146.6,
-            "def": 208.6,
-            "hp": 139
-          },
-          "budget": true
         },
         {
           "name": "Doublade",
@@ -20878,6 +20904,30 @@
           "budget": true
         },
         {
+          "name": "Centiskorch",
+          "speciesId": "centiskorch",
+          "types": [
+            "fire",
+            "bug"
+          ],
+          "overall": 86.2,
+          "lead": 84,
+          "switch": 77.9,
+          "closer": 82.2,
+          "moveset": [
+            "Ember",
+            "Heat Wave",
+            "Lunge"
+          ],
+          "stats": {
+            "product": 3751,
+            "atk": 166.6,
+            "def": 127.1,
+            "hp": 177
+          },
+          "budget": true
+        },
+        {
           "name": "Orthworm",
           "speciesId": "orthworm",
           "types": [
@@ -20901,53 +20951,6 @@
           "budget": true
         },
         {
-          "name": "Slurpuff",
-          "speciesId": "slurpuff",
-          "types": [
-            "fairy"
-          ],
-          "overall": 86.2,
-          "lead": 86.2,
-          "switch": 72,
-          "closer": 86.2,
-          "moveset": [
-            "Fairy Wind",
-            "Draining Kiss",
-            "Energy Ball"
-          ],
-          "stats": {
-            "product": 4002,
-            "atk": 153.7,
-            "def": 149.5,
-            "hp": 174
-          },
-          "budget": true
-        },
-        {
-          "name": "Centiskorch",
-          "speciesId": "centiskorch",
-          "types": [
-            "fire",
-            "bug"
-          ],
-          "overall": 86.1,
-          "lead": 83.8,
-          "switch": 77.9,
-          "closer": 82.2,
-          "moveset": [
-            "Ember",
-            "Heat Wave",
-            "Lunge"
-          ],
-          "stats": {
-            "product": 3751,
-            "atk": 166.6,
-            "def": 127.1,
-            "hp": 177
-          },
-          "budget": true
-        },
-        {
           "name": "Gyarados (Shadow)",
           "speciesId": "gyarados_shadow",
           "types": [
@@ -20956,7 +20959,7 @@
           ],
           "overall": 86.1,
           "lead": 82.4,
-          "switch": 82,
+          "switch": 81.5,
           "closer": 86.1,
           "moveset": [
             "Dragon Breath",
@@ -20996,6 +20999,29 @@
           "budget": true
         },
         {
+          "name": "Slurpuff",
+          "speciesId": "slurpuff",
+          "types": [
+            "fairy"
+          ],
+          "overall": 86.1,
+          "lead": 86.1,
+          "switch": 72,
+          "closer": 86.1,
+          "moveset": [
+            "Fairy Wind",
+            "Draining Kiss",
+            "Energy Ball"
+          ],
+          "stats": {
+            "product": 4002,
+            "atk": 153.7,
+            "def": 149.5,
+            "hp": 174
+          },
+          "budget": true
+        },
+        {
           "name": "Kommo-o",
           "speciesId": "kommo_o",
           "types": [
@@ -21003,9 +21029,9 @@
             "fighting"
           ],
           "overall": 86,
-          "lead": 83.3,
+          "lead": 83.2,
           "switch": 86,
-          "closer": 83.7,
+          "closer": 83.9,
           "moveset": [
             "Dragon Tail",
             "Clanging Scales",
@@ -21016,6 +21042,29 @@
             "atk": 159.7,
             "def": 178.1,
             "hp": 137
+          },
+          "budget": true
+        },
+        {
+          "name": "Miltank",
+          "speciesId": "miltank",
+          "types": [
+            "normal"
+          ],
+          "overall": 86,
+          "lead": 84,
+          "switch": 73.9,
+          "closer": 86,
+          "moveset": [
+            "Rollout",
+            "Body Slam",
+            "High Horsepower"
+          ],
+          "stats": {
+            "product": 4571,
+            "atk": 136.1,
+            "def": 173.1,
+            "hp": 194
           },
           "budget": true
         },
@@ -21066,29 +21115,6 @@
           "budget": false
         },
         {
-          "name": "Miltank",
-          "speciesId": "miltank",
-          "types": [
-            "normal"
-          ],
-          "overall": 85.9,
-          "lead": 84,
-          "switch": 73.9,
-          "closer": 85.9,
-          "moveset": [
-            "Rollout",
-            "Body Slam",
-            "High Horsepower"
-          ],
-          "stats": {
-            "product": 4571,
-            "atk": 136.1,
-            "def": 173.1,
-            "hp": 194
-          },
-          "budget": true
-        },
-        {
           "name": "Umbreon",
           "speciesId": "umbreon",
           "types": [
@@ -21136,38 +21162,14 @@
           "budget": true
         },
         {
-          "name": "Zapdos",
-          "speciesId": "zapdos",
-          "types": [
-            "electric",
-            "flying"
-          ],
-          "overall": 85.8,
-          "lead": 85.8,
-          "switch": 76.2,
-          "closer": 83.6,
-          "moveset": [
-            "Thunder Shock",
-            "Drill Peck",
-            "Heat Wave"
-          ],
-          "stats": {
-            "product": 3522,
-            "atk": 176,
-            "def": 134.2,
-            "hp": 149
-          },
-          "budget": false
-        },
-        {
           "name": "Drapion",
           "speciesId": "drapion",
           "types": [
             "poison",
             "dark"
           ],
-          "overall": 85.7,
-          "lead": 85.7,
+          "overall": 85.8,
+          "lead": 85.8,
           "switch": 82.3,
           "closer": 81.6,
           "moveset": [
@@ -21182,6 +21184,30 @@
             "hp": 153
           },
           "budget": true
+        },
+        {
+          "name": "Zapdos",
+          "speciesId": "zapdos",
+          "types": [
+            "electric",
+            "flying"
+          ],
+          "overall": 85.8,
+          "lead": 85.8,
+          "switch": 76.3,
+          "closer": 83.6,
+          "moveset": [
+            "Thunder Shock",
+            "Drill Peck",
+            "Heat Wave"
+          ],
+          "stats": {
+            "product": 3522,
+            "atk": 176,
+            "def": 134.2,
+            "hp": 149
+          },
+          "budget": false
         },
         {
           "name": "Starmie",
@@ -21208,39 +21234,16 @@
           "budget": true
         },
         {
-          "name": "Hippowdon (Shadow)",
-          "speciesId": "hippowdon_shadow",
-          "types": [
-            "ground"
-          ],
-          "overall": 85.6,
-          "lead": 85.6,
-          "switch": 77.7,
-          "closer": 81.7,
-          "moveset": [
-            "Sand Attack",
-            "Weather Ball Rock",
-            "Earth Power"
-          ],
-          "stats": {
-            "product": 4160,
-            "atk": 149.9,
-            "def": 150.7,
-            "hp": 184
-          },
-          "budget": false
-        },
-        {
           "name": "Aurorus",
           "speciesId": "aurorus",
           "types": [
             "rock",
             "ice"
           ],
-          "overall": 85.5,
+          "overall": 85.6,
           "lead": 83.2,
-          "switch": 85.5,
-          "closer": 85.5,
+          "switch": 85.6,
+          "closer": 85.6,
           "moveset": [
             "Powder Snow",
             "Weather Ball Ice",
@@ -21268,7 +21271,7 @@
             "water"
           ],
           "overall": 99.5,
-          "lead": 97.9,
+          "lead": 98,
           "switch": 69.9,
           "closer": 100,
           "moveset": [
@@ -21292,9 +21295,9 @@
             "dragon"
           ],
           "overall": 94.9,
-          "lead": 80,
+          "lead": 80.1,
           "switch": 69.1,
-          "closer": 71.2,
+          "closer": 71.4,
           "moveset": [
             "Dragon Breath",
             "Aqua Tail",
@@ -21316,7 +21319,7 @@
             "dark"
           ],
           "overall": 93.9,
-          "lead": 93.8,
+          "lead": 93.9,
           "switch": 96.5,
           "closer": 83.6,
           "moveset": [
@@ -21364,9 +21367,9 @@
             "steel"
           ],
           "overall": 93,
-          "lead": 66.3,
+          "lead": 66.4,
           "switch": 93,
-          "closer": 73.6,
+          "closer": 73.7,
           "moveset": [
             "Metal Claw",
             "Close Combat",
@@ -21387,7 +21390,7 @@
             "dragon",
             "flying"
           ],
-          "overall": 92.4,
+          "overall": 92.5,
           "lead": 96,
           "switch": 88.4,
           "closer": 86.1,
@@ -21412,10 +21415,10 @@
             "dragon",
             "flying"
           ],
-          "overall": 92.3,
-          "lead": 95.8,
-          "switch": 85.7,
-          "closer": 88,
+          "overall": 92.4,
+          "lead": 96,
+          "switch": 85.6,
+          "closer": 87.9,
           "moveset": [
             "Dragon Tail",
             "Breaking Swipe",
@@ -21437,7 +21440,7 @@
             "ground"
           ],
           "overall": 92.1,
-          "lead": 86,
+          "lead": 86.1,
           "switch": 53.7,
           "closer": 97.9,
           "moveset": [
@@ -21461,7 +21464,7 @@
             "dragon"
           ],
           "overall": 91.6,
-          "lead": 81.1,
+          "lead": 81.3,
           "switch": 74.2,
           "closer": 76.9,
           "moveset": [
@@ -21483,10 +21486,10 @@
           "types": [
             "psychic"
           ],
-          "overall": 90.7,
-          "lead": 91.1,
+          "overall": 90.8,
+          "lead": 91.4,
           "switch": 89.7,
-          "closer": 89.3,
+          "closer": 89.4,
           "moveset": [
             "Psycho Cut",
             "Psystrike",
@@ -21511,7 +21514,7 @@
               "water"
             ],
             "overall": 99.5,
-            "lead": 97.9,
+            "lead": 98,
             "switch": 69.9,
             "closer": 100,
             "moveset": [
@@ -21535,9 +21538,9 @@
               "dragon"
             ],
             "overall": 94.9,
-            "lead": 80,
+            "lead": 80.1,
             "switch": 69.1,
-            "closer": 71.2,
+            "closer": 71.4,
             "moveset": [
               "Dragon Breath",
               "Aqua Tail",
@@ -21559,9 +21562,9 @@
               "steel"
             ],
             "overall": 93,
-            "lead": 66.3,
+            "lead": 66.4,
             "switch": 93,
-            "closer": 73.6,
+            "closer": 73.7,
             "moveset": [
               "Metal Claw",
               "Close Combat",
@@ -21612,9 +21615,9 @@
               "steel"
             ],
             "overall": 93,
-            "lead": 66.3,
+            "lead": 66.4,
             "switch": 93,
-            "closer": 73.6,
+            "closer": 73.7,
             "moveset": [
               "Metal Claw",
               "Close Combat",
@@ -21636,7 +21639,7 @@
               "dragon"
             ],
             "overall": 91.6,
-            "lead": 81.1,
+            "lead": 81.3,
             "switch": 74.2,
             "closer": 76.9,
             "moveset": [
@@ -21664,7 +21667,7 @@
               "dragon",
               "flying"
             ],
-            "overall": 92.4,
+            "overall": 92.5,
             "lead": 96,
             "switch": 88.4,
             "closer": 86.1,
@@ -21689,7 +21692,7 @@
               "water"
             ],
             "overall": 89.2,
-            "lead": 66.6,
+            "lead": 66.7,
             "switch": 89.2,
             "closer": 67.1,
             "moveset": [
@@ -21713,7 +21716,7 @@
               "dragon"
             ],
             "overall": 91.6,
-            "lead": 81.1,
+            "lead": 81.3,
             "switch": 74.2,
             "closer": 76.9,
             "moveset": [
@@ -21766,9 +21769,9 @@
               "steel"
             ],
             "overall": 93,
-            "lead": 66.3,
+            "lead": 66.4,
             "switch": 93,
-            "closer": 73.6,
+            "closer": 73.7,
             "moveset": [
               "Metal Claw",
               "Close Combat",
@@ -21790,7 +21793,7 @@
               "dragon"
             ],
             "overall": 91.6,
-            "lead": 81.1,
+            "lead": 81.3,
             "switch": 74.2,
             "closer": 76.9,
             "moveset": [
@@ -21819,7 +21822,7 @@
               "dragon"
             ],
             "overall": 91.6,
-            "lead": 81.1,
+            "lead": 81.3,
             "switch": 74.2,
             "closer": 76.9,
             "moveset": [
@@ -21867,9 +21870,9 @@
               "steel"
             ],
             "overall": 93,
-            "lead": 66.3,
+            "lead": 66.4,
             "switch": 93,
-            "closer": 73.6,
+            "closer": 73.7,
             "moveset": [
               "Metal Claw",
               "Close Combat",
@@ -21894,8 +21897,8 @@
             "types": [
               "fairy"
             ],
-            "overall": 73.1,
-            "lead": 76.5,
+            "overall": 73.2,
+            "lead": 76.6,
             "switch": 58.7,
             "closer": 62.6,
             "moveset": [
@@ -21919,7 +21922,7 @@
               "fairy"
             ],
             "overall": 80.3,
-            "lead": 65,
+            "lead": 65.1,
             "switch": 80.3,
             "closer": 62.7,
             "moveset": [
@@ -21943,7 +21946,7 @@
               "steel"
             ],
             "overall": 74,
-            "lead": 72,
+            "lead": 72.1,
             "switch": 66.1,
             "closer": 62.4,
             "moveset": [
@@ -21972,7 +21975,7 @@
             "water"
           ],
           "overall": 99.5,
-          "lead": 97.9,
+          "lead": 98,
           "switch": 69.9,
           "closer": 100,
           "moveset": [
@@ -21996,9 +21999,9 @@
             "dragon"
           ],
           "overall": 94.9,
-          "lead": 80,
+          "lead": 80.1,
           "switch": 69.1,
-          "closer": 71.2,
+          "closer": 71.4,
           "moveset": [
             "Dragon Breath",
             "Aqua Tail",
@@ -22020,7 +22023,7 @@
             "dark"
           ],
           "overall": 93.9,
-          "lead": 93.8,
+          "lead": 93.9,
           "switch": 96.5,
           "closer": 83.6,
           "moveset": [
@@ -22068,9 +22071,9 @@
             "steel"
           ],
           "overall": 93,
-          "lead": 66.3,
+          "lead": 66.4,
           "switch": 93,
-          "closer": 73.6,
+          "closer": 73.7,
           "moveset": [
             "Metal Claw",
             "Close Combat",
@@ -22091,7 +22094,7 @@
             "dragon",
             "flying"
           ],
-          "overall": 92.4,
+          "overall": 92.5,
           "lead": 96,
           "switch": 88.4,
           "closer": 86.1,
@@ -22116,10 +22119,10 @@
             "dragon",
             "flying"
           ],
-          "overall": 92.3,
-          "lead": 95.8,
-          "switch": 85.7,
-          "closer": 88,
+          "overall": 92.4,
+          "lead": 96,
+          "switch": 85.6,
+          "closer": 87.9,
           "moveset": [
             "Dragon Tail",
             "Breaking Swipe",
@@ -22141,7 +22144,7 @@
             "ground"
           ],
           "overall": 92.1,
-          "lead": 86,
+          "lead": 86.1,
           "switch": 53.7,
           "closer": 97.9,
           "moveset": [
@@ -22165,7 +22168,7 @@
             "dragon"
           ],
           "overall": 91.6,
-          "lead": 81.1,
+          "lead": 81.3,
           "switch": 74.2,
           "closer": 76.9,
           "moveset": [
@@ -22187,10 +22190,10 @@
           "types": [
             "psychic"
           ],
-          "overall": 90.7,
-          "lead": 91.1,
+          "overall": 90.8,
+          "lead": 91.4,
           "switch": 89.7,
-          "closer": 89.3,
+          "closer": 89.4,
           "moveset": [
             "Psycho Cut",
             "Psystrike",
@@ -22213,7 +22216,7 @@
             "ice"
           ],
           "overall": 90.1,
-          "lead": 73.3,
+          "lead": 73.4,
           "switch": 79.4,
           "closer": 64.9,
           "moveset": [
@@ -22230,40 +22233,16 @@
           "budget": false
         },
         {
-          "name": "Tyranitar (Mega)",
-          "speciesId": "tyranitar_mega",
-          "types": [
-            "rock",
-            "dark"
-          ],
-          "overall": 89.6,
-          "lead": 88,
-          "switch": 90.5,
-          "closer": 81.4,
-          "moveset": [
-            "Dragon Breath",
-            "Brutal Swing",
-            "Stone Edge"
-          ],
-          "stats": {
-            "product": 13381,
-            "atk": 272.2,
-            "def": 244.5,
-            "hp": 201
-          },
-          "budget": false
-        },
-        {
           "name": "Metagross (Mega)",
           "speciesId": "metagross_mega",
           "types": [
             "steel",
             "psychic"
           ],
-          "overall": 89.5,
-          "lead": 88.4,
-          "switch": 91.9,
-          "closer": 81.9,
+          "overall": 89.7,
+          "lead": 88.7,
+          "switch": 92.1,
+          "closer": 82.1,
           "moveset": [
             "Shadow Claw",
             "Meteor Mash",
@@ -22278,25 +22257,26 @@
           "budget": false
         },
         {
-          "name": "Kyogre",
-          "speciesId": "kyogre",
+          "name": "Tyranitar (Mega)",
+          "speciesId": "tyranitar_mega",
           "types": [
-            "water"
+            "rock",
+            "dark"
           ],
-          "overall": 89.2,
-          "lead": 66.6,
-          "switch": 89.2,
-          "closer": 67.1,
+          "overall": 89.6,
+          "lead": 88.3,
+          "switch": 90.5,
+          "closer": 81.6,
           "moveset": [
-            "Waterfall",
-            "Avalanche",
-            "Origin Pulse"
+            "Dragon Breath",
+            "Brutal Swing",
+            "Stone Edge"
           ],
           "stats": {
-            "product": 8998,
-            "atk": 239.4,
-            "def": 204.1,
-            "hp": 184
+            "product": 13381,
+            "atk": 272.2,
+            "def": 244.5,
+            "hp": 201
           },
           "budget": false
         },
@@ -22307,8 +22287,8 @@
             "psychic",
             "fighting"
           ],
-          "overall": 89.2,
-          "lead": 88.2,
+          "overall": 89.3,
+          "lead": 88.5,
           "switch": 78.3,
           "closer": 90.2,
           "moveset": [
@@ -22326,6 +22306,29 @@
           "budget": false
         },
         {
+          "name": "Kyogre",
+          "speciesId": "kyogre",
+          "types": [
+            "water"
+          ],
+          "overall": 89.2,
+          "lead": 66.7,
+          "switch": 89.2,
+          "closer": 67.1,
+          "moveset": [
+            "Waterfall",
+            "Avalanche",
+            "Origin Pulse"
+          ],
+          "stats": {
+            "product": 8998,
+            "atk": 239.4,
+            "def": 204.1,
+            "hp": 184
+          },
+          "budget": false
+        },
+        {
           "name": "Kyurem (Black)",
           "speciesId": "kyurem_black",
           "types": [
@@ -22333,7 +22336,7 @@
             "ice"
           ],
           "overall": 88.9,
-          "lead": 65,
+          "lead": 65.1,
           "switch": 59.8,
           "closer": 65.7,
           "moveset": [
@@ -22356,9 +22359,9 @@
             "psychic",
             "flying"
           ],
-          "overall": 87.8,
+          "overall": 87.7,
           "lead": 76.1,
-          "switch": 57.9,
+          "switch": 57.8,
           "closer": 75.1,
           "moveset": [
             "Dragon Tail",
@@ -22380,9 +22383,9 @@
             "psychic",
             "ghost"
           ],
-          "overall": 86.9,
-          "lead": 68.8,
-          "switch": 86.9,
+          "overall": 87,
+          "lead": 69.1,
+          "switch": 87,
           "closer": 65.6,
           "moveset": [
             "Shadow Claw",
@@ -22405,7 +22408,7 @@
             "psychic"
           ],
           "overall": 86.8,
-          "lead": 87.6,
+          "lead": 87.7,
           "switch": 84.9,
           "closer": 81.6,
           "moveset": [
@@ -22428,10 +22431,10 @@
             "dragon",
             "psychic"
           ],
-          "overall": 86,
-          "lead": 89.8,
-          "switch": 97.4,
-          "closer": 71.7,
+          "overall": 85.9,
+          "lead": 89.9,
+          "switch": 97.1,
+          "closer": 71.5,
           "moveset": [
             "Dragon Breath",
             "Aura Sphere",
@@ -22453,8 +22456,8 @@
             "flying"
           ],
           "overall": 85.4,
-          "lead": 64.1,
-          "switch": 48.6,
+          "lead": 64,
+          "switch": 48.4,
           "closer": 75.9,
           "moveset": [
             "Dragon Tail",
@@ -22477,7 +22480,7 @@
             "fighting"
           ],
           "overall": 85.3,
-          "lead": 80.9,
+          "lead": 81,
           "switch": 60.5,
           "closer": 76.4,
           "moveset": [
@@ -22502,7 +22505,7 @@
             "fighting"
           ],
           "overall": 84.4,
-          "lead": 88.8,
+          "lead": 89,
           "switch": 82.7,
           "closer": 71.5,
           "moveset": [
@@ -22525,8 +22528,8 @@
             "water",
             "ground"
           ],
-          "overall": 84.1,
-          "lead": 82.6,
+          "overall": 84.2,
+          "lead": 82.8,
           "switch": 64.6,
           "closer": 82.7,
           "moveset": [
@@ -22550,7 +22553,7 @@
             "flying"
           ],
           "overall": 83.8,
-          "lead": 83.8,
+          "lead": 83.9,
           "switch": 81.2,
           "closer": 73.1,
           "moveset": [
@@ -22598,7 +22601,7 @@
             "psychic"
           ],
           "overall": 82,
-          "lead": 80.7,
+          "lead": 80.9,
           "switch": 70.6,
           "closer": 70.9,
           "moveset": [
@@ -22621,8 +22624,8 @@
           "types": [
             "steel"
           ],
-          "overall": 81.4,
-          "lead": 80.4,
+          "overall": 81.5,
+          "lead": 80.6,
           "switch": 76.3,
           "closer": 70,
           "moveset": [
@@ -22646,7 +22649,7 @@
             "flying"
           ],
           "overall": 81.1,
-          "lead": 78.7,
+          "lead": 78.8,
           "switch": 61.1,
           "closer": 72.3,
           "moveset": [
@@ -22670,10 +22673,10 @@
             "water",
             "psychic"
           ],
-          "overall": 80.4,
-          "lead": 82.6,
-          "switch": 74.2,
-          "closer": 66.4,
+          "overall": 80.5,
+          "lead": 82.8,
+          "switch": 74.4,
+          "closer": 66.5,
           "moveset": [
             "Confusion",
             "Drain Punch",
@@ -22696,8 +22699,8 @@
             "flying"
           ],
           "overall": 80.3,
-          "lead": 83.6,
-          "switch": 76.7,
+          "lead": 83.7,
+          "switch": 76.9,
           "closer": 70.4,
           "moveset": [
             "Dragon Breath",
@@ -22720,7 +22723,7 @@
             "fairy"
           ],
           "overall": 80.3,
-          "lead": 65,
+          "lead": 65.1,
           "switch": 80.3,
           "closer": 62.7,
           "moveset": [
@@ -22744,7 +22747,7 @@
             "steel"
           ],
           "overall": 80.2,
-          "lead": 67.7,
+          "lead": 68,
           "switch": 51.8,
           "closer": 80.2,
           "moveset": [
@@ -22768,7 +22771,7 @@
             "dragon"
           ],
           "overall": 79.7,
-          "lead": 83.4,
+          "lead": 83.6,
           "switch": 83.2,
           "closer": 60.2,
           "moveset": [
@@ -22792,7 +22795,7 @@
             "steel"
           ],
           "overall": 79.2,
-          "lead": 78.7,
+          "lead": 78.8,
           "switch": 54.3,
           "closer": 62.4,
           "moveset": [
@@ -22816,8 +22819,8 @@
             "fighting"
           ],
           "overall": 78.6,
-          "lead": 77.3,
-          "switch": 59.3,
+          "lead": 77.4,
+          "switch": 59.5,
           "closer": 62.6,
           "moveset": [
             "Low Kick",
@@ -22839,8 +22842,8 @@
             "psychic",
             "fairy"
           ],
-          "overall": 78,
-          "lead": 76.9,
+          "overall": 78.1,
+          "lead": 77.1,
           "switch": 62.5,
           "closer": 60.1,
           "moveset": [
@@ -22863,8 +22866,8 @@
             "water",
             "fighting"
           ],
-          "overall": 77.3,
-          "lead": 76.3,
+          "overall": 77.4,
+          "lead": 76.6,
           "switch": 54.5,
           "closer": 65.7,
           "moveset": [
@@ -22887,8 +22890,8 @@
             "dragon",
             "fire"
           ],
-          "overall": 76.5,
-          "lead": 69.8,
+          "overall": 76.6,
+          "lead": 69.9,
           "switch": 77.2,
           "closer": 66.2,
           "moveset": [
@@ -22911,9 +22914,9 @@
             "steel",
             "dragon"
           ],
-          "overall": 76.4,
-          "lead": 74.4,
-          "switch": 69.3,
+          "overall": 76.5,
+          "lead": 74.5,
+          "switch": 69.5,
           "closer": 71.4,
           "moveset": [
             "Dragon Breath",
@@ -22936,8 +22939,8 @@
             "normal"
           ],
           "overall": 76.1,
-          "lead": 78.4,
-          "switch": 68.8,
+          "lead": 78.5,
+          "switch": 68.7,
           "closer": 71.8,
           "moveset": [
             "Scratch",
@@ -22983,8 +22986,8 @@
             "fairy"
           ],
           "overall": 75.8,
-          "lead": 75.5,
-          "switch": 51.1,
+          "lead": 75.6,
+          "switch": 51.3,
           "closer": 71.2,
           "moveset": [
             "Geomancy",
@@ -23007,9 +23010,9 @@
             "flying"
           ],
           "overall": 75.7,
-          "lead": 77.1,
+          "lead": 77.2,
           "switch": 74.8,
-          "closer": 60.9,
+          "closer": 61,
           "moveset": [
             "Dragon Breath",
             "Rock Slide",
@@ -23024,40 +23027,16 @@
           "budget": false
         },
         {
-          "name": "Zekrom (Shadow)",
-          "speciesId": "zekrom_shadow",
-          "types": [
-            "dragon",
-            "electric"
-          ],
-          "overall": 75.5,
-          "lead": 68.8,
-          "switch": 56.3,
-          "closer": 70.9,
-          "moveset": [
-            "Dragon Breath",
-            "Outrage",
-            "Fusion Bolt"
-          ],
-          "stats": {
-            "product": 8515,
-            "atk": 243.6,
-            "def": 189.9,
-            "hp": 184
-          },
-          "budget": false
-        },
-        {
           "name": "Gengar (Mega)",
           "speciesId": "gengar_mega",
           "types": [
             "ghost",
             "poison"
           ],
-          "overall": 75.4,
-          "lead": 81.7,
+          "overall": 75.5,
+          "lead": 81.8,
           "switch": 64.7,
-          "closer": 58.5,
+          "closer": 58.7,
           "moveset": [
             "Shadow Claw",
             "Shadow Punch",
@@ -23072,26 +23051,26 @@
           "budget": false
         },
         {
-          "name": "Zygarde (Complete Forme)",
-          "speciesId": "zygarde_complete",
+          "name": "Zekrom (Shadow)",
+          "speciesId": "zekrom_shadow",
           "types": [
             "dragon",
-            "ground"
+            "electric"
           ],
-          "overall": 75.3,
-          "lead": 73,
-          "switch": 55.9,
-          "closer": 63.8,
+          "overall": 75.5,
+          "lead": 68.9,
+          "switch": 56.3,
+          "closer": 70.8,
           "moveset": [
-            "Dragon Tail",
-            "Crunch",
-            "Bulldoze"
+            "Dragon Breath",
+            "Outrage",
+            "Fusion Bolt"
           ],
           "stats": {
-            "product": 10575,
-            "atk": 167.2,
-            "def": 186.5,
-            "hp": 339
+            "product": 8515,
+            "atk": 243.6,
+            "def": 189.9,
+            "hp": 184
           },
           "budget": false
         },
@@ -23103,7 +23082,7 @@
             "fighting"
           ],
           "overall": 75.2,
-          "lead": 74.9,
+          "lead": 75,
           "switch": 52.2,
           "closer": 63.1,
           "moveset": [
@@ -23120,13 +23099,37 @@
           "budget": false
         },
         {
+          "name": "Zygarde (Complete Forme)",
+          "speciesId": "zygarde_complete",
+          "types": [
+            "dragon",
+            "ground"
+          ],
+          "overall": 75.2,
+          "lead": 73.1,
+          "switch": 55.7,
+          "closer": 63.8,
+          "moveset": [
+            "Dragon Tail",
+            "Crunch",
+            "Bulldoze"
+          ],
+          "stats": {
+            "product": 10575,
+            "atk": 167.2,
+            "def": 186.5,
+            "hp": 339
+          },
+          "budget": false
+        },
+        {
           "name": "Melmetal",
           "speciesId": "melmetal",
           "types": [
             "steel"
           ],
           "overall": 74.9,
-          "lead": 75.3,
+          "lead": 75.5,
           "switch": 61.1,
           "closer": 65.3,
           "moveset": [
@@ -23150,7 +23153,7 @@
             "electric"
           ],
           "overall": 74.7,
-          "lead": 69.2,
+          "lead": 69.1,
           "switch": 74.8,
           "closer": 68.6,
           "moveset": [
@@ -23173,9 +23176,9 @@
             "water",
             "flying"
           ],
-          "overall": 74.6,
+          "overall": 74.5,
           "lead": 74.4,
-          "switch": 73.6,
+          "switch": 73.3,
           "closer": 63.1,
           "moveset": [
             "Dragon Breath",
@@ -23198,9 +23201,9 @@
             "normal"
           ],
           "overall": 74.3,
-          "lead": 75.8,
-          "switch": 78.8,
-          "closer": 71.1,
+          "lead": 75.9,
+          "switch": 78.5,
+          "closer": 70.9,
           "moveset": [
             "Scratch",
             "Ice Punch",
@@ -23222,7 +23225,7 @@
             "dragon"
           ],
           "overall": 74.1,
-          "lead": 62.2,
+          "lead": 62.3,
           "switch": 68,
           "closer": 71.1,
           "moveset": [
@@ -23246,7 +23249,7 @@
             "steel"
           ],
           "overall": 74,
-          "lead": 72,
+          "lead": 72.1,
           "switch": 66.1,
           "closer": 62.4,
           "moveset": [
@@ -23269,8 +23272,8 @@
             "steel",
             "psychic"
           ],
-          "overall": 73.7,
-          "lead": 71.5,
+          "overall": 73.8,
+          "lead": 71.7,
           "switch": 71.7,
           "closer": 63.5,
           "moveset": [
@@ -23293,8 +23296,8 @@
             "fighting",
             "steel"
           ],
-          "overall": 73.3,
-          "lead": 73.4,
+          "overall": 73.4,
+          "lead": 73.6,
           "switch": 54.3,
           "closer": 65.1,
           "moveset": [
@@ -23316,8 +23319,8 @@
           "types": [
             "fairy"
           ],
-          "overall": 73.1,
-          "lead": 76.5,
+          "overall": 73.2,
+          "lead": 76.6,
           "switch": 58.7,
           "closer": 62.6,
           "moveset": [
@@ -23341,7 +23344,7 @@
             "flying"
           ],
           "overall": 72.9,
-          "lead": 67.3,
+          "lead": 67.4,
           "switch": 63.6,
           "closer": 59.8,
           "moveset": [
@@ -23358,6 +23361,30 @@
           "budget": false
         },
         {
+          "name": "Necrozma (Dusk Mane)",
+          "speciesId": "necrozma_dusk_mane",
+          "types": [
+            "psychic",
+            "steel"
+          ],
+          "overall": 72.3,
+          "lead": 71.5,
+          "switch": 72.6,
+          "closer": 66.8,
+          "moveset": [
+            "Shadow Claw",
+            "Dark Pulse",
+            "Sunsteel Strike"
+          ],
+          "stats": {
+            "product": 8722,
+            "atk": 245.3,
+            "def": 197.4,
+            "hp": 180
+          },
+          "budget": false
+        },
+        {
           "name": "Latios (Shadow)",
           "speciesId": "latios_shadow",
           "types": [
@@ -23365,7 +23392,7 @@
             "psychic"
           ],
           "overall": 72.2,
-          "lead": 72.3,
+          "lead": 72.4,
           "switch": 71.4,
           "closer": 60.9,
           "moveset": [
@@ -23382,30 +23409,6 @@
           "budget": false
         },
         {
-          "name": "Necrozma (Dusk Mane)",
-          "speciesId": "necrozma_dusk_mane",
-          "types": [
-            "psychic",
-            "steel"
-          ],
-          "overall": 72.2,
-          "lead": 71.4,
-          "switch": 72.5,
-          "closer": 66.8,
-          "moveset": [
-            "Shadow Claw",
-            "Dark Pulse",
-            "Sunsteel Strike"
-          ],
-          "stats": {
-            "product": 8722,
-            "atk": 245.3,
-            "def": 197.4,
-            "hp": 180
-          },
-          "budget": false
-        },
-        {
           "name": "Ampharos (Mega)",
           "speciesId": "ampharos_mega",
           "types": [
@@ -23413,7 +23416,7 @@
             "dragon"
           ],
           "overall": 72.1,
-          "lead": 72.3,
+          "lead": 72.4,
           "switch": 61.9,
           "closer": 72.1,
           "moveset": [
@@ -23437,7 +23440,7 @@
             "dragon"
           ],
           "overall": 71.8,
-          "lead": 74.4,
+          "lead": 74.5,
           "switch": 71,
           "closer": 55.5,
           "moveset": [
@@ -23461,7 +23464,7 @@
             "ghost"
           ],
           "overall": 71.5,
-          "lead": 77.1,
+          "lead": 77.2,
           "switch": 63.5,
           "closer": 61.3,
           "moveset": [
@@ -23484,7 +23487,7 @@
             "grass"
           ],
           "overall": 71.1,
-          "lead": 70,
+          "lead": 70.1,
           "switch": 52.9,
           "closer": 71.1,
           "moveset": [
@@ -23507,8 +23510,8 @@
             "water",
             "dragon"
           ],
-          "overall": 70.9,
-          "lead": 69.5,
+          "overall": 71,
+          "lead": 69.6,
           "switch": 60.5,
           "closer": 58,
           "moveset": [
@@ -23531,9 +23534,9 @@
             "dragon",
             "ground"
           ],
-          "overall": 70.8,
-          "lead": 69.8,
-          "switch": 69.5,
+          "overall": 70.9,
+          "lead": 69.9,
+          "switch": 69.3,
           "closer": 60.9,
           "moveset": [
             "Dragon Tail",
@@ -23549,39 +23552,15 @@
           "budget": false
         },
         {
-          "name": "Eternatus",
-          "speciesId": "eternatus",
-          "types": [
-            "poison",
-            "dragon"
-          ],
-          "overall": 70.7,
-          "lead": 65.8,
-          "switch": 67.2,
-          "closer": 67.1,
-          "moveset": [
-            "Dragon Tail",
-            "Dynamax Cannon",
-            "Flamethrower"
-          ],
-          "stats": {
-            "product": 10150,
-            "atk": 246.2,
-            "def": 173.9,
-            "hp": 237
-          },
-          "budget": false
-        },
-        {
           "name": "Lucario (Mega)",
           "speciesId": "lucario_mega",
           "types": [
             "fighting",
             "steel"
           ],
-          "overall": 70.7,
-          "lead": 65.2,
-          "switch": 70.7,
+          "overall": 70.8,
+          "lead": 65.5,
+          "switch": 70.8,
           "closer": 61.3,
           "moveset": [
             "Force Palm",
@@ -23597,14 +23576,62 @@
           "budget": false
         },
         {
+          "name": "Eternatus",
+          "speciesId": "eternatus",
+          "types": [
+            "poison",
+            "dragon"
+          ],
+          "overall": 70.7,
+          "lead": 65.9,
+          "switch": 66.9,
+          "closer": 67.1,
+          "moveset": [
+            "Dragon Tail",
+            "Dynamax Cannon",
+            "Flamethrower"
+          ],
+          "stats": {
+            "product": 10150,
+            "atk": 246.2,
+            "def": 173.9,
+            "hp": 237
+          },
+          "budget": false
+        },
+        {
+          "name": "Necrozma (Dawn Wings)",
+          "speciesId": "necrozma_dawn_wings",
+          "types": [
+            "psychic",
+            "ghost"
+          ],
+          "overall": 70.6,
+          "lead": 70.5,
+          "switch": 70.6,
+          "closer": 60.7,
+          "moveset": [
+            "Shadow Claw",
+            "Dark Pulse",
+            "Moongeist Beam"
+          ],
+          "stats": {
+            "product": 8722,
+            "atk": 245.3,
+            "def": 197.4,
+            "hp": 180
+          },
+          "budget": false
+        },
+        {
           "name": "Yveltal",
           "speciesId": "yveltal",
           "types": [
             "dark",
             "flying"
           ],
-          "overall": 70.6,
-          "lead": 67.4,
+          "overall": 70.5,
+          "lead": 67.5,
           "switch": 56.7,
           "closer": 59.9,
           "moveset": [
@@ -23621,37 +23648,13 @@
           "budget": false
         },
         {
-          "name": "Necrozma (Dawn Wings)",
-          "speciesId": "necrozma_dawn_wings",
-          "types": [
-            "psychic",
-            "ghost"
-          ],
-          "overall": 70.5,
-          "lead": 70.4,
-          "switch": 70.5,
-          "closer": 60.5,
-          "moveset": [
-            "Shadow Claw",
-            "Dark Pulse",
-            "Moongeist Beam"
-          ],
-          "stats": {
-            "product": 8722,
-            "atk": 245.3,
-            "def": 197.4,
-            "hp": 180
-          },
-          "budget": false
-        },
-        {
           "name": "Blastoise (Mega)",
           "speciesId": "blastoise_mega",
           "types": [
             "water"
           ],
           "overall": 70.4,
-          "lead": 69.5,
+          "lead": 69.6,
           "switch": 67.9,
           "closer": 60.5,
           "moveset": [
@@ -23675,7 +23678,7 @@
             "dark"
           ],
           "overall": 70.3,
-          "lead": 67.3,
+          "lead": 67.4,
           "switch": 58.2,
           "closer": 62.7,
           "moveset": [
@@ -23698,10 +23701,10 @@
             "water",
             "dark"
           ],
-          "overall": 69.9,
-          "lead": 67.6,
+          "overall": 70,
+          "lead": 67.7,
           "switch": 57.8,
-          "closer": 56,
+          "closer": 56.2,
           "moveset": [
             "Water Shuriken",
             "Hydro Cannon",
@@ -23722,9 +23725,9 @@
           "types": [
             "water"
           ],
-          "overall": 69.6,
-          "lead": 61.9,
-          "switch": 69.6,
+          "overall": 69.7,
+          "lead": 69.7,
+          "switch": 69.7,
           "closer": 62.1,
           "moveset": [
             "Waterfall",
@@ -23746,9 +23749,9 @@
             "bug",
             "flying"
           ],
-          "overall": 69.5,
-          "lead": 77.3,
-          "switch": 69.5,
+          "overall": 69.6,
+          "lead": 77.4,
+          "switch": 69.6,
           "closer": 56.6,
           "moveset": [
             "Fury Cutter",
@@ -23771,7 +23774,7 @@
             "flying"
           ],
           "overall": 69.5,
-          "lead": 63.3,
+          "lead": 63.2,
           "switch": 60,
           "closer": 66.7,
           "moveset": [
@@ -23795,8 +23798,8 @@
             "dragon",
             "ice"
           ],
-          "overall": 69.3,
-          "lead": 68.7,
+          "overall": 69.4,
+          "lead": 68.8,
           "switch": 53.8,
           "closer": 58.8,
           "moveset": [
@@ -23844,7 +23847,7 @@
             "dragon"
           ],
           "overall": 68.8,
-          "lead": 66.9,
+          "lead": 67,
           "switch": 65.8,
           "closer": 68.8,
           "moveset": [
@@ -23867,10 +23870,10 @@
             "normal",
             "fighting"
           ],
-          "overall": 68.5,
-          "lead": 68.2,
+          "overall": 68.6,
+          "lead": 68.3,
           "switch": 70.1,
-          "closer": 68.5,
+          "closer": 68.6,
           "moveset": [
             "Low Kick",
             "Triple Axel",
@@ -23885,38 +23888,14 @@
           "budget": false
         },
         {
-          "name": "Tyranitar",
-          "speciesId": "tyranitar",
-          "types": [
-            "rock",
-            "dark"
-          ],
-          "overall": 68.5,
-          "lead": 66,
-          "switch": 63.6,
-          "closer": 59.6,
-          "moveset": [
-            "Dragon Breath",
-            "Brutal Swing",
-            "Stone Edge"
-          ],
-          "stats": {
-            "product": 8381,
-            "atk": 223.5,
-            "def": 186.5,
-            "hp": 201
-          },
-          "budget": true
-        },
-        {
           "name": "Dragonite (Shadow)",
           "speciesId": "dragonite_shadow",
           "types": [
             "dragon",
             "flying"
           ],
-          "overall": 68.4,
-          "lead": 66.1,
+          "overall": 68.5,
+          "lead": 66.2,
           "switch": 56.8,
           "closer": 59.1,
           "moveset": [
@@ -23939,9 +23918,9 @@
             "steel",
             "psychic"
           ],
-          "overall": 68.4,
-          "lead": 63.3,
-          "switch": 68.4,
+          "overall": 68.5,
+          "lead": 63.5,
+          "switch": 68.5,
           "closer": 64.9,
           "moveset": [
             "Shadow Claw",
@@ -23957,6 +23936,30 @@
           "budget": false
         },
         {
+          "name": "Tyranitar",
+          "speciesId": "tyranitar",
+          "types": [
+            "rock",
+            "dark"
+          ],
+          "overall": 68.5,
+          "lead": 66.1,
+          "switch": 63.6,
+          "closer": 59.6,
+          "moveset": [
+            "Dragon Breath",
+            "Brutal Swing",
+            "Stone Edge"
+          ],
+          "stats": {
+            "product": 8381,
+            "atk": 223.5,
+            "def": 186.5,
+            "hp": 201
+          },
+          "budget": true
+        },
+        {
           "name": "Garchomp",
           "speciesId": "garchomp",
           "types": [
@@ -23965,7 +23968,7 @@
           ],
           "overall": 68.3,
           "lead": 71.7,
-          "switch": 70.6,
+          "switch": 70.3,
           "closer": 58.3,
           "moveset": [
             "Dragon Tail",
@@ -23988,7 +23991,7 @@
             "flying"
           ],
           "overall": 67.9,
-          "lead": 69,
+          "lead": 69.1,
           "switch": 56.7,
           "closer": 56,
           "moveset": [
@@ -24012,7 +24015,7 @@
             "steel"
           ],
           "overall": 67.9,
-          "lead": 66.9,
+          "lead": 67,
           "switch": 67.9,
           "closer": 67.9,
           "moveset": [
@@ -24029,14 +24032,38 @@
           "budget": false
         },
         {
+          "name": "Froslass (Mega)",
+          "speciesId": "froslass_mega",
+          "types": [
+            "ice",
+            "ghost"
+          ],
+          "overall": 67.8,
+          "lead": 69.4,
+          "switch": 62.4,
+          "closer": 67.8,
+          "moveset": [
+            "Powder Snow",
+            "Triple Axel",
+            "Shadow Ball"
+          ],
+          "stats": {
+            "product": 7304,
+            "atk": 258.4,
+            "def": 177.7,
+            "hp": 159
+          },
+          "budget": false
+        },
+        {
           "name": "Blaziken (Mega)",
           "speciesId": "blaziken_mega",
           "types": [
             "fire",
             "fighting"
           ],
-          "overall": 67.4,
-          "lead": 72.2,
+          "overall": 67.5,
+          "lead": 72.3,
           "switch": 60.3,
           "closer": 61.3,
           "moveset": [
@@ -24059,10 +24086,10 @@
             "ghost",
             "fire"
           ],
-          "overall": 67.3,
-          "lead": 65.7,
-          "switch": 67.3,
-          "closer": 61,
+          "overall": 67.4,
+          "lead": 65.8,
+          "switch": 67.4,
+          "closer": 61.2,
           "moveset": [
             "Incinerate",
             "Flame Charge",
@@ -24078,6 +24105,30 @@
           "budget": false
         },
         {
+          "name": "Charizard (Mega X)",
+          "speciesId": "charizard_mega_x",
+          "types": [
+            "fire",
+            "dragon"
+          ],
+          "overall": 67.3,
+          "lead": 68.9,
+          "switch": 63.9,
+          "closer": 59.9,
+          "moveset": [
+            "Dragon Breath",
+            "Blast Burn",
+            "Air Cutter"
+          ],
+          "stats": {
+            "product": 7789,
+            "atk": 242,
+            "def": 191.5,
+            "hp": 168
+          },
+          "budget": false
+        },
+        {
           "name": "Giratina (Altered) (Shadow)",
           "speciesId": "giratina_altered_shadow",
           "types": [
@@ -24086,7 +24137,7 @@
           ],
           "overall": 67.3,
           "lead": 67.3,
-          "switch": 57.9,
+          "switch": 57.8,
           "closer": 63.1,
           "moveset": [
             "Dragon Breath",
@@ -24109,7 +24160,7 @@
             "dragon"
           ],
           "overall": 67.3,
-          "lead": 70,
+          "lead": 70.1,
           "switch": 71.5,
           "closer": 67.3,
           "moveset": [
@@ -24126,39 +24177,15 @@
           "budget": false
         },
         {
-          "name": "Charizard (Mega X)",
-          "speciesId": "charizard_mega_x",
-          "types": [
-            "fire",
-            "dragon"
-          ],
-          "overall": 67.2,
-          "lead": 68.8,
-          "switch": 63.9,
-          "closer": 59.9,
-          "moveset": [
-            "Dragon Breath",
-            "Blast Burn",
-            "Air Cutter"
-          ],
-          "stats": {
-            "product": 7789,
-            "atk": 242,
-            "def": 191.5,
-            "hp": 168
-          },
-          "budget": false
-        },
-        {
           "name": "Kangaskhan (Mega)",
           "speciesId": "kangaskhan_mega",
           "types": [
             "normal"
           ],
-          "overall": 67.1,
-          "lead": 67.1,
+          "overall": 67.2,
+          "lead": 67.2,
           "switch": 52.4,
-          "closer": 67.1,
+          "closer": 67.2,
           "moveset": [
             "Low Kick",
             "Brick Break",
@@ -24179,8 +24206,8 @@
             "dragon",
             "psychic"
           ],
-          "overall": 67.1,
-          "lead": 65.5,
+          "overall": 67.2,
+          "lead": 65.6,
           "switch": 62.4,
           "closer": 60.5,
           "moveset": [
@@ -24227,8 +24254,8 @@
             "water",
             "psychic"
           ],
-          "overall": 67,
-          "lead": 63.1,
+          "overall": 67.1,
+          "lead": 63.4,
           "switch": 52.6,
           "closer": 57.2,
           "moveset": [
@@ -24252,9 +24279,9 @@
             "fairy",
             "flying"
           ],
-          "overall": 67,
-          "lead": 62.8,
-          "switch": 67,
+          "overall": 67.1,
+          "lead": 62.9,
+          "switch": 67.1,
           "closer": 57.7,
           "moveset": [
             "Peck",
@@ -24276,8 +24303,8 @@
             "dark",
             "grass"
           ],
-          "overall": 66.9,
-          "lead": 64.2,
+          "overall": 67,
+          "lead": 64.3,
           "switch": 56.5,
           "closer": 60.9,
           "moveset": [
@@ -24301,7 +24328,7 @@
             "dark"
           ],
           "overall": 66.8,
-          "lead": 66.5,
+          "lead": 66.6,
           "switch": 60.5,
           "closer": 59.3,
           "moveset": [
@@ -24324,7 +24351,7 @@
             "fighting"
           ],
           "overall": 66.5,
-          "lead": 70,
+          "lead": 70.1,
           "switch": 63,
           "closer": 66.5,
           "moveset": [
@@ -24347,7 +24374,7 @@
             "fighting"
           ],
           "overall": 66.5,
-          "lead": 65.8,
+          "lead": 65.9,
           "switch": 66.5,
           "closer": 66.5,
           "moveset": [
@@ -24371,7 +24398,7 @@
             "electric"
           ],
           "overall": 66.5,
-          "lead": 65.8,
+          "lead": 65.9,
           "switch": 50.7,
           "closer": 64.5,
           "moveset": [
@@ -24388,13 +24415,37 @@
           "budget": false
         },
         {
+          "name": "Golisopod",
+          "speciesId": "golisopod",
+          "types": [
+            "bug",
+            "water"
+          ],
+          "overall": 66.4,
+          "lead": 66.9,
+          "switch": 51.8,
+          "closer": 55.5,
+          "moveset": [
+            "Fury Cutter",
+            "Aqua Jet",
+            "X Scissor"
+          ],
+          "stats": {
+            "product": 6503,
+            "atk": 195.7,
+            "def": 202.5,
+            "hp": 164
+          },
+          "budget": true
+        },
+        {
           "name": "Groudon",
           "speciesId": "groudon",
           "types": [
             "ground"
           ],
           "overall": 66.4,
-          "lead": 65.8,
+          "lead": 65.9,
           "switch": 66.4,
           "closer": 67.8,
           "moveset": [
@@ -24416,10 +24467,10 @@
           "types": [
             "electric"
           ],
-          "overall": 66.3,
-          "lead": 66.3,
-          "switch": 56.3,
-          "closer": 57.9,
+          "overall": 66.2,
+          "lead": 66.2,
+          "switch": 56.5,
+          "closer": 58,
           "moveset": [
             "Volt Switch",
             "Brick Break",
@@ -24435,39 +24486,15 @@
           "budget": false
         },
         {
-          "name": "Golisopod",
-          "speciesId": "golisopod",
-          "types": [
-            "bug",
-            "water"
-          ],
-          "overall": 66.2,
-          "lead": 66.6,
-          "switch": 51.8,
-          "closer": 66.2,
-          "moveset": [
-            "Fury Cutter",
-            "Aqua Jet",
-            "X Scissor"
-          ],
-          "stats": {
-            "product": 6503,
-            "atk": 195.7,
-            "def": 202.5,
-            "hp": 164
-          },
-          "budget": true
-        },
-        {
           "name": "Genesect (Shock)",
           "speciesId": "genesect_shock",
           "types": [
             "bug",
             "steel"
           ],
-          "overall": 66,
-          "lead": 65.5,
-          "switch": 66,
+          "overall": 66.1,
+          "lead": 65.6,
+          "switch": 66.1,
           "closer": 62.1,
           "moveset": [
             "Fury Cutter",
@@ -24490,8 +24517,8 @@
             "fire"
           ],
           "overall": 66,
-          "lead": 66.3,
-          "switch": 53.7,
+          "lead": 66.2,
+          "switch": 53.8,
           "closer": 56.5,
           "moveset": [
             "Incinerate",
@@ -24515,7 +24542,7 @@
             "flying"
           ],
           "overall": 66,
-          "lead": 65.5,
+          "lead": 65.6,
           "switch": 51.9,
           "closer": 66,
           "moveset": [
@@ -24538,7 +24565,7 @@
             "dragon"
           ],
           "overall": 65.8,
-          "lead": 63.3,
+          "lead": 63.4,
           "switch": 50.8,
           "closer": 65.8,
           "moveset": [
@@ -24560,9 +24587,9 @@
           "types": [
             "fairy"
           ],
-          "overall": 65.8,
-          "lead": 65.8,
-          "switch": 65.8,
+          "overall": 65.7,
+          "lead": 65.7,
+          "switch": 65.7,
           "closer": 58.7,
           "moveset": [
             "Fairy Wind",
@@ -24585,9 +24612,9 @@
             "dragon"
           ],
           "overall": 65.6,
-          "lead": 62.8,
+          "lead": 62.9,
           "switch": 54.1,
-          "closer": 59,
+          "closer": 59.1,
           "moveset": [
             "Dragon Breath",
             "Dragon Claw",
@@ -24609,7 +24636,7 @@
             "flying"
           ],
           "overall": 65.1,
-          "lead": 68.2,
+          "lead": 68.3,
           "switch": 54.9,
           "closer": 65.1,
           "moveset": [
@@ -24632,9 +24659,9 @@
             "steel",
             "ghost"
           ],
-          "overall": 64.8,
-          "lead": 64.8,
-          "switch": 64.8,
+          "overall": 64.9,
+          "lead": 64.9,
+          "switch": 64.9,
           "closer": 65.7,
           "moveset": [
             "Hex",
@@ -24650,6 +24677,30 @@
           "budget": true
         },
         {
+          "name": "Tapu Lele",
+          "speciesId": "tapu_lele",
+          "types": [
+            "psychic",
+            "fairy"
+          ],
+          "overall": 64.9,
+          "lead": 64.2,
+          "switch": 54.3,
+          "closer": 64.9,
+          "moveset": [
+            "Astonish",
+            "Psyshock",
+            "Natures Madness"
+          ],
+          "stats": {
+            "product": 6774,
+            "atk": 230.2,
+            "def": 187.3,
+            "hp": 157
+          },
+          "budget": false
+        },
+        {
           "name": "Latias (Shadow)",
           "speciesId": "latias_shadow",
           "types": [
@@ -24657,7 +24708,7 @@
             "psychic"
           ],
           "overall": 64.8,
-          "lead": 64.1,
+          "lead": 64.2,
           "switch": 60.1,
           "closer": 64.8,
           "moveset": [
@@ -24674,40 +24725,16 @@
           "budget": false
         },
         {
-          "name": "Tapu Lele",
-          "speciesId": "tapu_lele",
-          "types": [
-            "psychic",
-            "fairy"
-          ],
-          "overall": 64.8,
-          "lead": 64.2,
-          "switch": 54.1,
-          "closer": 64.8,
-          "moveset": [
-            "Astonish",
-            "Psyshock",
-            "Natures Madness"
-          ],
-          "stats": {
-            "product": 6774,
-            "atk": 230.2,
-            "def": 187.3,
-            "hp": 157
-          },
-          "budget": false
-        },
-        {
           "name": "Annihilape (Shadow)",
           "speciesId": "annihilape_shadow",
           "types": [
             "fighting",
             "ghost"
           ],
-          "overall": 64.5,
-          "lead": 64.5,
-          "switch": 64.5,
-          "closer": 64.5,
+          "overall": 64.6,
+          "lead": 64.6,
+          "switch": 64.6,
+          "closer": 64.6,
           "moveset": [
             "Counter",
             "Rage Fist",
@@ -24722,14 +24749,38 @@
           "budget": false
         },
         {
+          "name": "Urshifu (Rapid Strike)",
+          "speciesId": "urshifu_rapid_strike",
+          "types": [
+            "fighting",
+            "water"
+          ],
+          "overall": 64.6,
+          "lead": 65.3,
+          "switch": 64.6,
+          "closer": 56.9,
+          "moveset": [
+            "Waterfall",
+            "Aqua Jet",
+            "Dynamic Punch"
+          ],
+          "stats": {
+            "product": 7330,
+            "atk": 226,
+            "def": 161.3,
+            "hp": 201
+          },
+          "budget": false
+        },
+        {
           "name": "Baxcalibur",
           "speciesId": "baxcalibur",
           "types": [
             "dragon",
             "ice"
           ],
-          "overall": 64.4,
-          "lead": 64.4,
+          "overall": 64.3,
+          "lead": 64.3,
           "switch": 58.6,
           "closer": 63.1,
           "moveset": [
@@ -24744,30 +24795,6 @@
             "hp": 205
           },
           "budget": true
-        },
-        {
-          "name": "Urshifu (Rapid Strike)",
-          "speciesId": "urshifu_rapid_strike",
-          "types": [
-            "fighting",
-            "water"
-          ],
-          "overall": 64.4,
-          "lead": 65,
-          "switch": 64.4,
-          "closer": 56.9,
-          "moveset": [
-            "Waterfall",
-            "Aqua Jet",
-            "Dynamic Punch"
-          ],
-          "stats": {
-            "product": 7330,
-            "atk": 226,
-            "def": 161.3,
-            "hp": 201
-          },
-          "budget": false
         },
         {
           "name": "Enamorus (Incarnate)",
@@ -24813,30 +24840,6 @@
             "atk": 252,
             "def": 178.9,
             "hp": 157
-          },
-          "budget": false
-        },
-        {
-          "name": "Latias",
-          "speciesId": "latias",
-          "types": [
-            "dragon",
-            "psychic"
-          ],
-          "overall": 63.9,
-          "lead": 63.4,
-          "switch": 55.6,
-          "closer": 63.9,
-          "moveset": [
-            "Dragon Breath",
-            "Aura Sphere",
-            "Mist Ball"
-          ],
-          "stats": {
-            "product": 7703,
-            "atk": 204.1,
-            "def": 219.3,
-            "hp": 172
           },
           "budget": false
         }
